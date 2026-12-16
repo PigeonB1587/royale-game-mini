@@ -1,2 +1,12 @@
 /raw-unity-project
 RULE.md
+
+/target
+/logs/
+/photos/
+/saves/
+/projects/
+/exports/
+/editor_settings.json
+/editor_settings.json.pending
+__pycache__/

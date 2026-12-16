@@ -1,0 +1,21 @@
+//! Views build a local display list. Only the runner owns input, effects and GPU resources.
+pub(crate) mod app;
+pub(crate) mod audio;
+mod design;
+mod dialogs;
+mod frame;
+mod hub;
+pub(crate) mod icons;
+mod input;
+mod interaction;
+mod jobs;
+pub(crate) mod layout;
+pub(crate) mod lobby;
+mod message;
+mod notifications;
+pub(crate) mod render;
+mod settings;
+mod studio;
+pub(crate) mod style;
+mod textures;
+mod update;

@@ -1,0 +1,138 @@
+mod animation;
+mod assets;
+mod booth;
+mod character;
+mod equipment;
+mod gui;
+mod i18n;
+mod logging;
+mod model;
+mod persistence;
+mod preferences;
+mod project;
+mod psd;
+mod recorder;
+mod spine_renderer;
+mod sprite_material;
+mod startup;
+mod verification;
+mod wardrobe;
+
+use macroquad::prelude::*;
+
+fn window_conf() -> Conf {
+    Conf {
+        window_title: "royale-game-mini".to_owned(),
+        window_width: 1280,
+        window_height: 720,
+        icon: assets::window_icon(),
+        high_dpi: true,
+        platform: miniquad::conf::Platform {
+            swap_interval: Some(if preferences::Preferences::load().vsync {
+                1
+            } else {
+                0
+            }),
+            ..Default::default()
+        },
+        ..Default::default()
+    }
+}
+
+#[macroquad::main(window_conf)]
+async fn main() {
+    simulate_mouse_with_touch(true);
+    let preferences = preferences::Preferences::load();
+    let loading = match startup::Loading::new() {
+        Ok(v) => v,
+        Err(e) => {
+            eprintln!("GUI startup failed: {e}");
+            return;
+        }
+    };
+    loading.frame(startup::Stage::Fonts).await;
+    // Keep the guard alive so queued file logs are flushed on normal exit.
+    let _log_guard = logging::init();
+    tracing::info!("Starting royale-game-mini");
+    tracing::info!(
+        "Requested VSync: {} (driver/compositor may override)",
+        preferences.vsync
+    );
+    let (mut booth, [font_regular, font_bold, multilingual, multilingual_bold]) = loop {
+        match loading.load().await {
+            Ok(loaded) => break loaded,
+            Err(error) => {
+                if std::env::args().any(|arg| {
+                    matches!(
+                        arg.as_str(),
+                        "--verify-psd"
+                            | "--verify-recorder"
+                            | "--verify-booth"
+                            | "--verify-projects"
+                    )
+                }) {
+                    panic!("{error}");
+                }
+                tracing::error!("Startup failed: {error}");
+                while !is_key_pressed(KeyCode::R) {
+                    if is_key_pressed(KeyCode::Escape) {
+                        return;
+                    }
+                    loading.frame(startup::Stage::Failed).await;
+                }
+            }
+        }
+    };
+    if std::env::args().any(|arg| arg == "--verify-projects") {
+        gui::app::verify_projects(&mut booth)
+            .await
+            .expect("Project verification failed");
+        return;
+    }
+    if let Some(directory) = std::env::args()
+        .skip_while(|arg| arg != "--verify-psd")
+        .nth(1)
+    {
+        verification::psd(&mut booth, std::path::Path::new(&directory))
+            .expect("PSD verification failed");
+        return;
+    }
+    if let Some(directory) = std::env::args()
+        .skip_while(|arg| arg != "--verify-recorder")
+        .nth(1)
+    {
+        verification::recorder(
+            &mut booth,
+            std::path::Path::new(&directory),
+            &font_regular,
+            &font_bold,
+        )
+        .await
+        .expect("Recorder verification failed");
+        return;
+    }
+    if let Some(directory) = std::env::args()
+        .skip_while(|arg| arg != "--verify-booth")
+        .nth(1)
+    {
+        match verification::run(
+            &mut booth,
+            std::path::Path::new(&directory),
+            &font_regular,
+            &font_bold,
+        )
+        .await
+        {
+            Ok(()) => tracing::info!("Booth rendering verification passed: {directory}"),
+            Err(error) => panic!("Booth rendering verification failed: {error}"),
+        }
+        return;
+    }
+    gui::app::run(
+        booth,
+        [&font_regular, &font_bold, &multilingual, &multilingual_bold],
+        loading,
+        preferences,
+    )
+    .await;
+}
