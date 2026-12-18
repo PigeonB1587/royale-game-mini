@@ -258,7 +258,7 @@ impl Style {
             h: r.h.min(24. + PITCH * tabs.len() as f32),
             ..r
         };
-        f.shape(panel, Shape::Panel, color_u8!(124, 109, 99, 166));
+        f.shape(panel, Shape::Panel, color_u8!(124, 109, 99, 126));
         let r = layout::inset(panel, 12.);
         let window = f.list(List::Categories, r, tabs.len(), PITCH, 1, o);
         for (j, &i) in tabs
@@ -294,7 +294,7 @@ impl Style {
                 cell,
                 Shape::Button,
                 if active {
-                    SELECTION
+                    FLAME
                 } else {
                     color_u8!(25, 26, 29, 255)
                 },
@@ -303,7 +303,11 @@ impl Style {
                 Rect::new(cell.x + 46., cell.y, cell.w - 58., cell.h),
                 label,
                 if (1..=5).contains(&i) { SMALL } else { BODY },
-                WHITE,
+                if active {
+                    WHITE
+                } else {
+                    color_u8!(225, 225, 222, 255)
+                },
             );
             f.hit(cell, Msg::Category(i));
             let icon = if i < 6 {
@@ -316,15 +320,22 @@ impl Style {
                 }
             };
             let icon_rect = Rect::new(cell.x + 14., cell.center().y - 12., 24., 24.);
+            let icon_color = if active {
+                WHITE
+            } else {
+                color_u8!(225, 225, 222, 255)
+            };
             if let Some(icon) = icon {
-                f.image(
+                f.art(
                     icon_rect,
                     format!("assets/icons/ui/customizeicons/icon_{icon}.png"),
+                    icon_color,
+                    0.,
                 );
             } else {
                 let index = w.equipment_catalog.selected(&w.equipment, i - 6);
                 let (icon, _) = catalog::entry(w, i, index);
-                f.image(icon_rect, format!("@{icon}"));
+                f.art(icon_rect, format!("@{icon}"), icon_color, 0.);
             }
         }
         f.end_list(window);

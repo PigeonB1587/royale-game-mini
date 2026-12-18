@@ -271,13 +271,24 @@ fn backgrounds(f: &mut Frame, b: &Booth, bounds: Rect, o: &Offsets) {
         h: r.h - 74.,
         ..row(r, 54.)
     };
-    // Leave room for the outer stroke without changing the card or vertical fade.
+    const THUMBNAIL_RATIO: f32 = 268. / 476.;
+    const THUMBNAIL_GAP: f32 = 16.;
+    const THUMBNAIL_TOP_GAP: f32 = 6.;
+    let thumbnail = Rect {
+        x: area.x + 4.,
+        w: area.w - 8.,
+        h: (area.w - 8.) * THUMBNAIL_RATIO,
+        y: area.y + THUMBNAIL_TOP_GAP,
+        ..area
+    };
+    let pitch = thumbnail.h + THUMBNAIL_GAP;
+    // Leave room for the outer stroke without changing the image or vertical fade.
     let clip = Rect {
         x: area.x - OUTLINE_MARGIN,
         w: area.w + 2. * OUTLINE_MARGIN,
         ..area
     };
-    let window = f.list(List::Backgrounds, clip, b.backgrounds.len(), 148., 1, o);
+    let window = f.list(List::Backgrounds, clip, b.backgrounds.len(), pitch, 1, o);
     for (j, bg) in b
         .backgrounds
         .iter()
@@ -286,21 +297,19 @@ fn backgrounds(f: &mut Frame, b: &Booth, bounds: Rect, o: &Offsets) {
         .enumerate()
     {
         let i = window.first + j;
-        let card = Rect {
-            y: area.y + 4. + j as f32 * 148. - window.shift,
-            h: 140.,
-            ..area
+        let image = Rect {
+            y: thumbnail.y + j as f32 * pitch - window.shift,
+            ..thumbnail
         };
         f.shape(
-            card,
-            Shape::Card,
+            layout::inset(image, -OUTLINE_MARGIN),
+            Shape::SceneOutline,
             if i == b.background {
-                SELECTION
+                Color { a: 1., ..SELECTION }
             } else {
-                CONTROL
+                Color { a: 0., ..WHITE }
             },
         );
-        let image = Rect::new(card.x + 6., card.y + 6., card.w - 12., 104.);
         f.paint.push((
             image,
             Paint::Image(
@@ -312,22 +321,7 @@ fn backgrounds(f: &mut Frame, b: &Booth, bounds: Rect, o: &Offsets) {
                 false,
             ),
         ));
-        let name = if bg.transparency_option {
-            tr(Key::GreenScreen)
-        } else {
-            bg.img.split('/').nth(1).unwrap_or(&bg.img)
-        };
-        f.label(
-            Rect {
-                y: image.bottom(),
-                h: 30.,
-                ..card
-            },
-            name,
-            BODY,
-            WHITE,
-        );
-        f.tile_hit(card, Msg::Scene(i), Shape::SceneOutline);
+        f.tile_hit(image, Msg::Scene(i), Shape::SceneOutline);
     }
     f.end_list(window);
 }

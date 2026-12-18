@@ -112,7 +112,7 @@ fn details(f: &mut Frame, c: &Character, area: Rect, section: Section, o: &Offse
     .enumerate()
     {
         f.button(
-            column(r, 148., i, 3),
+            column(r, 140., i, 3),
             name,
             Msg::Section(s),
             selected(s == section),
@@ -129,6 +129,8 @@ fn control_row(r: Rect, y: f32) -> Rect {
     Rect { h, ..row(r, y) }
 }
 fn motion(f: &mut Frame, r: Rect, c: &Character) {
+    let action_frame = Rect::new(r.x + 4., r.y + 190., r.w - 8., 216.);
+    f.shape(action_frame, Shape::Outline, Color { a: 0.17, ..WHITE });
     let names = [
         tr(Key::Idle),
         tr(Key::Run),

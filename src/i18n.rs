@@ -138,7 +138,6 @@ messages! {
     Duration => ["时长", "Duration", "時長", "長さ", "길이", "Длительность", "Dauer", "Durata", "Durée", "Duración", "Duração", "Duración"],
     RecordGif => ["录制动图", "Record GIF", "錄製動圖", "GIF 録画", "GIF 녹화", "Записать GIF", "GIF aufnehmen", "Registra GIF", "Enregistrer un GIF", "Grabar GIF", "Gravar GIF", "Grabar GIF"],
     SelectScene => ["选择背景", "Select scene", "選擇背景", "背景を選択", "배경 선택", "Выбор фона", "Szene wählen", "Scegli sfondo", "Choisir le décor", "Elegir fondo", "Escolher fundo", "Elegir fondo"],
-    GreenScreen => ["绿布", "Green screen", "綠幕", "グリーンバック", "그린 스크린", "Хромакей", "Greenscreen", "Schermo verde", "Fond vert", "Fondo verde", "Fundo verde", "Fondo verde"],
     SaveProject => ["保存项目", "Save project", "儲存專案", "保存", "프로젝트 저장", "Сохранить", "Projekt speichern", "Salva progetto", "Enregistrer", "Guardar proyecto", "Salvar projeto", "Guardar proyecto"],
     Rename => ["重命名", "Rename", "重新命名", "名前を変更", "이름 변경", "Переименовать", "Umbenennen", "Rinomina", "Renommer", "Renombrar", "Renomear", "Renombrar"],
     ExportProjectFile => ["导出项目文件", "Export project file", "匯出專案檔", "プロジェクトを書き出す", "프로젝트 파일 내보내기", "Экспорт проекта", "Projekt exportieren", "Esporta progetto", "Exporter le projet", "Exportar proyecto", "Exportar projeto", "Exportar proyecto"],

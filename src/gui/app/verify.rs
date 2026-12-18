@@ -171,6 +171,9 @@ pub(crate) async fn verify(
                 _ => Mode::Actors,
             };
             app.studio.folds = Default::default();
+            if name == "booth" && width == 1280 {
+                app.studio.section = Section::Motion;
+            }
             app.studio.ratio = if name == "portrait" { 7 } else { 0 };
             app.studio.format = Format::Gif;
             if name.starts_with("hub") {
@@ -307,6 +310,9 @@ pub(crate) async fn verify(
                     feedback::pointer(&mut f, &app.screen, pos, None);
                 }
                 app.render(b, &mut ui, &f, fonts.each_ref())?;
+                if name == "booth" && width == 1280 && step == 34 {
+                    crate::verification::screen(directory, "booth-actions-1280x720")?;
+                }
                 if name == "booth" && width == 1280 && step == 35 {
                     crate::verification::screen(directory, "booth-panels-open-1280x720")?;
                     if !f.hits.iter().any(|h| h.msg == Msg::TogglePanel(false))

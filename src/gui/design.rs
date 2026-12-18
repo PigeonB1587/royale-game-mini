@@ -62,7 +62,7 @@ impl Shape {
             Self::Button => ("lobby/RoundedBackground", 160., 48.),
             Self::ItemOutline => ("studio/BigButtonOutline", 64., 19.),
             Self::BreedOutline => ("studio/BreedsBGOutline", 48., 23.),
-            Self::SceneOutline => ("studio/SceneCardOutline", 84., 17. + OUTLINE_MARGIN),
+            Self::SceneOutline => ("studio/SceneCardOutline", 84., 12. + OUTLINE_MARGIN),
             Self::SpeciesOutline => ("studio/RoundedSquareOutline", 72., 21.),
             Self::Outline => ("studio/RoundedBorderSmaller", 62., 26.),
             Self::Card => ("lobby/RoundedBackground", 160., 17.),

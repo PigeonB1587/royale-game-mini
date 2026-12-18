@@ -1,12 +1,20 @@
 use super::*;
 
+#[derive(Clone, Copy, PartialEq, Eq, Default)]
+enum OverlayPhase {
+    #[default]
+    Closed,
+    Opening,
+    Closing,
+}
+
 #[derive(Default)]
 pub(super) struct Motion {
     page: Option<(Mode, Section, bool, bool)>,
     elapsed: f32,
     last: Vec<(Rect, Paint)>,
     level: f32,
-    closing: bool,
+    phase: OverlayPhase,
 }
 impl Motion {
     pub fn navigate(&mut self, f: &mut Frame, studio: &Studio, screen: &Screen, dt: f32) {
@@ -62,36 +70,47 @@ impl Motion {
         }
     }
     pub fn closing(&self) -> bool {
-        self.closing
+        self.phase == OverlayPhase::Closing
     }
     pub fn update(&mut self, f: &mut Frame, dt: f32) {
         let delta = dt.min(0.05) / CLOSED;
-        self.closing = !f.modal && self.level > 0.;
-        if f.modal {
+        if self.phase == OverlayPhase::Closing && f.modal {
+            self.phase = OverlayPhase::Opening;
             self.level = (self.level + delta).min(1.);
             self.last.clear();
             self.last.extend_from_slice(&f.paint[f.overlay..]);
-        } else if self.closing {
+        } else if self.phase == OverlayPhase::Closing {
             self.level = (self.level - delta).max(0.);
             if self.level == 0. {
                 self.last.clear();
-                self.closing = false;
+                self.phase = OverlayPhase::Closed;
                 return;
             }
-            f.overlay = f.paint.len();
-            f.paint.extend_from_slice(&self.last);
-            f.hits.clear();
-            f.scroll.clear();
-            f.modal = true;
+            self.append_snapshot(f);
+        } else if f.modal {
+            self.phase = OverlayPhase::Opening;
+            self.level = (self.level + delta).min(1.);
+            self.last.clear();
+            self.last.extend_from_slice(&f.paint[f.overlay..]);
+        } else if self.phase == OverlayPhase::Opening && self.level > 0. {
+            self.phase = OverlayPhase::Closing;
+            self.level = (self.level - delta).max(0.);
+            if self.level == 0. {
+                self.last.clear();
+                self.phase = OverlayPhase::Closed;
+                return;
+            }
+            self.append_snapshot(f);
         } else {
             return;
         }
-        let alpha = if self.closing {
-            self.level.powi(3)
+        let (alpha, dy) = if self.phase == OverlayPhase::Closing {
+            let progress = 1. - self.level;
+            (1. - ease_in(progress), 24. * ease_in(progress))
         } else {
-            1. - (1. - self.level).powi(3)
+            let eased = ease_out(self.level);
+            (eased, 24. * (1. - eased))
         };
-        let dy = 24. * (1. - alpha);
         for h in &mut f.hits {
             h.translate(vec2(0., dy));
         }
@@ -114,6 +133,19 @@ impl Motion {
             }
         }
     }
+    fn append_snapshot(&self, f: &mut Frame) {
+        f.overlay = f.paint.len();
+        f.paint.extend_from_slice(&self.last);
+        f.hits.clear();
+        f.scroll.clear();
+        f.modal = true;
+    }
+}
+fn ease_in(t: f32) -> f32 {
+    t.clamp(0., 1.).powi(3)
+}
+fn ease_out(t: f32) -> f32 {
+    1. - ease_in(1. - t)
 }
 fn slide(paint: &mut [(Rect, Paint)], delta: Vec2, alpha: f32) {
     for (r, p) in paint {
@@ -232,10 +264,16 @@ mod tests {
         base.hit(Rect::default(), Msg::Save);
         motion.update(&mut base, 0.02);
         assert!(motion.closing() && base.hits.is_empty() && motion.level < initial);
+        assert!(base.paint[1].0.y > f.paint[1].0.y);
+        let first_close_y = base.paint[1].0.y;
+        let mut next = Frame::new(MIN);
+        motion.update(&mut next, 0.02);
+        assert!(next.paint[1].0.y > first_close_y);
+        let closing_level = motion.level;
         let mut reopened = Frame::new(MIN);
         reopened.dialog(400., 320.);
         motion.update(&mut reopened, 0.02);
         assert!(!motion.closing());
-        assert!((motion.level - initial).abs() < 0.001);
+        assert!(motion.level > closing_level);
     }
 }
