@@ -108,13 +108,9 @@ pub(super) fn view(
     };
     const PITCH: f32 = 52.;
     let w = f.list(List::Settings, area, count, PITCH, 1, offsets);
-    for i in w.first..count.min(w.first + w.count) {
-        let r = Rect::new(
-            area.x,
-            area.y + (i - w.first) as f32 * PITCH - w.shift,
-            area.w,
-            43.,
-        );
+    let visible = w.first..count.min(w.first + w.count);
+    for (row, i) in visible.enumerate() {
+        let r = Rect::new(area.x, area.y + row as f32 * PITCH - w.shift, area.w, 43.);
         if page == Page::General {
             let key = &languages[i];
             let name = LANGUAGES

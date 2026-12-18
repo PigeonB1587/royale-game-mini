@@ -54,7 +54,7 @@ impl Loading {
                 font,
                 Rect::new(panel.x, center.y + 40.0, panel.w, 32.0),
                 status,
-                15,
+                18,
                 WHITE,
             );
         }

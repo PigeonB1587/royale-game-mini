@@ -86,7 +86,11 @@ impl Motion {
         } else {
             return;
         }
-        let alpha = 1. - (1. - self.level).powi(3);
+        let alpha = if self.closing {
+            self.level.powi(3)
+        } else {
+            1. - (1. - self.level).powi(3)
+        };
         let dy = 24. * (1. - alpha);
         for h in &mut f.hits {
             h.translate(vec2(0., dy));

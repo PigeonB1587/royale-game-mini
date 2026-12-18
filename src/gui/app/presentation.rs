@@ -16,7 +16,7 @@ impl App {
             .cache
             .pump(f, matches!(self.screen, Screen::Wardrobe(_)))?;
         set_default_camera();
-        clear_background(INK);
+        clear_background(color_u8!(18, 20, 19, 255));
         match &mut self.screen {
             Screen::Hub => ui.lobby.draw(),
             Screen::Wardrobe(s) => {
