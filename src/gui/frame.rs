@@ -6,6 +6,10 @@ pub(super) const WHEEL_SCALE: f32 = 1.12;
 pub(super) const HANDLE_WIDTH: f32 = 64.;
 pub(super) const MOVE_ICON: &str = "assets/ui/studio/BoothMoveIcon.png";
 pub(super) const EMOTE_HOVER: &str = "assets/ui/studio/EmoteWheelHover.png";
+pub(super) const PANEL_ARROW_LEFT: &str = "assets/ui/studio/MainMenuNewsArrowL.png";
+pub(super) const PANEL_ARROW_LEFT_HOVER: &str = "assets/ui/studio/MainMenuNewsArrowLHover.png";
+pub(super) const PANEL_ARROW_RIGHT: &str = "assets/ui/studio/MainMenuNewsArrowR.png";
+pub(super) const PANEL_ARROW_RIGHT_HOVER: &str = "assets/ui/studio/MainMenuNewsArrowRHover.png";
 
 #[derive(Clone)]
 pub(super) enum Paint {
@@ -207,7 +211,8 @@ impl Frame {
             .push((r, Paint::Text(t.into(), size, c, true, size >= BODY)));
     }
     pub fn left_bold(&mut self, r: Rect, t: impl Into<String>, size: u16, c: Color) {
-        self.paint.push((r, Paint::Text(t.into(), size, c, true, true)));
+        self.paint
+            .push((r, Paint::Text(t.into(), size, c, true, true)));
     }
     pub fn title(&mut self, r: Rect, t: impl Into<String>) {
         self.label(r, t, TITLE, self.palette.text);
@@ -218,6 +223,15 @@ impl Frame {
     pub fn art(&mut self, r: Rect, key: impl Into<String>, c: Color, rot: f32) {
         self.paint
             .push((r, Paint::Image(key.into(), c, rot, 0., None, false)));
+    }
+    pub fn panel_control(&mut self, r: Rect, right: bool, hover: bool, angle: f32) {
+        let key = match (right, hover) {
+            (false, false) => PANEL_ARROW_LEFT,
+            (false, true) => PANEL_ARROW_LEFT_HOVER,
+            (true, false) => PANEL_ARROW_RIGHT,
+            (true, true) => PANEL_ARROW_RIGHT_HOVER,
+        };
+        self.art(r, key, WHITE, angle);
     }
     pub fn tile_backing(
         &mut self,

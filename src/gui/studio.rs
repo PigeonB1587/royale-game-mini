@@ -13,8 +13,12 @@ mod encoder;
 pub(super) use drag::Drag;
 pub(super) use encoder::Encoder;
 
+mod fold;
+pub(super) use fold::Fold;
+
 #[derive(Default)]
 pub(super) struct Studio {
+    pub folds: [Fold; 2],
     pub mode: Mode,
     pub section: Section,
     pub format: Format,
@@ -105,7 +109,7 @@ impl Studio {
         let area = Rect::new(38., 94., 244., s.y - 124.);
         match self.mode {
             Mode::Background => backgrounds(f, b, area, o),
-            Mode::Actors => actor::view(f, b, area, self.section, o),
+            Mode::Actors => actor::view(f, b, area, self.section, o, &self.folds),
             Mode::Capture => self.capture(f, b, area),
         }
     }

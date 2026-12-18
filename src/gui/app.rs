@@ -171,6 +171,9 @@ impl App {
             }
             Screen::Hub => {}
         }
+        for fold in &mut self.studio.folds {
+            fold.tick(dt);
+        }
         Ok(())
     }
     // Submit a fully black frame before creating Spine objects on the render thread.
@@ -229,7 +232,9 @@ impl App {
             if !matches!(msg, Msg::Adjust(_) | Msg::PickTint(..)) {
                 audio::click();
             }
-            if msg == Msg::Dress {
+            if let Msg::TogglePanel(right) = msg {
+                self.studio.folds[usize::from(right)].toggle();
+            } else if msg == Msg::Dress {
                 self.curtain = Some(0.);
             } else if let Msg::LabPage(next) = msg {
                 if let Some(list) = f.scroll.iter().find(|s| s.horizontal()) {

@@ -124,6 +124,7 @@ pub(super) enum Msg {
     Room(bool),
     Species(usize),
     LabPage(bool),
+    TogglePanel(bool),
     Item(usize),
     Clear,
     Cycle(isize),

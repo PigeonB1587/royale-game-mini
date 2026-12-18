@@ -5,7 +5,26 @@ use crate::{
     model::{Action, ReferenceFrame},
 };
 
-pub(super) fn view(f: &mut Frame, b: &Booth, area: Rect, section: Section, o: &Offsets) {
+pub(super) fn view(
+    f: &mut Frame,
+    b: &Booth,
+    area: Rect,
+    section: Section,
+    o: &Offsets,
+    folds: &[Fold; 2],
+) {
+    if let Some(bounds) = folds[0].layout(f, area, false) {
+        characters(f, b, bounds, o);
+    }
+    if let Some(c) = b.selected() {
+        let inspector = Rect::new(f.size.x - area.x - 332., area.y, 332., area.h);
+        if let Some(bounds) = folds[1].layout(f, inspector, true) {
+            details(f, c, bounds, section, o);
+        }
+    }
+}
+
+fn characters(f: &mut Frame, b: &Booth, area: Rect, o: &Offsets) {
     let n = b.active_count();
     let bounds = Rect {
         h: 112. + n.clamp(1, 10) as f32 * 48.,
@@ -61,20 +80,18 @@ pub(super) fn view(f: &mut Frame, b: &Booth, area: Rect, section: Section, o: &O
         f.hit(cell, Msg::Actor(i));
     }
     f.end_list(window);
-    let Some(c) = b.selected() else {
+    if b.selected().is_none() {
         f.label(list, tr(Key::NoCharactersYet), SMALL, f.palette.muted);
-        return;
-    };
+    }
+}
+
+fn details(f: &mut Frame, c: &Character, area: Rect, section: Section, o: &Offsets) {
     let height = match section {
         Section::Motion => 580.,
         Section::Transform => area.h.min(710.),
         Section::Pet => 420.,
     };
-    let r = panel(
-        f,
-        Rect::new(f.size.x - area.x - 332., area.y, 332., height),
-        c.name(),
-    );
+    let r = panel(f, Rect { h: height, ..area }, c.name());
     f.button(row(r, 56.), tr(Key::OpenWardrobe), Msg::Dress, Tone::Accent);
     for (i, (name, msg)) in [
         (tr(Key::Mirror), Msg::Mirror),

@@ -170,6 +170,7 @@ pub(crate) async fn verify(
                 "backgrounds" => Mode::Background,
                 _ => Mode::Actors,
             };
+            app.studio.folds = Default::default();
             app.studio.ratio = if name == "portrait" { 7 } else { 0 };
             app.studio.format = Format::Gif;
             if name.starts_with("hub") {
@@ -306,6 +307,88 @@ pub(crate) async fn verify(
                     feedback::pointer(&mut f, &app.screen, pos, None);
                 }
                 app.render(b, &mut ui, &f, fonts.each_ref())?;
+                if name == "booth" && width == 1280 && step == 35 {
+                    crate::verification::screen(directory, "booth-panels-open-1280x720")?;
+                    if !f.hits.iter().any(|h| h.msg == Msg::TogglePanel(false))
+                        || !f.hits.iter().any(|h| h.msg == Msg::TogglePanel(true))
+                    {
+                        return Err("Missing side panel toggle controls".into());
+                    }
+                    for fold in &mut app.studio.folds {
+                        fold.toggle();
+                        fold.tick(0.056);
+                        fold.toggle(); // A repeated click must not reverse the motion.
+                    }
+                    let moving = app.frame(b, layout::size(), None);
+                    if moving
+                        .hits
+                        .iter()
+                        .any(|h| matches!(h.msg, Msg::TogglePanel(_)))
+                    {
+                        return Err("Panel toggle active during motion".into());
+                    }
+                    app.render(b, &mut ui, &moving, fonts.each_ref())?;
+                    crate::verification::screen(directory, "booth-panels-moving-1280x720")?;
+                    for fold in &mut app.studio.folds {
+                        fold.tick(0.25);
+                    }
+                    let collapsed = app.frame(b, layout::size(), None);
+                    if let Some(blocker) = collapsed.hits.iter().find(|h| {
+                        matches!(
+                            h.msg,
+                            Msg::Actor(_) | Msg::Add | Msg::Dress | Msg::Adjust(_)
+                        ) && h.rect.x >= 0.
+                            && h.rect.x <= layout::size().x
+                    }) {
+                        return Err(format!(
+                            "Collapsed side panel hit remains at {:?}",
+                            blocker.rect
+                        ));
+                    }
+                    app.render(b, &mut ui, &collapsed, fonts.each_ref())?;
+                    crate::verification::screen(directory, "booth-panels-collapsed-1280x720")?;
+                    app.close_requested = true;
+                    app.handle(b, &collapsed)?;
+                    app.modal = Modal::Leave;
+                    app.quitting = true;
+                    let leave = app.frame(b, layout::size(), None);
+                    if app.modal != Modal::Leave
+                        || leave.overlay != collapsed.paint.len()
+                        || leave
+                            .hits
+                            .iter()
+                            .any(|h| matches!(h.msg, Msg::TogglePanel(_)))
+                    {
+                        return Err(
+                            "Exit confirmation changed the collapsed backdrop or leaked hits"
+                                .into(),
+                        );
+                    }
+                    app.render(b, &mut ui, &leave, fonts.each_ref())?;
+                    crate::verification::screen(directory, "booth-panels-exit-1280x720")?;
+                    app.update(b, Msg::Back, 0.)?;
+                    let resumed = app.frame(b, layout::size(), None);
+                    if ![false, true]
+                        .into_iter()
+                        .all(|side| resumed.hits.iter().any(|h| h.msg == Msg::TogglePanel(side)))
+                    {
+                        return Err("Cancel did not restore collapsed arrows".into());
+                    }
+                    for fold in &mut app.studio.folds {
+                        fold.toggle();
+                        fold.tick(0.3);
+                    }
+                    let reopened = app.frame(b, layout::size(), None);
+                    if ![Msg::Add, Msg::Dress]
+                        .iter()
+                        .all(|msg| reopened.hits.iter().any(|h| h.msg == *msg))
+                    {
+                        return Err("Panels did not reopen".into());
+                    }
+                    if std::env::var_os("ROYALE_VERIFY_PANELS_ONLY").is_some() {
+                        return Ok(());
+                    }
+                }
                 if modal == Modal::Emote && matches!(step, 18 | 34) {
                     let page = if step == 18 { 1 } else { 2 };
                     crate::verification::screen(
