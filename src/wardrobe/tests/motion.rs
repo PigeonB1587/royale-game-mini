@@ -227,6 +227,7 @@ fn equip(w: &mut Wardrobe, id: &str, clip: &str) -> SkeletonController {
 fn special_cuts_receive_deformation_in_addition_to_skeletal_motion() {
     let mut w = fixture();
     for (id, slot) in [
+        ("ClothesCottonPanda", "costumes_body"),
         ("ClothesDressPeachBlossom", "costumes_body"),
         ("ClothesPortableConsole", "costumes_body"),
         ("ClothesZongzi", "costumes_body"),

@@ -107,7 +107,7 @@ pub(crate) async fn verify(
 ) -> Result<(), String> {
     let fonts = fonts(font, bold)?;
     let mut ui = Loading::new()?;
-    verify_glass(&mut ui, &fonts)?;
+    verify_panel_blur(&mut ui, &fonts)?;
     let mut app = App::new(b, Preferences::default());
     app.hub.load(crate::project::list()?, None);
     for (width, height) in [
@@ -423,22 +423,19 @@ pub(crate) async fn verify(
     Ok(())
 }
 
-fn verify_glass(ui: &mut Loading, fonts: &[Font; 4]) -> Result<(), String> {
+fn verify_panel_blur(ui: &mut Loading, fonts: &[Font; 4]) -> Result<(), String> {
     let size = layout::size();
     let mut f = Frame::new(size);
-    let area = Rect::new(120., 40., 140., 160.);
-    let window = f.list(List::Dlc, area, 1, 200., 1, &Offsets::default());
-    for (i, shape) in [Shape::Panel, Shape::Settings, Shape::Card]
-        .into_iter()
-        .enumerate()
-    {
+    for (i, shape) in [Shape::Panel, Shape::Settings].into_iter().enumerate() {
         f.shape(
             Rect::new(80., 50. + i as f32 * 48., 180., 46.),
             shape,
             GLASS,
         );
     }
-    // A regular draw after the last blurred card must still be clipped.
+    let area = Rect::new(120., 144., 140., 56.);
+    let window = f.list(List::Dlc, area, 1, 200., 1, &Offsets::default());
+    f.shape(Rect::new(80., 146., 180., 46.), Shape::Card, GLASS);
     f.shape(Rect::new(80., 184., 70., 32.), Shape::Button, RED);
     f.end_list(window);
     let render = |ui: &mut Loading, low_performance| {
@@ -457,22 +454,23 @@ fn verify_glass(ui: &mut Loading, fonts: &[Font; 4]) -> Result<(), String> {
         let y = u32::from(img.height) - 1 - (y * f32::from(img.height) / size.y) as u32;
         img.get_pixel(x, y)
     };
-    for y in [73., 121., 169.] {
+    for y in [73., 121.] {
         let edge = |img| pixel(img, 198., y).r - pixel(img, 202., y).r;
         if edge(&clear) < 0.15 || edge(&blurred) >= edge(&clear) * 0.7 {
-            return Err(format!("Glass did not soften the backdrop at y={y}"));
+            return Err(format!("Panel did not soften the backdrop at y={y}"));
         }
-        if pixel(&blurred, 110., y).r < 0.99 || pixel(&blurred, 160., y).r < 0.28 {
-            return Err(format!(
-                "Glass escaped clipping or sampled the wrong backdrop at y={y}"
-            ));
+    }
+    for x in [198., 202.] {
+        if (pixel(&blurred, x, 169.).r - pixel(&clear, x, 169.).r).abs() > 0.01 {
+            return Err("List card unexpectedly blurs its backdrop".into());
         }
     }
     if pixel(&blurred, 131., 207.).g < 0.99
         || pixel(&blurred, 100., 197.).g < 0.99
+        || pixel(&blurred, 110., 169.).r < 0.99
         || pixel(&blurred, 131., 188.).g > 0.75
     {
-        return Err("Glass left the list's clip disabled".into());
+        return Err("List clipping did not contain the card and button".into());
     }
     Ok(())
 }

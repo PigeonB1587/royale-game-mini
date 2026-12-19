@@ -176,8 +176,11 @@ impl Frame {
     pub fn panel(&mut self, r: Rect, s: Shape) {
         self.panels.push(r);
         let mut color = self.palette.panel;
+        if self.modal {
+            color.a = 0.95;
+        }
         if s == Shape::Settings {
-            color.a = 0.80;
+            color.a = 0.86;
         }
         self.shape(r, s, color);
     }

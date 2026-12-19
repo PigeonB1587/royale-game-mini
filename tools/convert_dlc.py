@@ -139,7 +139,12 @@ class Converter:
         if template in ('sleeve_tshirt_kindergarten', 'sleeve_elf_template'):
             template = 'sleeve_shirt_template'
         native = self.templates.get((slot, template))
-        if native:
+        # The 4.2 Caw Caw dress has a shorter, differently weighted hem.
+        # Keep the padded coat's 3.8 cut to cover the waistband instead of
+        # treating the same template name as interchangeable across rigs.
+        legacy_coat = (slot, template, part['region']) == (
+            'costumes_body', 'dress_CawCaw', 'costumes/dress/cotton_panda')
+        if native and not legacy_coat:
             return dict(slot=slot, template=template, skin=native)
         key = f'dlc/{PACKAGE}/{old}/{template}'
         if key not in self.shapes:

@@ -2583,7 +2583,7 @@
     "spineParts": [
       {
         "slot": "costumes_body",
-        "template": "dress_CawCaw",
+        "template": "dlc/mobile-legacy/costumes_body/dress_CawCaw",
         "skin": "default",
         "region": "dlc/mobile-legacy/costumes/dress/cotton_panda"
       },

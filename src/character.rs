@@ -211,6 +211,14 @@ impl Character {
         self.animation_runtime
             .duration(&self.controller, self.animation.control_track)
     }
+
+    /// Omit slots for one diagnostic capture. The caller must restore the pose
+    /// before returning the character to normal playback.
+    pub(crate) fn omit_slots_for_capture(&mut self, slots: &[&str]) {
+        for slot in slots {
+            self.controller.skeleton.set_attachment(slot, None);
+        }
+    }
 }
 
 /// Replace the whole action, as the Unity controller does when its action changes.

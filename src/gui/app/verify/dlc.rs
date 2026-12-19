@@ -3,7 +3,7 @@
 use super::*;
 use crate::{
     equipment::CategoryKind,
-    model::{Action, Watermark},
+    model::{Action, AnimationData, EquipmentData, LoadoutData, Watermark},
 };
 
 pub(crate) async fn verify_dlc(
@@ -37,10 +37,82 @@ pub(crate) async fn verify_dlc(
     b.characters[0].placement.position[1] = -4.;
     b.characters[0].placement.height = -4.;
     b.characters[0].placement.scale = 1.65;
+    panda_coat(b, dir)?;
     b.characters[0].use_weapon(None)?;
     motion(b, dir)?;
     outfits(b, dir)?;
     umbrellas(b, dir)
+}
+
+fn panda_coat(b: &mut Booth, dir: &Path) -> Result<(), String> {
+    if !b.characters[0].wardrobe().items[1]
+        .iter()
+        .any(|i| i.inventory_id == "ClothesCottonPanda")
+    {
+        return Ok(());
+    }
+    let original = b.characters[0].data();
+    let placement = b.characters[0].placement.clone();
+    let mut fox = original.clone();
+    fox.animal = "CharFox".into();
+    fox.outfits = [
+        "ClothesHalloweenWings",
+        "ClothesCottonPanda",
+        "GlassesSunglassesYellow",
+        "HatKoiFish",
+        "Beard_**Null**",
+    ]
+    .map(str::to_owned);
+    fox.equipment = EquipmentData {
+        weapon: Some("MeleeTulips".into()),
+        emote: Some("EmoteThriller".into()),
+        loadout: Some(LoadoutData {
+            melee: Some("MeleeTulips".into()),
+            emote: "EmoteDanceBasic".into(),
+        }),
+        ..Default::default()
+    };
+    for (name, action, time) in [
+        ("idle", Action::Idle, 0.),
+        ("saved-thriller", Action::Emote, 190.7837),
+    ] {
+        fox.animation = AnimationData::preset(action);
+        fox.animation.paused = true;
+        for track in &mut fox.animation.tracks {
+            track.time = time;
+        }
+        if action == Action::Emote {
+            fox.animation.tracks[0].current_clip = Some("idle/idle_emotes".into());
+            fox.animation.tracks[1].current_clip = Some("emotes/emote_thriller".into());
+        }
+        b.characters[0].restore(&fox, placement.clone())?;
+        let slots = b.characters[0].posed_slots(false);
+        let order = |name| slots.iter().position(|s| s.name == name);
+        let coat = order("costumes_body").ok_or("Missing panda coat body")?;
+        for name in ["tail_base", "tail_extra", "torso"] {
+            if !order(name).is_some_and(|i| i < coat) {
+                return Err(format!("{name} must remain visible behind the coat"));
+            }
+        }
+        let pixels = b.capture_pixels(640, 640)?;
+        image::save_buffer(
+            dir.join(format!("panda-coat-fox-{name}.png")),
+            &pixels,
+            640,
+            640,
+            image::ColorType::Rgba8,
+        )
+        .map_err(|e| e.to_string())?;
+        // The entire torso is covered at these two poses. Removing it in a
+        // second capture must not reveal a waist gap or change the tail.
+        b.characters[0].omit_slots_for_capture(&["torso", "tummy"]);
+        let isolated = b.capture_pixels(640, 640)?;
+        if pixels.iter().zip(isolated).any(|(&a, b)| a.abs_diff(b) > 4) {
+            return Err(format!("Fox torso shows through panda coat at {name}"));
+        }
+    }
+    tracing::info!("Panda coat covers the fox torso without hiding its tail in idle and Thriller");
+    b.characters[0].restore(&original, placement)
 }
 
 async fn round_trip(app: &mut App, b: &mut Booth) -> Result<(), String> {

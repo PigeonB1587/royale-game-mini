@@ -108,7 +108,7 @@ impl Style {
                 if active {
                     SELECTION
                 } else {
-                    color_u8!(28, 29, 33, 202)
+                    color_u8!(28, 29, 33, 248)
                 },
             );
             f.left(

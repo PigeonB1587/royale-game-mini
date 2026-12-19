@@ -21,7 +21,7 @@ pub(super) const DIM: Color = color_u8!(14, 18, 17, 150);
 pub(super) const GLASS: Color = color_u8!(37, 38, 42, 202);
 pub(super) const CONTROL: Color = color_u8!(19, 21, 24, 207);
 pub(super) const CLOSED: f32 = 0.26;
-pub(super) const OUTLINE_MARGIN: f32 = 4.;
+pub(super) const OUTLINE_MARGIN: f32 = 4.5;
 
 #[derive(Clone, Copy)]
 pub(super) struct Palette {
@@ -52,7 +52,6 @@ pub(super) enum Shape {
     SceneOutline,
     Card,
     Settings,
-    CardFill,
 }
 impl Shape {
     // Source borders from Sprite/*.asset. RoundedBackground is 400 PPU, booth art 100.
@@ -65,9 +64,7 @@ impl Shape {
             Self::BreedOutline => ("studio/BreedsBGOutline", 48., 23.),
             Self::SceneOutline => ("studio/SceneCardOutline", 84., 12. + OUTLINE_MARGIN),
             Self::Outline => ("studio/RoundedBorderSmaller", 62., 26.),
-            Self::Card | Self::CardFill | Self::CardOutline => {
-                ("lobby/RoundedBackground", 160., 17.)
-            }
+            Self::Card | Self::CardOutline => ("lobby/RoundedBackground", 160., 17.),
         }
     }
 
@@ -76,14 +73,6 @@ impl Shape {
             // These outlines share the exact outer contour of their backing.
             Self::CardOutline | Self::BreedOutline => card,
             _ => super::layout::inset(card, -OUTLINE_MARGIN),
-        }
-    }
-
-    pub fn blur_radius(self) -> Option<f32> {
-        match self {
-            Self::Settings => Some(4.),
-            Self::Panel | Self::Card => Some(3.),
-            _ => None,
         }
     }
 }
