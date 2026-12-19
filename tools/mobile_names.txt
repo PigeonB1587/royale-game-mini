@@ -1,0 +1,310 @@
+schinese|tchinese|english|japanese|koreana|russian|german|italian|french|spanish|brazilian
+库洛装|庫洛裝|Skeleton Suit|ガイコツスーツ|해골 의상|Костюм скелета|Skelettkostüm|Costume da scheletro|Costume de squelette|Traje de esqueleto|Fantasia de esqueleto
+爱心裤|愛心褲|Heart Boxers|ハート柄パンツ|하트 팬티|Трусы в сердечко|Herzboxer|Boxer a cuori|Caleçon à cœurs|Bóxeres de corazones|Cueca de corações
+春节福衣|春節福衣|Lucky New Year Robe|春節の福衣|춘절 복옷|Счастливый халат|Neujahrsgewand|Veste portafortuna|Robe du Nouvel An|Túnica de la suerte|Túnica da sorte
+财神衣服|財神衣服|God of Wealth Robe|財神の衣|재물신 의상|Наряд бога богатства|Gewand des Reichtumsgotts|Veste del dio della ricchezza|Robe du dieu de la richesse|Túnica del dios de la riqueza|Manto do deus da riqueza
+红色条纹酒保服|紅色條紋酒保服|Red-Striped Bartender|赤縞のバーテンダー服|빨간 줄무늬 바텐더복|Полосатый костюм бармена|Rot gestreifter Barkeeper|Barista a righe rosse|Barman à rayures rouges|Camarero a rayas rojas|Barman de listras vermelhas
+Taptap文化衫|Taptap文化衫|TapTap Tee|TapTap Tシャツ|TapTap 티셔츠|Футболка TapTap|TapTap-Shirt|Maglietta TapTap|T-shirt TapTap|Camiseta TapTap|Camiseta TapTap
+粉色芭蕾服|粉色芭蕾服|Pink Tutu|ピンクのチュチュ|분홍 발레복|Розовая пачка|Rosa Tutu|Tutù rosa|Tutu rose|Tutú rosa|Tutu rosa
+白色芭蕾服|白色芭蕾服|White Tutu|白いチュチュ|하얀 발레복|Белая пачка|Weißes Tutu|Tutù bianco|Tutu blanc|Tutú blanco|Tutu branco
+破壳背带裤|破殼吊帶褲|Hatchling Overalls|ひよこのオーバーオール|병아리 멜빵바지|Комбинезон птенца|Kükenlatzhose|Salopette da pulcino|Salopette poussin|Peto de pollito|Jardineira de pintinho
+桃花裙子|桃花裙子|Peach Blossom Dress|桃の花ドレス|복숭아꽃 원피스|Платье цвета персика|Pfirsichblütenkleid|Abito fiori di pesco|Robe fleur de pêcher|Vestido de flor de durazno|Vestido flor de pêssego
+桃花蓬蓬裙|桃花蓬蓬裙|Peach Blossom Tutu|桃の花のチュチュ|복숭아꽃 튀튀|Персиковая пачка|Pfirsichblüten-Tutu|Tutù fiori di pesco|Tutu fleur de pêcher|Tutú de flor de durazno|Tutu flor de pêssego
+棉花糖服|棉花糖服|Cotton Candy Suit|わたあめスーツ|솜사탕 의상|Сладкая вата|Zuckerwattekostüm|Zucchero filato|Barbe à papa|Algodón de azúcar|Algodão-doce
+恰柠檬沙滩裙|恰檸檬沙灘裙|Lemon Beach Dress|レモンのビーチドレス|레몬 비치 원피스|Лимонный сарафан|Zitronenstrandkleid|Abito da spiaggia al limone|Robe de plage citron|Vestido playero de limón|Vestido de praia de limão
+香脆炸薯条|香脆炸薯條|Crispy Fries|サクサクポテト|바삭한 감자튀김|Хрустящая картошка фри|Knusperpommes|Patatine croccanti|Frites croustillantes|Papas crujientes|Fritas crocantes
+超级掌机|超級掌機|Super Handheld|スーパー携帯ゲーム機|슈퍼 휴대용 게임기|Суперприставка|Super-Handheld|Super console portatile|Super console portable|Superconsola portátil|Superportátil
+女护士制服|女護士制服|Nurse Dress|ナースワンピース|간호사 원피스|Платье медсестры|Krankenschwesterkleid|Abito da infermiera|Robe d’infirmière|Vestido de enfermera|Vestido de enfermeira
+男护士制服|男護士制服|Nurse Scrubs|看護師の白衣|간호사 유니폼|Форма медбрата|Krankenpflegeruniform|Divisa da infermiere|Tenue d’infirmier|Uniforme de enfermero|Uniforme de enfermeiro
+空姐制服|空姐制服|Flight Attendant Uniform|客室乗務員の制服|승무원 제복|Форма стюардессы|Stewardessuniform|Divisa da hostess|Uniforme d’hôtesse|Uniforme de azafata|Uniforme de comissária
+机长制服|機長制服|Pilot Uniform|機長の制服|기장 제복|Форма пилота|Pilotenuniform|Divisa da pilota|Uniforme de pilote|Uniforme de piloto|Uniforme de piloto
+女生办公室制服|女生辦公室制服|Office Skirt Suit|オフィスのスカートスーツ|사무직 치마 정장|Офисный костюм с юбкой|Bürokostüm|Completo con gonna|Tailleur de bureau|Traje de oficina con falda|Conjunto social com saia
+男生办公室制服|男生辦公室制服|Office Trouser Suit|オフィスのパンツスーツ|사무직 바지 정장|Офисный брючный костюм|Büroanzug|Completo da ufficio|Costume de bureau|Traje de oficina|Terno de escritório
+“绝不换弹”衣|「絕不換彈」衣|Never Reload Tee|「リロード禁止」Tシャツ|장전 금지 티셔츠|Футболка «Без перезарядки»|Nie nachladen!|Mai ricaricare!|Pas de recharge !|¡Sin recargar!|Nada de recarregar!
+紫晶矿服|紫晶礦服|Amethyst Miner|アメジスト鉱員服|자수정 광부복|Шахтёр аметистов|Amethyst-Bergmann|Minatore di ametiste|Mineur d’améthyste|Minero de amatistas|Mineiro de ametistas
+纸尿裤|紙尿褲|Diaper|おむつ|기저귀|Подгузник|Windel|Pannolino|Couche|Pañal|Fralda
+龙舟服|龍舟服|Dragon Boat Uniform|ドラゴンボートの衣装|용선 유니폼|Форма гребца|Drachenboottrikot|Divisa da dragon boat|Tenue de bateau-dragon|Uniforme de bote dragón|Uniforme de barco-dragão
+钟馗道服|鍾馗道服|Zhong Kui’s Robe|鍾馗の道服|종규 도복|Халат Чжун Куя|Zhong Kuis Robe|Veste di Zhong Kui|Robe de Zhong Kui|Túnica de Zhong Kui|Manto de Zhong Kui
+白色水波纹汉服|白色水波紋漢服|White Wave Hanfu|白波の漢服|흰 물결 한푸|Белое ханьфу с волнами|Weißes Wellen-Hanfu|Hanfu bianco a onde|Hanfu blanc à vagues|Hanfu blanco de olas|Hanfu branco de ondas
+侠客服|俠客服|Wandering Swordsman|侠客の衣|협객복|Странствующий мечник|Wanderschwertkämpfer|Spadaccino errante|Sabreur errant|Espadachín errante|Espadachim errante
+蝶影迷踪|蝶影迷蹤|Butterfly Mirage|蝶の幻影|나비의 환영|Мираж бабочек|Schmetterlingsillusion|Miraggio di farfalle|Mirage de papillons|Espejismo de mariposas|Miragem de borboletas
+学士服|學士服|Graduation Gown|卒業ガウン|학사복|Мантия выпускника|Abschlussrobe|Toga di laurea|Toge de diplômé|Toga de graduación|Beca de formatura
+粽子服|粽子服|Zongzi Suit|ちまきスーツ|쭝쯔 의상|Костюм цзунцзы|Zongzi-Kostüm|Costume da zongzi|Costume de zongzi|Traje de zongzi|Fantasia de zongzi
+小蜜蜂装|小蜜蜂裝|Little Bee Suit|ミツバチの衣装|꿀벌 의상|Пчёлка|Bienchenkostüm|Apetta|Petite abeille|Abejita|Abelhinha
+铃铛项圈|鈴鐺項圈|Bell Collar|鈴付き首輪|방울 목걸이|Ошейник с бубенчиком|Glöckchenhalsband|Collare con campanello|Collier à grelot|Collar con cascabel|Coleira com guizo
+幼稚园校服|幼稚園校服|Kindergarten Uniform|幼稚園の制服|유치원복|Форма детсада|Kindergartenuniform|Divisa d’asilo|Uniforme de maternelle|Uniforme de jardín|Uniforme de jardim de infância
+祖国的花朵|祖國的花朵|Little Sunflower|小さなひまわり|꼬마 해바라기|Подсолнушек|Kleine Sonnenblume|Piccolo girasole|Petit tournesol|Girasolito|Girassolzinho
+豹纹泳裤|豹紋泳褲|Leopard Trunks|ヒョウ柄海パン|호피 수영복|Леопардовые плавки|Leopardenbadehose|Slip leopardato|Maillot léopard|Bañador de leopardo|Sunga de leopardo
+豹纹比基尼|豹紋比基尼|Leopard Bikini|ヒョウ柄ビキニ|호피 비키니|Леопардовое бикини|Leopardenbikini|Bikini leopardato|Bikini léopard|Bikini de leopardo|Biquíni de leopardo
+星星比基尼|星星比基尼|Star Bikini|星柄ビキニ|별무늬 비키니|Звёздное бикини|Sternenbikini|Bikini a stelle|Bikini étoilé|Bikini de estrellas|Biquíni de estrelas
+蜗牛书包|蝸牛書包|Snail Backpack|カタツムリリュック|달팽이 가방|Рюкзак-улитка|Schneckenrucksack|Zaino lumaca|Sac escargot|Mochila de caracol|Mochila de caracol
+沙滩草裙|沙灘草裙|Hula Skirt|フラスカート|훌라 치마|Юбка хула|Bastrock|Gonna hawaiana|Jupe hawaïenne|Falda hawaiana|Saia havaiana
+夏日甚平羽织|夏日甚平羽織|Summer Jinbei|夏の甚平|여름 진베이|Летний дзимбэй|Sommer-Jinbei|Jinbei estivo|Jinbei d’été|Jinbei de verano|Jinbei de verão
+空谷幽兰|空谷幽蘭|Valley Orchid|谷間の蘭|골짜기의 난초|Орхидея долины|Talorchidee|Orchidea della valle|Orchidée du val|Orquídea del valle|Orquídea do vale
+祥云锦衣|祥雲錦衣|Lucky Cloud Brocade|瑞雲の錦衣|상서로운 구름 비단옷|Облачная парча|Wolkenbrokat|Broc­cato di nuvole|Brocart des nuages|Brocado de nubes|Brocado de nuvens
+夏日郊游连衣裙|夏日郊遊連身裙|Summer Picnic Dress|夏のピクニックドレス|여름 소풍 원피스|Летний сарафан|Picknickkleid|Abito da picnic|Robe de pique-nique|Vestido de pícnic|Vestido de piquenique
+夏日郊游装|夏日郊遊裝|Summer Picnic Outfit|夏のピクニック服|여름 소풍 옷|Наряд для пикника|Sommerpicknick|Tenuta da picnic|Tenue de pique-nique|Atuendo de pícnic|Traje de piquenique
+清新吊带裙|清新吊帶裙|Breezy Sundress|爽やかサンドレス|산뜻한 끈 원피스|Лёгкий сарафан|Luftiges Sommerkleid|Prendisole leggero|Robe légère|Vestido fresco|Vestido leve
+清新背带裤|清新吊帶褲|Breezy Overalls|爽やかオーバーオール|산뜻한 멜빵바지|Лёгкий комбинезон|Luftige Latzhose|Salopette leggera|Salopette légère|Peto ligero|Jardineira leve
+火烈鸟泳圈|紅鶴泳圈|Flamingo Float|フラミンゴ浮き輪|플라밍고 튜브|Круг-фламинго|Flamingo-Schwimmring|Salvagente fenicottero|Bouée flamant rose|Flotador de flamenco|Boia de flamingo
+水晶葡萄队服|水晶葡萄隊服|Crystal Grape Jersey|水晶ブドウチームのユニフォーム|수정 포도 팀복|Форма «Хрустальный виноград»|Kristalltrauben-Trikot|Maglia Uva cristallina|Maillot Raisin cristal|Camiseta Uva Cristal|Camisa Uva Cristal
+甜心草莓队服|甜心草莓隊服|Sweet Strawberry Jersey|いちごチームのユニフォーム|달콤 딸기 팀복|Форма «Сладкая клубника»|Erdbeertrikot|Maglia Dolce fragola|Maillot Fraise douce|Camiseta Fresa Dulce|Camisa Morango Doce
+篮球服|籃球服|Basketball Jersey|バスケユニフォーム|농구복|Баскетбольная форма|Basketballtrikot|Maglia da basket|Maillot de basket|Camiseta de baloncesto|Camisa de basquete
+海滩派对纱笼|海灘派對紗籠|Beach Party Sarong|ビーチパーティーのパレオ|해변 파티 사롱|Пляжный саронг|Strandparty-Sarong|Pareo da festa|Paréo de plage|Pareo playero|Canga de festa
+海滩派对装|海灘派對裝|Beach Party Outfit|ビーチパーティー衣装|해변 파티 의상|Пляжная вечеринка|Strandparty-Outfit|Festa in spiaggia|Fête à la plage|Fiesta en la playa|Festa na praia
+玉米服|玉米服|Corn Suit|トウモロコシスーツ|옥수수 의상|Кукуруза|Maiskostüm|Pannocchia|Épi de maïs|Mazorca|Espiga de milho
+白菜服|白菜服|Cabbage Suit|白菜スーツ|배추 의상|Капуста|Kohlkostüm|Cavolo|Chou chinois|Col china|Repolho
+黄瓜服|黃瓜服|Cucumber Suit|キュウリスーツ|오이 의상|Огурец|Gurkenkostüm|Cetriolo|Concombre|Pepino|Pepino
+森系梨子裙|森系梨子裙|Woodland Pear Dress|森の梨ドレス|숲속 배 원피스|Лесная груша|Waldbirnenkleid|Abito pera selvatica|Robe poire des bois|Vestido de pera silvestre|Vestido de pera silvestre
+映山红背心长裤|映山紅背心長褲|Azalea Vest and Pants|ツツジのベストとズボン|진달래 조끼와 바지|Жилет и брюки «Азалия»|Azaleenweste mit Hose|Gilet e pantaloni azalea|Gilet et pantalon azalée|Chaleco y pantalón azalea|Colete e calça azaleia
+蜜瓜背带裤|蜜瓜吊帶褲|Melon Overalls|メロンオーバーオール|멜론 멜빵바지|Дынный комбинезон|Melonenlatzhose|Salopette melone|Salopette melon|Peto de melón|Jardineira de melão
+浅紫葡萄裙|淺紫葡萄裙|Lilac Grape Dress|薄紫のブドウドレス|연보라 포도 원피스|Сиреневое виноградное платье|Fliederfarbenes Traubenkleid|Abito uva lilla|Robe raisin lilas|Vestido de uva lila|Vestido de uva lilás
+秋影金波|秋影金波|Golden Autumn Ripples|秋の黄金波|가을 금빛 물결|Золотая осень|Goldene Herbstwellen|Onde d’autunno|Reflets d’automne|Ondas de otoño|Ondas de outono
+紫色蝙蝠睡衣|紫色蝙蝠睡衣|Purple Bat Pajamas|紫のコウモリパジャマ|보라 박쥐 잠옷|Фиолетовая пижама летучей мыши|Lila Fledermauspyjama|Pigiama pipistrello viola|Pyjama chauve-souris violet|Pijama de murciélago morado|Pijama de morcego roxo
+黑色蝙蝠睡衣|黑色蝙蝠睡衣|Black Bat Pajamas|黒のコウモリパジャマ|검은 박쥐 잠옷|Чёрная пижама летучей мыши|Schwarzer Fledermauspyjama|Pigiama pipistrello nero|Pyjama chauve-souris noir|Pijama de murciélago negro|Pijama de morcego preto
+兔子睡衣|兔子睡衣|Bunny Pajamas|ウサギパジャマ|토끼 잠옷|Заячья пижама|Hasenpyjama|Pigiama coniglio|Pyjama lapin|Pijama de conejo|Pijama de coelho
+草莓服|草莓服|Strawberry Suit|イチゴスーツ|딸기 의상|Клубника|Erdbeerkostüm|Fragola|Fraise|Fresa|Morango
+兔先生礼服|兔先生禮服|Mr. Rabbit’s Suit|ウサギ紳士の礼服|토끼 신사 예복|Фрак мистера Кролика|Herrn Hasens Frack|Frac del signor Coniglio|Habit de M. Lapin|Traje del Sr. Conejo|Traje do Sr. Coelho
+爱丽丝女仆装|愛麗絲女僕裝|Alice’s Apron Dress|アリスのエプロンドレス|앨리스 앞치마 드레스|Платье Алисы|Alices Schürzenkleid|Abito di Alice|Robe d’Alice|Vestido de Alicia|Vestido de Alice
+小红帽裙|小紅帽裙|Red Riding Hood Dress|赤ずきんのドレス|빨간 모자 원피스|Платье Красной Шапочки|Rotkäppchenkleid|Abito di Cappuccetto Rosso|Robe du Petit Chaperon rouge|Vestido de Caperucita|Vestido da Chapeuzinho
+长靴剑客装|長靴劍客服|Booted Swordsman|長靴の剣士服|장화 신은 검사|Мечник в сапогах|Gestiefelter Fechter|Spadaccino con gli stivali|Bretteur botté|Espadachín con botas|Espadachim de botas
+疯帽子礼服|瘋帽子禮服|Mad Hatter Suit|帽子屋の礼服|모자 장수 예복|Костюм Шляпника|Hutmacheranzug|Abito del Cappellaio|Habit du Chapelier fou|Traje del Sombrerero|Traje do Chapeleiro
+红皇后礼裙|紅皇后禮裙|Red Queen Gown|赤の女王のドレス|붉은 여왕 드레스|Платье Красной королевы|Kleid der Roten Königin|Abito della Regina Rossa|Robe de la Reine rouge|Vestido de la Reina Roja|Vestido da Rainha Vermelha
+稻草人装|稻草人裝|Scarecrow Suit|かかしの衣装|허수아비 의상|Пугало|Vogelscheuche|Spaventapasseri|Épouvantail|Espantapájaros|Espantalho
+阿拉丁装|阿拉丁裝|Aladdin’s Outfit|アラジンの衣装|알라딘 의상|Костюм Аладдина|Aladins Gewand|Abito di Aladino|Tenue d’Aladin|Traje de Aladino|Traje de Aladim
+导演服|導演服|Director’s Outfit|監督の衣装|감독 의상|Костюм режиссёра|Regie-Outfit|Abito da regista|Tenue de réalisateur|Traje de director|Traje de diretor
+摄影师服|攝影師服|Photographer’s Outfit|カメラマンの服|사진작가 의상|Костюм фотографа|Fotografenoutfit|Abito da fotografo|Tenue de photographe|Traje de fotógrafo|Traje de fotógrafo
+清影|清影|Moonlit Silhouette|月影|달그림자|Лунная тень|Mondschatten|Ombra lunare|Ombre lunaire|Sombra lunar|Sombra lunar
+星球王子|星球王子|Planet Prince|星の王子|별의 왕자|Звёздный принц|Sternenprinz|Principe stellare|Prince des étoiles|Príncipe estelar|Príncipe estelar
+圣诞礼物盒|聖誕禮物盒|Christmas Gift Box|クリスマスのプレゼント箱|크리스마스 선물 상자|Рождественский подарок|Weihnachtspaket|Regalo di Natale|Cadeau de Noël|Regalo de Navidad|Presente de Natal
+企鹅服|企鵝服|Penguin Suit|ペンギンスーツ|펭귄 의상|Пингвин|Pinguinkostüm|Pinguino|Manchot|Pingüino|Pinguim
+雪人服|雪人服|Snowman Suit|雪だるまスーツ|눈사람 의상|Снеговик|Schneemannkostüm|Pupazzo di neve|Bonhomme de neige|Muñeco de nieve|Boneco de neve
+冰雪凝光|冰雪凝光|Frostlight|氷雪の輝き|서리빛|Ледяное сияние|Frostlicht|Luce di ghiaccio|Lueur de givre|Brillo helado|Luz glacial
+白鹤服|白鶴服|White Crane Robe|白鶴の衣|백학 의상|Белый журавль|Kranichrobe|Gru bianca|Grue blanche|Grulla blanca|Grou branco
+渔翁服|漁翁服|Fisherman’s Outfit|漁師の服|어부 의상|Костюм рыбака|Fischerkluft|Abito da pescatore|Tenue de pêcheur|Traje de pescador|Traje de pescador
+圣诞树裙|聖誕樹裙|Christmas Tree Dress|クリスマスツリードレス|크리스마스트리 드레스|Платье-ёлка|Weihnachtsbaumkleid|Abito albero di Natale|Robe sapin de Noël|Vestido de árbol navideño|Vestido de árvore de Natal
+熊猫棉服|熊貓棉服|Padded Panda Coat|パンダの綿入れ|판다 패딩|Пуховик панды|Pandasteppjacke|Piumino panda|Doudoune panda|Abrigo de panda|Casaco de panda
+虎娃服|虎娃服|Tiger Boy Outfit|虎っ子の男児服|호랑이 소년 의상|Тигрёнок|Tigerjunge|Tigrotto|Petit tigre|Tigrito|Tigrinho
+虎妞服|虎妞服|Tiger Girl Outfit|虎っ子の女児服|호랑이 소녀 의상|Тигрица|Tigermädchen|Tigrotta|Petite tigresse|Tigrita|Tigrinha
+冰羽夜|冰羽夜|Night of Ice Feathers|氷羽の夜|얼음 깃털의 밤|Ночь ледяных перьев|Eisfedernacht|Notte di piume di ghiaccio|Nuit de plumes de glace|Noche de plumas de hielo|Noite de plumas de gelo
+滑雪服|滑雪服|Ski Suit|スキーウェア|스키복|Лыжный костюм|Skianzug|Tuta da sci|Combinaison de ski|Traje de esquí|Traje de esqui
+暮色礼裙|暮色禮裙|Twilight Gown|黄昏のドレス|황혼 드레스|Сумеречное платье|Abendrotkleid|Abito del crepuscolo|Robe du crépuscule|Vestido del ocaso|Vestido do crepúsculo
+凛冬外套|凜冬外套|Midwinter Coat|厳冬のコート|한겨울 코트|Зимнее пальто|Wintermantel|Cappotto invernale|Manteau d’hiver|Abrigo de invierno|Casaco de inverno
+蒸汽朋克礼服|蒸汽龐克禮服|Steampunk Suit|スチームパンクの礼服|스팀펑크 예복|Стимпанк-костюм|Steampunk-Anzug|Abito steampunk|Costume steampunk|Traje steampunk|Traje steampunk
+鲤鱼裙|鯉魚裙|Koi Dress|鯉のドレス|잉어 원피스|Платье карпа кои|Koikleid|Abito koi|Robe carpe koï|Vestido koi|Vestido de carpa
+大橘休闲服|大橘休閒服|Ginger Cat Casuals|茶トラの普段着|치즈냥이 평상복|Рыжий кот|Freizeitlook Kater|Micio rosso|Chat roux décontracté|Gato naranja informal|Gato laranja casual
+新春吉祥服|新春吉祥服|Auspicious New Year Suit|新春吉祥の衣|새해 길상복|Новогодний костюм|Neujahrsglück|Auguri di Capodanno|Bonne année|Feliz Año Nuevo|Feliz Ano-Novo
+麻辣麻将服|麻辣麻將服|Spicy Mahjong Suit|激辛麻雀スーツ|매운 마작 의상|Острый маджонг|Scharfes Mahjong|Mahjong piccante|Mah-jong épicé|Mahjong picante|Mahjong picante
+山君伏猛|山君伏猛|Mountain Tiger|山の猛虎|산중의 호랑이|Горный тигр|Bergtiger|Tigre di montagna|Tigre des montagnes|Tigre de montaña|Tigre da montanha
+戏曲外套|戲曲外套|Opera Coat|京劇の上着|경극 외투|Оперный плащ|Opernmantel|Mantello d’opera|Manteau d’opéra|Abrigo de ópera|Casaco de ópera
+霸王靠|霸王靠|Warlord’s Opera Armor|覇王の舞台鎧|패왕 무대 갑옷|Доспехи полководца|Feldherrenrüstung|Armatura del condottiero|Armure du conquérant|Armadura del caudillo|Armadura do conquistador
+鱼鳞甲|魚鱗甲|Fish Scale Armor|魚鱗の鎧|비늘 갑옷|Чешуйчатые доспехи|Schuppenpanzer|Armatura a scaglie|Armure d’écailles|Armadura de escamas|Armadura de escamas
+黑色飞鱼服|黑色飛魚服|Black Flying Fish Robe|黒い飛魚服|검은 비어복|Чёрный халат «Летучая рыба»|Schwarze Flugfischrobe|Veste nera del pesce volante|Robe noire au poisson volant|Túnica negra de pez volador|Manto preto de peixe-voador
+霓裳羽衣|霓裳羽衣|Rainbow Feather Robe|虹の羽衣|무지개 깃옷|Радужное оперение|Regenbogenfederkleid|Piume arcobaleno|Plumes arc-en-ciel|Plumas del arcoíris|Plumas de arco-íris
+青花校服|青花校服|Blue Porcelain Uniform|染付の制服|청화 교복|Фарфоровая форма|Porzellanuniform|Divisa di porcellana blu|Uniforme de porcelaine bleue|Uniforme de porcelana azul|Uniforme de porcelana azul
+小生汉服|小生漢服|Young Scholar’s Hanfu|若書生の漢服|선비 한푸|Ханьфу учёного|Gelehrten-Hanfu|Hanfu da studioso|Hanfu de lettré|Hanfu de erudito|Hanfu de estudioso
+龙纹汉服|龍紋漢服|Dragon Hanfu|龍紋の漢服|용무늬 한푸|Ханьфу с драконом|Drachen-Hanfu|Hanfu del drago|Hanfu au dragon|Hanfu de dragón|Hanfu de dragão
+沧澜正装|滄瀾正裝|Ocean Swell Suit|大波の正装|푸른 물결 정장|Морской костюм|Meeresanzug|Abito oceanico|Costume océan|Traje oceánico|Traje oceânico
+夹心饼干服|夾心餅乾服|Sandwich Cookie Suit|サンドクッキースーツ|샌드 쿠키 의상|Печенье с начинкой|Doppelkeks|Biscotto farcito|Biscuit fourré|Galleta rellena|Biscoito recheado
+蘑菇小绅士|蘑菇小紳士|Mushroom Gentleman|キノコの紳士|버섯 신사|Грибной джентльмен|Pilzkavalier|Signor fungo|Monsieur Champignon|Señor Hongo|Senhor Cogumelo
+梨花谣|梨花謠|Pear Blossom Ballad|梨の花の歌|배꽃 노래|Баллада о цветах груши|Birnenblütenlied|Canto dei fiori di pero|Ballade du poirier|Balada del peral|Balada da pereira
+初春之约|初春之約|Spring Rendezvous|早春の約束|봄날의 약속|Весеннее свидание|Frühlingsrendezvous|Incontro di primavera|Rendez-vous printanier|Cita de primavera|Encontro de primavera
+茉莉雅韵|茉莉雅韻|Jasmine Grace|優雅なジャスミン|우아한 재스민|Изящный жасмин|Jasmineleganz|Grazia del gelsomino|Grâce du jasmin|Gracia de jazmín|Graça de jasmim
+春花映霞|春花映霞|Blossoms at Sunset|夕映えの春花|노을빛 봄꽃|Цветы на закате|Blüten im Abendrot|Fiori al tramonto|Fleurs au couchant|Flores al atardecer|Flores ao entardecer
+大金链黑色外套|大金鏈黑色外套|Black Coat with Gold Chain|金鎖の黒いコート|금목걸이 검은 코트|Чёрное пальто с цепью|Schwarzer Mantel mit Goldkette|Cappotto nero con catena|Manteau noir à chaîne d’or|Abrigo negro con cadena de oro|Casaco preto com corrente de ouro
+大金链|大金鏈|Chunky Gold Chain|太い金のネックレス|굵은 금목걸이|Золотая цепь|Dicke Goldkette|Catena d’oro|Grosse chaîne en or|Cadena de oro|Corrente de ouro
+电音卫衣|電音帽T|Electro Hoodie|エレクトロパーカー|일렉트로 후드티|Электрохуди|Elektro-Hoodie|Felpa electro|Sweat électro|Sudadera electro|Moletom eletro
+燃焰夹克|燃焰夾克|Blazing Jacket|炎のジャケット|불꽃 재킷|Огненная куртка|Flammenjacke|Giacca di fuoco|Veste enflammée|Chaqueta en llamas|Jaqueta em chamas
+77号街篮背心|77號街籃背心|Streetball Jersey #77|ストリートバスケ77番|길거리 농구 77번|Стритбол №77|Streetball-Trikot Nr. 77|Canotta n. 77|Maillot streetball nº 77|Camiseta callejera n.º 77|Regata de basquete nº 77
+23号街篮背心|23號街籃背心|Streetball Jersey #23|ストリートバスケ23番|길거리 농구 23번|Стритбол №23|Streetball-Trikot Nr. 23|Canotta n. 23|Maillot streetball nº 23|Camiseta callejera n.º 23|Regata de basquete nº 23
+24号街篮背心|24號街籃背心|Streetball Jersey #24|ストリートバスケ24番|길거리 농구 24번|Стритбол №24|Streetball-Trikot Nr. 24|Canotta n. 24|Maillot streetball nº 24|Camiseta callejera n.º 24|Regata de basquete nº 24
+躁动鼓点舞台服|躁動鼓點舞台服|Wild Beat Stagewear|熱狂ビートのステージ衣装|열정의 비트 무대복|Сценический ритм|Wilder Bühnenbeat|Ritmo scatenato|Rythme sauvage|Ritmo salvaje|Ritmo selvagem
+律动幻音舞台服|律動幻音舞台服|Dreamwave Stagewear|幻音のステージ衣装|환상의 선율 무대복|Сценическая мелодия|Traumklang-Bühnenoutfit|Melodia da sogno|Mélodie de rêve|Melodía de ensueño|Melodia dos sonhos
+街头艺术家|街頭藝術家|Street Artist|ストリートアーティスト|거리 예술가|Уличный художник|Straßenkünstler|Artista di strada|Artiste de rue|Artista callejero|Artista de rua
+周年庆服装|週年慶服裝|Anniversary Outfit|周年記念衣装|기념일 의상|Юбилейный наряд|Jubiläumsoutfit|Abito dell’anniversario|Tenue d’anniversaire|Traje de aniversario|Traje de aniversário
+萌动出击|萌動出擊|Cute Mech Assault|キュートメカ出撃|귀요미 메카 출격|Милый мех в атаке|Süßer Mecha-Angriff|Mecha all’attacco|Méca à l’attaque|Ataque meca adorable|Ataque mecha fofo
+温柔秋意|溫柔秋意|Gentle Autumn|優しい秋|포근한 가을|Нежная осень|Sanfter Herbst|Dolce autunno|Doux automne|Dulce otoño|Doce outono
+温柔秋意围巾|溫柔秋意圍巾|Gentle Autumn Scarf|優しい秋のマフラー|포근한 가을 목도리|Осенний шарф|Herbstschal|Sciarpa d’autunno|Écharpe d’automne|Bufanda de otoño|Cachecol de outono
+魔术师燕尾服|魔術師燕尾服|Magician’s Tailcoat|手品師の燕尾服|마술사 연미복|Фрак фокусника|Zaubererfrack|Frac da mago|Frac de magicien|Frac de mago|Fraque de mágico
+格纹连体衣|格紋連身衣|Checkered Jumpsuit|チェックのつなぎ|체크 점프슈트|Клетчатый комбинезон|Karierter Overall|Tuta a quadri|Combinaison à carreaux|Mono de cuadros|Macacão xadrez
+小丑裙|小丑裙|Clown Dress|ピエロのドレス|광대 원피스|Платье клоуна|Clownkleid|Abito da clown|Robe de clown|Vestido de payaso|Vestido de palhaço
+火柴动物服|火柴動物服|Stick Animal Suit|棒アニマルスーツ|막대 동물 의상|Зверёк из палочек|Strichtierkostüm|Animale stilizzato|Animal bâton|Animal de palitos|Animal de palitos
+小吃摊主背带裤|小吃攤主吊帶褲|Food Vendor Overalls|屋台のオーバーオール|노점상 멜빵바지|Комбинезон торговца|Imbisslatzhose|Salopette da venditore|Salopette de marchand|Peto de vendedor|Jardineira de vendedor
+牛仔帽|牛仔帽|Cowboy Hat|カウボーイハット|카우보이 모자|Ковбойская шляпа|Cowboyhut|Cappello da cowboy|Chapeau de cowboy|Sombrero vaquero|Chapéu de caubói
+迷彩动物头盔|迷彩動物頭盔|Animal Camo Helmet|動物軍の迷彩ヘルメット|동물군 위장 헬멧|Камуфляжная каска зверей|Tier-Tarnhelm|Elmetto mimetico animale|Casque camouflage animal|Casco de camuflaje animal|Capacete camuflado animal
+迷彩弹头队头盔|迷彩彈頭隊頭盔|Rebel Camo Helmet|反乱軍の迷彩ヘルメット|반란군 위장 헬멧|Каска повстанца|Rebellen-Tarnhelm|Elmetto ribelle mimetico|Casque camouflage rebelle|Casco de camuflaje rebelde|Capacete camuflado rebelde
+春节福帽|春節福帽|Lucky New Year Hat|春節の福帽子|춘절 복모자|Счастливая новогодняя шапка|Neujahrshut|Cappello portafortuna|Chapeau du Nouvel An|Gorro de la suerte|Chapéu da sorte
+白色礼帽|白色禮帽|White Top Hat|白いシルクハット|흰 실크해트|Белый цилиндр|Weißer Zylinder|Cilindro bianco|Haut-de-forme blanc|Chistera blanca|Cartola branca
+财神帽|財神帽|God of Wealth Hat|財神の帽子|재물신 모자|Шапка бога богатства|Hut des Reichtumsgotts|Copricapo del dio della ricchezza|Coiffe du dieu de la richesse|Gorro del dios de la riqueza|Gorro do deus da riqueza
+绒球帽|絨球帽|Pom-Pom Hat|ポンポン帽|방울 모자|Шапка с помпонами|Bommelmütze|Berretto con pompon|Bonnet à pompons|Gorro de pompones|Gorro de pompons
+Taptap帽|Taptap帽|TapTap Cap|TapTapキャップ|TapTap 모자|Кепка TapTap|TapTap-Kappe|Berretto TapTap|Casquette TapTap|Gorra TapTap|Boné TapTap
+鸡崽帽|雞崽帽|Chick Cap|ひよこ帽子|병아리 모자|Шапочка цыплёнка|Kükenkappe|Cappello pulcino|Chapeau poussin|Gorro de pollito|Boné de pintinho
+蓝色测试毛帽|藍色測試毛帽|Blue Beta Beanie|青いベータニット帽|파란 베타 비니|Синяя бета-шапка|Blaue Beta-Mütze|Berretto beta blu|Bonnet bêta bleu|Gorro beta azul|Gorro beta azul
+桃花头饰|桃花頭飾|Peach Blossom Hairpiece|桃の花飾り|복숭아꽃 머리 장식|Цветок персика|Pfirsichblütenschmuck|Fiori di pesco|Fleur de pêcher|Adorno de flor de durazno|Enfeite de flor de pêssego
+五彩棉花糖帽|五彩棉花糖帽|Rainbow Cotton Candy Hat|虹色わたあめ帽子|무지개 솜사탕 모자|Радужная сладкая вата|Regenbogenzuckerwatte|Cappello zucchero filato|Chapeau barbe à papa|Gorro de algodón de azúcar|Gorro de algodão-doce
+酸到头了柠檬帽|酸到頭了檸檬帽|Sour Lemon Hat|すっぱいレモン帽子|새콤 레몬 모자|Кислый лимон|Saurer Zitronenhut|Cappello limone aspro|Chapeau citron acidulé|Gorro de limón ácido|Chapéu de limão azedo
+爆浆番茄帽|爆漿番茄帽|Bursting Tomato Hat|はじけるトマト帽子|터지는 토마토 모자|Лопнувший помидор|Platztomatenhut|Cappello pomodoro esplosivo|Tomate éclatée|Tomate explosivo|Tomate explosivo
+康乃馨花环|康乃馨花環|Carnation Crown|カーネーションの花冠|카네이션 화관|Венок из гвоздик|Nelkenkranz|Corona di garofani|Couronne d’œillets|Corona de claveles|Coroa de cravos
+女护士帽|女護士帽|Nurse’s Cap|ナースキャップ|간호사 캡|Чепец медсестры|Schwesternhaube|Cuffia da infermiera|Coiffe d’infirmière|Cofia de enfermera|Touca de enfermeira
+男护士帽|男護士帽|Orderly’s Cap|看護師の帽子|간호사 모자|Шапочка медбрата|Pflegerkappe|Cuffia da infermiere|Calot d’infirmier|Gorro de enfermero|Touca de enfermeiro
+空姐制服帽|空姐制服帽|Flight Attendant Cap|客室乗務員の帽子|승무원 모자|Пилотка стюардессы|Stewardesskappe|Cappello da hostess|Calot d’hôtesse|Gorro de azafata|Quepe de comissária
+机长帽|機長帽|Pilot Cap|機長帽|기장 모자|Фуражка пилота|Pilotenmütze|Berretto da pilota|Casquette de pilote|Gorra de piloto|Quepe de piloto
+仓鼠球帽|倉鼠球帽|Hamster Ball Hat|ハムスターボール帽|햄스터볼 모자|Шар хомяка|Hamsterballhut|Cappello palla da criceto|Chapeau boule de hamster|Sombrero de bola de hámster|Chapéu de bola de hamster
+紫晶矿服帽|紫晶礦服帽|Amethyst Miner Helmet|アメジスト鉱員帽|자수정 광부 모자|Каска шахтёра|Amethyst-Minenhelm|Casco da minatore|Casque de mineur|Casco de minero|Capacete de mineiro
+竹蜻蜓|竹蜻蜓|Bamboo Copter|竹とんぼ|대나무 헬리콥터|Бамбуковый винт|Bambuspropeller|Elica di bambù|Hélice en bambou|Hélice de bambú|Hélice de bambu
+粽子帽|粽子帽|Zongzi Hat|ちまき帽子|쭝쯔 모자|Шапка цзунцзы|Zongzi-Hut|Cappello zongzi|Chapeau zongzi|Gorro de zongzi|Chapéu de zongzi
+大蒜帽|大蒜帽|Garlic Hat|ニンニク帽子|마늘 모자|Чесночная шапка|Knoblauchhut|Cappello d’aglio|Chapeau d’ail|Gorro de ajo|Chapéu de alho
+甜党帽|甜黨帽|Team Sweet Hat|甘党の帽子|달콤파 모자|Шапка сладкоежек|Team Süß|Squadra dolce|Équipe sucrée|Equipo dulce|Time doce
+咸党帽|鹹黨帽|Team Savory Hat|塩味派の帽子|짭짤파 모자|Шапка любителей солёного|Team Salzig|Squadra salata|Équipe salée|Equipo salado|Time salgado
+咸粽子帽|鹹粽子帽|Savory Zongzi Hat|塩味ちまき帽子|짭짤한 쭝쯔 모자|Солёный цзунцзы|Salziger Zongzi-Hut|Zongzi salato|Zongzi salé|Zongzi salado|Zongzi salgado
+甜粽子帽|甜粽子帽|Sweet Zongzi Hat|甘いちまき帽子|달콤한 쭝쯔 모자|Сладкий цзунцзы|Süßer Zongzi-Hut|Zongzi dolce|Zongzi sucré|Zongzi dulce|Zongzi doce
+钟馗帽|鍾馗帽|Zhong Kui’s Hat|鍾馗の帽子|종규 모자|Шляпа Чжун Куя|Zhong Kuis Hut|Cappello di Zhong Kui|Chapeau de Zhong Kui|Sombrero de Zhong Kui|Chapéu de Zhong Kui
+汉代冠|漢代冠|Han Dynasty Crown|漢代の冠|한나라 관|Корона династии Хань|Han-Krone|Corona Han|Couronne Han|Corona Han|Coroa Han
+侠客斗笠|俠客斗笠|Swordsman’s Straw Hat|侠客の笠|협객 삿갓|Соломенная шляпа мечника|Fechterstrohhut|Cappello da spadaccino|Chapeau de sabreur|Sombrero de espadachín|Chapéu de espadachim
+蓝色精巧帽|藍色精巧帽|Dainty Blue Hat|青い小粋な帽子|앙증맞은 파란 모자|Изящная синяя шляпка|Feiner blauer Hut|Cappellino blu|Chapeau bleu raffiné|Sombrerito azul|Chapeuzinho azul
+闪蝶礼帽|閃蝶禮帽|Morpho Butterfly Hat|モルフォ蝶の帽子|모르포나비 모자|Шляпа морфо|Morphofalter-Hut|Cappello farfalla morfo|Chapeau papillon morpho|Sombrero de mariposa morfo|Chapéu de borboleta morfo
+小蜜蜂发箍|小蜜蜂髮箍|Bee Headband|ミツバチカチューシャ|꿀벌 머리띠|Ободок пчёлки|Bienenhaarreif|Cerchietto ape|Serre-tête abeille|Diadema de abeja|Tiara de abelha
+小黄帽|小黃帽|Little Yellow Hat|黄色い通園帽|노란 꼬마 모자|Жёлтая шапочка|Gelbes Hütchen|Cappellino giallo|Petit chapeau jaune|Sombrerito amarillo|Chapeuzinho amarelo
+花花发箍|花花髮箍|Flower Headband|花のカチューシャ|꽃 머리띠|Цветочный ободок|Blumenhaarreif|Cerchietto floreale|Serre-tête fleuri|Diadema floral|Tiara floral
+青蛙帽|青蛙帽|Frog Hat|カエル帽子|개구리 모자|Шапка лягушки|Froschmütze|Cappello rana|Bonnet grenouille|Gorro de rana|Gorro de sapo
+蜗牛头盔|蝸牛頭盔|Snail Helmet|カタツムリヘルメット|달팽이 헬멧|Шлем улитки|Schneckenhelm|Casco lumaca|Casque escargot|Casco de caracol|Capacete de caracol
+夏日凉风帽|夏日涼風帽|Summer Fan Visor|夏の扇風機バイザー|여름 선풍기 모자|Козырёк с вентилятором|Ventilatorkappe|Visiera con ventola|Visière ventilée|Visera con ventilador|Viseira com ventilador
+沙滩花环|沙灘花環|Beach Flower Crown|浜辺の花冠|해변 화관|Пляжный венок|Strandblumenkranz|Corona tropicale|Couronne tropicale|Corona tropical|Coroa tropical
+元气头带|元氣頭帶|Power Headband|元気ハチマキ|활력 머리띠|Бодрая повязка|Power-Stirnband|Fascia energica|Bandeau tonique|Cinta de energía|Faixa de energia
+绒绒头饰|絨絨頭飾|Fluffy Hairpiece|ふわふわ髪飾り|보송한 머리 장식|Пушистое украшение|Flauschhaarschmuck|Fermaglio soffice|Coiffe duveteuse|Adorno esponjoso|Enfeite fofinho
+明制大帽|明制大帽|Ming Dynasty Hat|明代の大帽|명나라 모자|Шляпа династии Мин|Ming-Hut|Cappello Ming|Chapeau Ming|Sombrero Ming|Chapéu Ming
+夏日郊游草帽|夏日郊遊草帽|Summer Picnic Straw Hat|夏の麦わら帽子|여름 밀짚모자|Летняя соломенная шляпа|Sommerstrohhut|Paglietta estiva|Canotier d’été|Sombrero de paja veraniego|Chapéu de palha de verão
+菠萝帽|鳳梨帽|Pineapple Hat|パイナップル帽子|파인애플 모자|Шапка-ананас|Ananashut|Cappello ananas|Chapeau ananas|Gorro de piña|Chapéu de abacaxi
+波点帽子|圓點帽子|Polka Dot Hat|水玉帽子|물방울무늬 모자|Шляпа в горошек|Punktehut|Cappello a pois|Chapeau à pois|Sombrero de lunares|Chapéu de bolinhas
+波点蝴蝶结|圓點蝴蝶結|Polka Dot Bow|水玉リボン|물방울무늬 리본|Бант в горошек|Punkteschleife|Fiocco a pois|Nœud à pois|Lazo de lunares|Laço de bolinhas
+小螃蟹发箍|小螃蟹髮箍|Crab Headband|カニのカチューシャ|꽃게 머리띠|Ободок крабика|Krabbenhaarreif|Cerchietto granchio|Serre-tête crabe|Diadema de cangrejo|Tiara de caranguejo
+水晶葡萄队头盔|水晶葡萄隊頭盔|Crystal Grape Helmet|水晶ブドウのヘルメット|수정 포도 헬멧|Шлем «Хрустальный виноград»|Kristalltraubenhelm|Casco Uva cristallina|Casque Raisin cristal|Casco Uva Cristal|Capacete Uva Cristal
+甜心草莓队头盔|甜心草莓隊頭盔|Sweet Strawberry Helmet|いちごのヘルメット|달콤 딸기 헬멧|Шлем «Сладкая клубника»|Erdbeerhelm|Casco Dolce fragola|Casque Fraise douce|Casco Fresa Dulce|Capacete Morango Doce
+甜筒帽|甜筒帽|Ice Cream Cone Hat|アイスコーン帽子|아이스크림콘 모자|Шапка-рожок|Eiswaffelhut|Cappello cono gelato|Chapeau cornet de glace|Gorro de helado|Chapéu de sorvete
+斑点蝴蝶结发卡|斑點蝴蝶結髮夾|Spotted Bow Clip|ドット柄リボンピン|땡땡이 리본 핀|Заколка-бантик в горошек|Punkteschleifenspange|Fermaglio a pois|Barrette à pois|Broche de lunares|Presilha de bolinhas
+窝窝蛋帽子|窩窩蛋帽子|Egg Nest Hat|鳥の巣帽子|알 둥지 모자|Шляпа-гнездо|Eiernesthut|Cappello nido|Chapeau nid|Sombrero de nido|Chapéu de ninho
+鸭梨山大帽|鴨梨山大帽|Pear Pressure Hat|プレッシャー梨帽子|부담스러운 배 모자|Шапка-груша|Birnenhut|Cappello pera|Chapeau poire|Gorro de pera|Chapéu de pera
+火辣辣帽|火辣辣帽|Hot Chili Hat|激辛トウガラシ帽子|매운 고추 모자|Острый перчик|Chilihut|Cappello peperoncino|Chapeau piment|Gorro de chile|Chapéu de pimenta
+蜜瓜贝雷帽|蜜瓜貝雷帽|Melon Beret|メロンベレー|멜론 베레모|Дынный берет|Melonenbarett|Basco melone|Béret melon|Boina de melón|Boina de melão
+葡萄爆炸头|葡萄爆炸頭|Grape Afro|ブドウアフロ|포도 아프로|Виноградное афро|Traubenafro|Afro d’uva|Afro raisin|Afro de uvas|Afro de uvas
+苹果贝雷帽|蘋果貝雷帽|Apple Beret|リンゴベレー|사과 베레모|Яблочный берет|Apfelbarett|Basco mela|Béret pomme|Boina de manzana|Boina de maçã
+圆月髻|圓月髻|Full Moon Buns|満月のお団子ヘア|보름달 만두머리|Лунные пучки|Vollmonddutt|Chignon lunare|Chignon de pleine lune|Moños de luna llena|Coques de lua cheia
+紫色蝙蝠睡帽|紫色蝙蝠睡帽|Purple Bat Nightcap|紫のコウモリのナイトキャップ|보라 박쥐 수면모자|Фиолетовый колпак летучей мыши|Lila Fledermausmütze|Berretto pipistrello viola|Bonnet chauve-souris violet|Gorro de murciélago morado|Gorro de morcego roxo
+黑色蝙蝠睡帽|黑色蝙蝠睡帽|Black Bat Nightcap|黒のコウモリのナイトキャップ|검은 박쥐 수면모자|Чёрный колпак летучей мыши|Schwarze Fledermausmütze|Berretto pipistrello nero|Bonnet chauve-souris noir|Gorro de murciélago negro|Gorro de morcego preto
+绷带猫咪帽|繃帶貓咪帽|Bandaged Cat Hat|包帯ネコ帽子|붕대 고양이 모자|Кот в бинтах|Verbandkatzenmütze|Gatto bendato|Chat bandé|Gato vendado|Gato enfaixado
+绷带熊帽|繃帶熊帽|Bandaged Bear Hat|包帯クマ帽子|붕대 곰 모자|Мишка в бинтах|Verbandbärenmütze|Orso bendato|Ours bandé|Oso vendado|Urso enfaixado
+月饼趴趴兔|月餅趴趴兔|Mooncake Bunny|月餅の上のウサギ|월병 토끼|Зайчик на прянике|Mondkuchenhase|Coniglio sul dolce lunare|Lapin sur gâteau de lune|Conejo de pastel lunar|Coelho do bolo lunar
+兔子发带|兔子髮帶|Bunny Headband|ウサギヘアバンド|토끼 헤어밴드|Заячья повязка|Hasenstirnband|Fascia coniglio|Bandeau lapin|Cinta de conejo|Faixa de coelho
+报纸帽|報紙帽|Newspaper Hat|新聞紙の帽子|신문지 모자|Газетная шапка|Zeitungshut|Cappello di giornale|Chapeau en journal|Sombrero de periódico|Chapéu de jornal
+兔先生礼帽|兔先生禮帽|Mr. Rabbit’s Top Hat|ウサギ紳士のシルクハット|토끼 신사 실크해트|Цилиндр мистера Кролика|Herrn Hasens Zylinder|Cilindro del signor Coniglio|Chapeau de M. Lapin|Chistera del Sr. Conejo|Cartola do Sr. Coelho
+爱丽丝头饰|愛麗絲頭飾|Alice’s Headband|アリスの髪飾り|앨리스 머리띠|Ободок Алисы|Alices Haarreif|Cerchietto di Alice|Serre-tête d’Alice|Diadema de Alicia|Tiara de Alice
+小红帽兜帽|小紅帽兜帽|Little Red Hood|赤ずきんのフード|빨간 두건|Красная шапочка|Rote Kapuze|Cappuccio rosso|Chaperon rouge|Capucha roja|Capuz vermelho
+长靴剑客帽|長靴劍客帽|Booted Swordsman Hat|長靴の剣士の帽子|장화 신은 검사 모자|Шляпа мечника|Fechterhut|Cappello da duellante|Chapeau de bretteur|Sombrero de duelista|Chapéu de duelista
+疯帽子礼帽|瘋帽子禮帽|Mad Hatter’s Hat|帽子屋のシルクハット|모자 장수 모자|Цилиндр Шляпника|Hutmacherzylinder|Cilindro del Cappellaio|Chapeau du Chapelier fou|Chistera del Sombrerero|Cartola do Chapeleiro
+红皇后王冠|紅皇后王冠|Red Queen Crown|赤の女王の王冠|붉은 여왕 왕관|Корона Красной королевы|Krone der Roten Königin|Corona della Regina Rossa|Couronne de la Reine rouge|Corona de la Reina Roja|Coroa da Rainha Vermelha
+稻草人帽|稻草人帽|Scarecrow Hat|かかしの帽子|허수아비 모자|Шляпа пугала|Vogelscheuchenhut|Cappello da spaventapasseri|Chapeau d’épouvantail|Sombrero de espantapájaros|Chapéu de espantalho
+阿拉丁帽|阿拉丁帽|Aladdin’s Turban|アラジンのターバン|알라딘 터번|Тюрбан Аладдина|Aladins Turban|Turbante di Aladino|Turban d’Aladin|Turbante de Aladino|Turbante de Aladim
+猎人帽子|獵人帽子|Hunter Hat|ハンター帽|사냥꾼 모자|Шапка охотника|Jägerhut|Cappello da cacciatore|Chapeau de chasseur|Sombrero de cazador|Chapéu de caçador
+躲藏者帽子|躲藏者帽子|Hider Hat|隠れ役の帽子|숨는 팀 모자|Шапка прячущегося|Versteckhut|Cappello mimetico|Chapeau de cachette|Sombrero de escondite|Chapéu de esconderijo
+万圣发饰|萬聖髮飾|Halloween Hair Bow|ハロウィンリボン|핼러윈 리본|Бант на Хэллоуин|Halloweenschleife|Fiocco di Halloween|Nœud d’Halloween|Lazo de Halloween|Laço de Halloween
+导演帽|導演帽|Director’s Cap|監督帽|감독 모자|Кепка режиссёра|Regiekappe|Berretto da regista|Casquette de réalisateur|Gorra de director|Boné de diretor
+摄影师帽|攝影師帽|Photographer’s Hat|カメラマンの帽子|사진작가 모자|Шляпа фотографа|Fotografenhut|Cappello da fotografo|Chapeau de photographe|Sombrero de fotógrafo|Chapéu de fotógrafo
+星澜|星瀾|Starlit Waves|星の波|별빛 물결|Звёздные волны|Sternenwellen|Onde stellate|Vagues étoilées|Olas estelares|Ondas estelares
+小王子王冠|小王子王冠|Little Prince Crown|小さな王子の王冠|어린 왕자 왕관|Корона маленького принца|Prinzenkrone|Corona del principino|Couronne du petit prince|Corona del principito|Coroa do pequeno príncipe
+圣诞礼盒帽|聖誕禮盒帽|Christmas Gift Hat|クリスマスプレゼント帽|크리스마스 선물 모자|Шапка-подарок|Geschenkhut|Cappello regalo|Chapeau cadeau|Gorro de regalo|Gorro de presente
+企鹅帽|企鵝帽|Penguin Hood|ペンギンフード|펭귄 모자|Капюшон пингвина|Pinguinkapuze|Cappuccio pinguino|Capuche manchot|Capucha de pingüino|Capuz de pinguim
+铃铛花环|鈴鐺花環|Jingle Bell Wreath|鈴のリース|방울 화관|Венок с бубенцами|Glöckchenkranz|Ghirlanda di campanelli|Couronne à grelots|Corona de cascabeles|Guirlanda de guizos
+雪人帽|雪人帽|Snowman Hat|雪だるま帽子|눈사람 모자|Шапка снеговика|Schneemannmütze|Cappello pupazzo di neve|Bonnet bonhomme de neige|Gorro de muñeco de nieve|Gorro de boneco de neve
+纯白冬日|純白冬日|Winter White|純白の冬|새하얀 겨울|Белая зима|Winterweiß|Bianco inverno|Blanc d’hiver|Blanco invierno|Inverno branco
+白鹤头饰|白鶴頭飾|White Crane Hairpiece|白鶴の髪飾り|백학 머리 장식|Украшение «Белый журавль»|Kranichschmuck|Fermaglio gru bianca|Coiffe grue blanche|Adorno de grulla blanca|Enfeite de grou branco
+渔翁帽|漁翁帽|Fisherman’s Hat|漁師の笠|어부 삿갓|Шляпа рыбака|Fischerhut|Cappello da pescatore|Chapeau de pêcheur|Sombrero de pescador|Chapéu de pescador
+熊猫毛绒帽|熊貓毛絨帽|Plush Panda Hat|もこもこパンダ帽|판다 털모자|Плюшевая панда|Plüschpandamütze|Panda di peluche|Bonnet panda en peluche|Gorro de panda de peluche|Gorro de panda de pelúcia
+虎娃帽|虎娃帽|Tiger Boy Hat|虎っ子の男児帽|호랑이 소년 모자|Шапка тигрёнка|Tigerjungenmütze|Cappello tigrotto|Bonnet petit tigre|Gorro de tigrito|Gorro de tigrinho
+虎妞帽|虎妞帽|Tiger Girl Hat|虎っ子の女児帽|호랑이 소녀 모자|Шапка тигрицы|Tigermädchenmütze|Cappello tigrotta|Bonnet petite tigresse|Gorro de tigrita|Gorro de tigrinha
+滑雪头盔|滑雪頭盔|Ski Helmet|スキーヘルメット|스키 헬멧|Лыжный шлем|Skihelm|Casco da sci|Casque de ski|Casco de esquí|Capacete de esqui
+毛绒斗篷帽|毛絨斗篷帽|Fuzzy Cape Hood|ふわふわマントフード|털 망토 후드|Меховой капюшон|Plüschkapuze|Cappuccio di peluche|Capuche en peluche|Capucha de peluche|Capuz de pelúcia
+霜雪宽檐帽|霜雪寬簷帽|Frosted Wide-Brim Hat|霜雪のつば広帽子|서리 챙모자|Широкополая снежная шляпа|Breiter Schneehut|Cappello di brina a tesa larga|Chapeau givré à large bord|Sombrero nevado de ala ancha|Chapéu nevado de aba larga
+机械礼帽|機械禮帽|Clockwork Top Hat|機械仕掛けのシルクハット|기계식 실크해트|Механический цилиндр|Uhrwerkzylinder|Cilindro meccanico|Haut-de-forme mécanique|Chistera mecánica|Cartola mecânica
+锦鲤头饰|錦鯉頭飾|Koi Hairpiece|錦鯉の髪飾り|비단잉어 머리 장식|Украшение с кои|Koi-Haarschmuck|Fermaglio koi|Barrette koï|Adorno koi|Enfeite de carpa
+锦鲤头套|錦鯉頭套|Koi Hood|錦鯉のかぶりもの|비단잉어 후드|Капюшон кои|Koikapuze|Cappuccio koi|Capuche koï|Capucha koi|Capuz de carpa
+新春吉祥帽|新春吉祥帽|Auspicious New Year Cap|新春吉祥の帽子|새해 길상모|Новогодняя шапочка|Festtagskappe|Berretto di Capodanno|Bonnet du Nouvel An|Gorro de Año Nuevo|Gorro de Ano-Novo
+红中头饰|紅中頭飾|Red Dragon Mahjong Pin|麻雀の中の髪飾り|홍중 머리핀|Красный дракон маджонга|Roter Mahjongdrache|Drago rosso del mahjong|Dragon rouge de mah-jong|Dragón rojo de mahjong|Dragão vermelho de mahjong
+寅岁|寅歲|Year of the Tiger|寅年|호랑이해|Год тигра|Jahr des Tigers|Anno della tigre|Année du tigre|Año del Tigre|Ano do Tigre
+母体僵尸鸡头套|母體殭屍雞頭套|Alpha Zombie Chicken Hood|親ゾンビニワトリの頭|숙주 좀비 닭 탈|Голова альфа-зомби-курицы|Alpha-Zombiehuhnmaske|Gallina zombi alfa|Poule zombie alpha|Pollo zombi alfa|Galinha zumbi alfa
+普通僵尸鸡头套|普通殭屍雞頭套|Zombie Chicken Hood|ゾンビニワトリの頭|좀비 닭 탈|Голова зомби-курицы|Zombiehuhnmaske|Gallina zombi|Poule zombie|Pollo zombi|Galinha zumbi
+脸谱面具|臉譜面具|Opera Mask|京劇の面|경극 가면|Оперная маска|Opernmaske|Maschera d’opera|Masque d’opéra|Máscara de ópera|Máscara de ópera
+霸王盔|霸王盔|Warlord Helmet|覇王の兜|패왕 투구|Шлем полководца|Feldherrenhelm|Elmo del condottiero|Casque du conquérant|Casco del caudillo|Elmo do conquistador
+如意冠|如意冠|Ruyi Crown|如意冠|여의관|Корона жуи|Ruyi-Krone|Corona Ruyi|Couronne Ruyi|Corona Ruyi|Coroa Ruyi
+幞头|幞頭|Futou Cap|幞頭|복두|Шапка футoу|Futou-Kappe|Copricapo futou|Coiffe futou|Gorro futou|Gorro futou
+飘飘抹额|飄飄抹額|Flowing Headband|なびく額帯|휘날리는 이마띠|Развевающаяся лента|Flatterndes Stirnband|Fascia svolazzante|Bandeau flottant|Cinta ondeante|Faixa esvoaçante
+学生发箍|學生髮箍|Student Headband|学生のカチューシャ|학생 머리띠|Школьный ободок|Schülerhaarreif|Cerchietto scolastico|Serre-tête scolaire|Diadema escolar|Tiara escolar
+儒巾|儒巾|Scholar’s Cap|儒者の頭巾|유생건|Шапка учёного|Gelehrtenkappe|Berretto da studioso|Coiffe de lettré|Gorro de erudito|Gorro de estudioso
+舞龙头套|舞龍頭套|Dragon Dance Head|龍舞のかぶりもの|용춤 가면|Голова танцующего дракона|Drachentanzmaske|Testa del drago danzante|Tête de dragon dansant|Cabeza de dragón danzante|Cabeça de dragão dançante
+金元宝帽|金元寶帽|Gold Ingot Hat|金元宝の帽子|금원보 모자|Золотой слиток|Goldbarrenhut|Cappello lingotto d’oro|Chapeau lingot d’or|Sombrero de lingote de oro|Chapéu de lingote de ouro
+巧克力酱帽|巧克力醬帽|Chocolate Syrup Hat|チョコソース帽子|초콜릿 시럽 모자|Шоколадная глазурь|Schokogusshut|Cappello al cioccolato|Chapeau au chocolat|Gorro de chocolate|Chapéu de chocolate
+叶间新蕊|葉間新蕊|Bud Among Leaves|葉陰のつぼみ|잎새 속 꽃봉오리|Бутон в листве|Knospe im Laub|Bocciolo tra le foglie|Bouton dans le feuillage|Capullo entre hojas|Botão entre folhas
+忆春花|憶春花|Spring Memories|春花の思い出|봄꽃의 추억|Память о весне|Frühlingserinnerung|Ricordi di primavera|Souvenirs de printemps|Recuerdos de primavera|Lembranças da primavera
+青萝|青蘿|Green Vines|緑のつる|푸른 덩굴|Зелёная лоза|Grüne Ranken|Rampicanti verdi|Lianes vertes|Enredaderas verdes|Trepadeiras verdes
+思杜鹃|思杜鵑|Azalea Dreams|ツツジの想い|그리운 진달래|Мечты об азалии|Azaleentraum|Sogni di azalee|Rêves d’azalées|Sueños de azaleas|Sonhos de azaleias
+小雏菊|小雛菊|Little Daisy|小さなデイジー|작은 데이지|Маргаритка|Gänseblümchen|Margheritina|Pâquerette|Margarita|Margaridinha
+电音兜帽|電音兜帽|Electro Hood|エレクトロフード|일렉트로 후드|Электрокапюшон|Elektrokapuze|Cappuccio electro|Capuche électro|Capucha electro|Capuz eletro
+燃焰耳机|燃焰耳機|Flame Headphones|炎のヘッドホン|불꽃 헤드폰|Огненные наушники|Flammenkopfhörer|Cuffie infuocate|Casque enflammé|Auriculares en llamas|Fones em chamas
+77号街篮头巾|77號街籃頭巾|Streetball Bandana #77|ストリートバスケ77番バンダナ|길거리 농구 77번 두건|Бандана №77|Streetball-Tuch Nr. 77|Bandana n. 77|Bandana nº 77|Pañuelo n.º 77|Bandana nº 77
+23号棒球帽|23號棒球帽|Baseball Cap #23|23番野球帽|23번 야구 모자|Бейсболка №23|Baseballkappe Nr. 23|Cappellino n. 23|Casquette nº 23|Gorra n.º 23|Boné nº 23
+24号发带|24號髮帶|Headband #24|24番ヘアバンド|24번 헤어밴드|Повязка №24|Stirnband Nr. 24|Fascia n. 24|Bandeau nº 24|Cinta n.º 24|Faixa nº 24
+躁动鼓点耳麦|躁動鼓點耳麥|Wild Beat Headset|熱狂ビートのヘッドセット|열정의 비트 헤드셋|Гарнитура «Дикий ритм»|Wilder-Beat-Headset|Cuffie ritmo scatenato|Micro-casque rythme sauvage|Diadema ritmo salvaje|Headset ritmo selvagem
+律动幻音耳麦|律動幻音耳麥|Dreamwave Headset|幻音のヘッドセット|환상의 선율 헤드셋|Гарнитура «Мелодия грёз»|Traumklang-Headset|Cuffie melodia da sogno|Micro-casque mélodie de rêve|Diadema melodía de ensueño|Headset melodia dos sonhos
+涂鸦头带|塗鴉頭帶|Graffiti Headband|落書きヘアバンド|그래피티 머리띠|Повязка с граффити|Graffitistirnband|Fascia graffiti|Bandeau graffiti|Cinta de grafiti|Faixa de grafite
+周年庆帽子|週年慶帽子|Anniversary Cap|周年記念キャップ|기념일 모자|Юбилейная кепка|Jubiläumskappe|Berretto dell’anniversario|Casquette d’anniversaire|Gorra de aniversario|Boné de aniversário
+心动信号|心動信號|Heartbeat Signal|ときめきシグナル|두근두근 신호|Сигнал сердца|Herzklopfen|Segnale del cuore|Signal du cœur|Señal del corazón|Sinal do coração
+魔术师高帽|魔術師高帽|Magician’s Top Hat|手品師のシルクハット|마술사 실크해트|Цилиндр фокусника|Zaubererzylinder|Cilindro da mago|Haut-de-forme de magicien|Chistera de mago|Cartola de mágico
+杂耍爆炸头|雜耍爆炸頭|Juggler’s Afro|ジャグラーアフロ|저글러 아프로|Афро жонглёра|Jongleur-Afro|Afro da giocoliere|Afro de jongleur|Afro de malabarista|Afro de malabarista
+小丑尖帽|小丑尖帽|Pointed Clown Hat|ピエロのとんがり帽子|광대 꼬깔모자|Колпак клоуна|Clownzipfelmütze|Cappello a punta da clown|Chapeau pointu de clown|Gorro de payaso|Chapéu de palhaço
+火柴动物帽|火柴動物帽|Stick Animal Hood|棒アニマルのフード|막대 동물 후드|Капюшон зверька из палочек|Strichtierkapuze|Cappuccio animale stilizzato|Capuche animal bâton|Capucha de animal de palitos|Capuz de animal de palitos
+塔克帽子|塔克帽子|Taco Hat|タコス帽子|타코 모자|Шапка тако|Tacohut|Cappello taco|Chapeau taco|Sombrero de taco|Chapéu de taco
+财神胡|財神鬍|God of Wealth Beard|財神のひげ|재물신 수염|Борода бога богатства|Bart des Reichtumsgotts|Barba del dio della ricchezza|Barbe du dieu de la richesse|Barba del dios de la riqueza|Barba do deus da riqueza
+奶嘴|奶嘴|Pacifier|おしゃぶり|공갈젖꼭지|Соска|Schnuller|Ciuccio|Tétine|Chupete|Chupeta
+元气腮红|元氣腮紅|Rosy Cheeks|元気なほっぺ|발그레한 볼|Румянец|Rote Bäckchen|Guance rosee|Joues roses|Mejillas rosadas|Bochechas rosadas
+鼻涕泡|鼻涕泡|Snot Bubble|鼻ちょうちん|콧물방울|Пузырь из носа|Rotzblase|Bolla al naso|Bulle au nez|Burbuja de mocos|Bolha de meleca
+口罩|口罩|Face Mask|マスク|마스크|Маска|Mundschutz|Mascherina|Masque|Mascarilla|Máscara
+月亮贴纸|月亮貼紙|Moon Sticker|月のシール|달 스티커|Наклейка луны|Mondaufkleber|Adesivo luna|Autocollant lune|Pegatina de luna|Adesivo de lua
+凝海|凝海|Still Sea|静かな海|고요한 바다|Тихое море|Stilles Meer|Mare calmo|Mer calme|Mar en calma|Mar tranquilo
+不亦乐虎|不亦樂虎|Happy Tiger|ごきげんタイガー|신나는 호랑이|Весёлый тигр|Fröhlicher Tiger|Tigre allegra|Tigre joyeux|Tigre feliz|Tigre feliz
+油彩面饰|油彩面飾|Opera Face Paint|京劇の隈取り|경극 분장|Оперный грим|Opernschminke|Trucco d’opera|Maquillage d’opéra|Maquillaje de ópera|Maquiagem de ópera
+霸王髯口|霸王髯口|Warlord’s Beard|覇王の付けひげ|패왕 수염|Борода полководца|Feldherrenbart|Barba del condottiero|Barbe du conquérant|Barba del caudillo|Barba do conquistador
+电音口罩|電音口罩|Electro Mask|エレクトロマスク|일렉트로 마스크|Электромаска|Elektromaske|Maschera electro|Masque électro|Máscara electro|Máscara eletro
+漆彩面饰|漆彩面飾|Paint Splash|ペイントスプラッシュ|페인트 얼룩|Брызги краски|Farbspritzer|Schizzi di colore|Éclats de peinture|Salpicaduras de pintura|Respingos de tinta
+黄色三角眼镜|黃色三角眼鏡|Yellow Triangle Glasses|黄色の三角メガネ|노란 삼각 안경|Жёлтые треугольные очки|Gelbe Dreiecksbrille|Occhiali triangolari gialli|Lunettes triangulaires jaunes|Gafas triangulares amarillas|Óculos triangulares amarelos
+红色三角眼镜|紅色三角眼鏡|Red Triangle Glasses|赤い三角メガネ|빨간 삼각 안경|Красные треугольные очки|Rote Dreiecksbrille|Occhiali triangolari rossi|Lunettes triangulaires rouges|Gafas triangulares rojas|Óculos triangulares vermelhos
+金钱眼镜|金錢眼鏡|Money Glasses|ドルメガネ|돈 안경|Денежные очки|Dollarbrille|Occhiali dollaro|Lunettes dollar|Gafas de dólar|Óculos de dólar
+黄色圆太阳镜|黃色圓太陽眼鏡|Round Yellow Shades|黄色い丸サングラス|노란 원형 선글라스|Жёлтые круглые очки|Runde gelbe Sonnenbrille|Occhiali tondi gialli|Lunettes rondes jaunes|Gafas redondas amarillas|Óculos redondos amarelos
+催眠眼镜|催眠眼鏡|Hypno Glasses|催眠メガネ|최면 안경|Гипноочки|Hypnosebrille|Occhiali ipnotici|Lunettes hypnotiques|Gafas hipnóticas|Óculos hipnóticos
+射击瞄准VR眼镜|射擊瞄準VR眼鏡|VR Targeting Visor|VR照準バイザー|VR 조준 고글|VR-прицел|VR-Zielvisier|Visore di mira VR|Viseur de tir VR|Visor de tiro VR|Visor de mira VR
+咸蛋眼镜|鹹蛋眼鏡|Salted Egg Glasses|塩卵メガネ|소금 달걀 안경|Очки-яичница|Salzeibrille|Occhiali uovo salato|Lunettes œuf salé|Gafas de huevo salado|Óculos de ovo salgado
+泳镜|泳鏡|Swim Goggles|水泳ゴーグル|수경|Очки для плавания|Schwimmbrille|Occhialini da nuoto|Lunettes de natation|Gafas de natación|Óculos de natação
+怪脾气假面|怪脾氣假面|Grumpy Mask|気難しいお面|심술쟁이 가면|Маска ворчуна|Grummelmaske|Maschera scontrosa|Masque grincheux|Máscara gruñona|Máscara rabugenta
+夏日反光墨镜|夏日反光墨鏡|Mirrored Summer Shades|夏のミラーサングラス|여름 미러 선글라스|Летние зеркальные очки|Verspiegelte Sommerbrille|Occhiali estivi a specchio|Lunettes miroir d’été|Gafas de sol espejadas|Óculos de sol espelhados
+甜心草莓眼镜|甜心草莓眼鏡|Sweet Strawberry Glasses|いちごメガネ|달콤 딸기 안경|Клубничные очки|Erdbeerbrille|Occhiali alla fragola|Lunettes fraise|Gafas de fresa|Óculos de morango
+西瓜眼镜|西瓜眼鏡|Watermelon Glasses|スイカメガネ|수박 안경|Арбузные очки|Wassermelonenbrille|Occhiali anguria|Lunettes pastèque|Gafas de sandía|Óculos de melancia
+海滩墨镜|海灘墨鏡|Beach Shades|ビーチサングラス|해변 선글라스|Пляжные очки|Strandsonnenbrille|Occhiali da spiaggia|Lunettes de plage|Gafas de playa|Óculos de praia
+滑雪镜|滑雪鏡|Ski Goggles|スキーゴーグル|스키 고글|Лыжные очки|Skibrille|Maschera da sci|Masque de ski|Gafas de esquí|Óculos de esqui
+雪花单片镜|雪花單片眼鏡|Snowflake Monocle|雪の結晶のモノクル|눈꽃 외알안경|Монокль-снежинка|Schneeflockenmonokel|Monocolo fiocco di neve|Monocle flocon|Monóculo de copo de nieve|Monóculo de floco de neve
+辛辣墨镜|辛辣墨鏡|Spicy Shades|激辛サングラス|매운맛 선글라스|Острые очки|Scharfe Sonnenbrille|Occhiali piccanti|Lunettes pimentées|Gafas picantes|Óculos picantes
+金丝墨镜|金絲墨鏡|Gold Wire Shades|金縁サングラス|금테 선글라스|Очки в золотой оправе|Goldrandbrille|Occhiali con montatura d’oro|Lunettes cerclées d’or|Gafas de montura dorada|Óculos de armação dourada
+金框红色墨镜|金框紅色墨鏡|Gold-Rimmed Red Shades|金縁の赤いサングラス|금테 빨간 선글라스|Красные очки в золотой оправе|Rote Goldrandbrille|Occhiali rossi bordati d’oro|Lunettes rouges cerclées d’or|Gafas rojas de montura dorada|Óculos vermelhos de aro dourado
+燃焰眼镜|燃焰眼鏡|Flame Glasses|炎のメガネ|불꽃 안경|Огненные очки|Flammenbrille|Occhiali di fuoco|Lunettes de feu|Gafas de fuego|Óculos de fogo
+灯笼伞|燈籠傘|Lantern Umbrella|提灯傘|등불 우산|Зонт-фонарик|Laternenschirm|Ombrello lanterna|Parapluie lanterne|Paraguas de farol|Guarda-chuva de lanterna
+莲花伞|蓮花傘|Lotus Umbrella|蓮の花傘|연꽃 우산|Зонт-лотос|Lotusschirm|Ombrello loto|Parapluie lotus|Paraguas de loto|Guarda-chuva de lótus
+魔王伞|魔王傘|Demon King Umbrella|魔王の傘|마왕 우산|Зонт короля демонов|Dämonenkönigsschirm|Ombrello demoniaco|Parapluie démoniaque|Paraguas del rey demonio|Guarda-chuva do rei demônio
+花瓣风车|花瓣風車|Petal Pinwheel|花びらの風車|꽃잎 바람개비|Цветочная вертушка|Blütenwindrad|Girandola di petali|Moulin à pétales|Molinillo de pétalos|Catavento de pétalas
+八卦伞|八卦傘|Eight Trigrams Umbrella|八卦傘|팔괘 우산|Зонт восьми триграмм|Acht-Trigramme-Schirm|Ombrello degli otto trigrammi|Parapluie des huit trigrammes|Paraguas de ocho trigramas|Guarda-chuva dos oito trigramas
+端午风筝|端午風箏|Dragon Boat Festival Kite|端午の凧|단오 연|Змей праздника Дуаньу|Duanwu-Drachen|Aquilone di Duanwu|Cerf-volant de Duanwu|Cometa de Duanwu|Pipa de Duanwu
+荷叶伞|荷葉傘|Lotus Leaf Umbrella|蓮の葉傘|연잎 우산|Зонт из листа лотоса|Lotusblattschirm|Ombrello foglia di loto|Parapluie feuille de lotus|Paraguas de hoja de loto|Guarda-chuva de folha de lótus
+落英缤纷|落英繽紛|Falling Blossoms|舞い散る花びら|흩날리는 꽃잎|Летящие лепестки|Blütenregen|Pioggia di petali|Pluie de pétales|Lluvia de pétalos|Chuva de pétalas
+可乐伞|可樂傘|Cola Umbrella|コーラ傘|콜라 우산|Зонт-кола|Colaschirm|Ombrello cola|Parapluie cola|Paraguas de cola|Guarda-chuva de cola
+橙汁伞|柳橙汁傘|Orange Juice Umbrella|オレンジジュース傘|오렌지 주스 우산|Зонт с апельсиновым соком|Orangensaftschirm|Ombrello spremuta|Parapluie jus d’orange|Paraguas de jugo de naranja|Guarda-chuva de suco de laranja
+蓝色条纹伞|藍色條紋傘|Blue Striped Umbrella|青い縞の傘|파란 줄무늬 우산|Зонт в синюю полоску|Blau gestreifter Schirm|Ombrello a righe blu|Parapluie à rayures bleues|Paraguas de rayas azules|Guarda-chuva de listras azuis
+圣诞彩灯伞|聖誕彩燈傘|Christmas Lights Umbrella|クリスマスライト傘|크리스마스 전구 우산|Зонт с гирляндой|Lichterkettenschirm|Ombrello con luci natalizie|Parapluie guirlande de Noël|Paraguas de luces navideñas|Guarda-chuva de luzes de Natal
+初雪伞|初雪傘|First Snow Umbrella|初雪の傘|첫눈 우산|Зонт «Первый снег»|Erster-Schnee-Schirm|Ombrello prima neve|Parapluie première neige|Paraguas de primera nieve|Guarda-chuva da primeira neve
+冰雪伞|冰雪傘|Ice and Snow Umbrella|氷雪の傘|얼음꽃 우산|Ледяной зонт|Eisschirm|Ombrello di ghiaccio|Parapluie de glace|Paraguas de hielo|Guarda-chuva de gelo
+铁伞|鐵傘|Iron Umbrella|鉄の傘|철제 우산|Железный зонт|Eisenschirm|Ombrello di ferro|Parapluie de fer|Paraguas de hierro|Guarda-chuva de ferro

@@ -1,0 +1,272 @@
+[
+  {
+    "inventoryID": "UmbrellaChineseLantern",
+    "icon": "UmbrellaChineseLantern",
+    "spineParts": [
+      {
+        "slot": "umbrella_top",
+        "template": "umbrella_top_animal",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/umbrella_chinese_lantern"
+      },
+      {
+        "slot": "umbrella_handle",
+        "template": "umbrella_handle_full_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/handle_chinese_lantern"
+      }
+    ]
+  },
+  {
+    "inventoryID": "UmbrellaLotus",
+    "icon": "UmbrellaLotus",
+    "spineParts": [
+      {
+        "slot": "umbrella_top",
+        "template": "umbrella_top_animal",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/umbrella_lotus"
+      },
+      {
+        "slot": "umbrella_handle",
+        "template": "umbrella_handle_full_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/handle_lotus"
+      }
+    ]
+  },
+  {
+    "inventoryID": "UmbrellaDevil",
+    "icon": "UmbrellaDevil",
+    "spineParts": [
+      {
+        "slot": "umbrella_top",
+        "template": "umbrella_top_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/umbrella_devil"
+      },
+      {
+        "slot": "umbrella_handle",
+        "template": "umbrella_handle_full_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/handle_devil"
+      }
+    ]
+  },
+  {
+    "inventoryID": "UmbrellaWindmillPetal",
+    "icon": "UmbrellaWindmillPetal",
+    "spineParts": [
+      {
+        "slot": "umbrella_top",
+        "template": "dlc/mobile-legacy/umbrella_animation/umbrella_windmill_petal",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/umbrella_windmill_petal"
+      },
+      {
+        "slot": "umbrella_handle",
+        "template": "dlc/mobile-legacy/umbrella_handle/handle_windmill_petal",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/handle_windmill_petal"
+      }
+    ]
+  },
+  {
+    "inventoryID": "UmbrellaEightDiagrams",
+    "icon": "UmbrellaEightDiagrams",
+    "spineParts": [
+      {
+        "slot": "umbrella_top",
+        "template": "umbrella_top_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/umbrella_eight_diagrams"
+      },
+      {
+        "slot": "umbrella_handle",
+        "template": "umbrella_handle_full_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/handle_eight_diagrams"
+      }
+    ]
+  },
+  {
+    "inventoryID": "UmbrellaZongzi",
+    "icon": "UmbrellaZongzi",
+    "spineParts": [
+      {
+        "slot": "umbrella_top",
+        "template": "umbrella_top_animal",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/umbrella_zongzi"
+      },
+      {
+        "slot": "umbrella_handle",
+        "template": "dlc/mobile-legacy/umbrella_handle/handle_windmill_petal",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/handle_zongzi"
+      }
+    ]
+  },
+  {
+    "inventoryID": "UmbrellaLotusLeaf",
+    "icon": "UmbrellaLotusLeaf",
+    "spineParts": [
+      {
+        "slot": "umbrella_top",
+        "template": "umbrella_top_animal",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/umbrella_lotus_leaf"
+      },
+      {
+        "slot": "umbrella_handle",
+        "template": "dlc/mobile-legacy/umbrella_handle/handle_windmill_petal",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/handle_lotus_leaf"
+      }
+    ]
+  },
+  {
+    "inventoryID": "UmbrellaPaperQiXi",
+    "icon": "UmbrellaPaperQiXi",
+    "spineParts": [
+      {
+        "slot": "umbrella_top",
+        "template": "umbrella_top_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/umbrella_paper_qixi"
+      },
+      {
+        "slot": "umbrella_handle",
+        "template": "umbrella_handle_full_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/handle_paper_qixi"
+      }
+    ]
+  },
+  {
+    "inventoryID": "UmbrellaCoke",
+    "icon": "UmbrellaCoke",
+    "spineParts": [
+      {
+        "slot": "umbrella_top",
+        "template": "umbrella_top_animal",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/umbrella_coke"
+      },
+      {
+        "slot": "umbrella_handle",
+        "template": "umbrella_handle_full_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/handle_coke"
+      }
+    ]
+  },
+  {
+    "inventoryID": "UmbrellaOrangeJuice",
+    "icon": "UmbrellaOrangeJuice",
+    "spineParts": [
+      {
+        "slot": "umbrella_top",
+        "template": "umbrella_top_animal",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/umbrella_orange_juice"
+      },
+      {
+        "slot": "umbrella_handle",
+        "template": "umbrella_handle_full_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/handle_orange_juice"
+      }
+    ]
+  },
+  {
+    "inventoryID": "UmbrellaSpringBlue",
+    "icon": "UmbrellaSpringBlue",
+    "spineParts": [
+      {
+        "slot": "umbrella_top",
+        "template": "umbrella_top_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/umbrella-striped_blue"
+      },
+      {
+        "slot": "umbrella_handle",
+        "template": "umbrella_handle_full_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/handle_striped"
+      }
+    ]
+  },
+  {
+    "inventoryID": "UmbrellaCRISPRMasLights",
+    "icon": "UmbrellaCRISPRMasLights",
+    "spineParts": [
+      {
+        "slot": "umbrella_top",
+        "template": "umbrella_top_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/umbrella_christmas_lights"
+      },
+      {
+        "slot": "umbrella_handle",
+        "template": "umbrella_handle_full_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/handle_christmas_lights"
+      }
+    ]
+  },
+  {
+    "inventoryID": "UmbrellaSnow",
+    "icon": "UmbrellaSnow",
+    "spineParts": [
+      {
+        "slot": "umbrella_top",
+        "template": "umbrella_top_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/umbrella_snow"
+      },
+      {
+        "slot": "umbrella_handle",
+        "template": "umbrella_handle_full_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/handle_snow"
+      }
+    ]
+  },
+  {
+    "inventoryID": "UmbrellaIceSnow",
+    "icon": "UmbrellaIceSnow",
+    "spineParts": [
+      {
+        "slot": "umbrella_top",
+        "template": "umbrella_top_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/umbrella_ice_snow"
+      },
+      {
+        "slot": "umbrella_handle",
+        "template": "umbrella_handle_full_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/handle_ice_snow"
+      }
+    ]
+  },
+  {
+    "inventoryID": "UmbrellaIron",
+    "icon": "UmbrellaIron",
+    "spineParts": [
+      {
+        "slot": "umbrella_top",
+        "template": "umbrella_top_animal",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/umbrella_iron"
+      },
+      {
+        "slot": "umbrella_handle",
+        "template": "umbrella_handle_full_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/items/handle_iron"
+      }
+    ]
+  }
+]

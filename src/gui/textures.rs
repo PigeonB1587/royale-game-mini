@@ -96,7 +96,8 @@ fn visible_images(f: &Frame) -> impl Iterator<Item = &str> {
 impl Cache {
     pub fn invalidate_thumbs(&mut self) {
         self.thumb_revision += 1;
-        self.entries.retain(|k, _| !k.ends_with("thumbnail.png"));
+        self.entries
+            .retain(|k, _| !k.ends_with("thumbnail.png") && !k.starts_with("@DLC/"));
     }
 
     pub fn new() -> std::io::Result<Self> {
@@ -154,7 +155,7 @@ impl Cache {
             .partition(|key| !key.starts_with('@'));
         visible.extend(backgrounds.into_iter().flatten());
         let revision = |key: &str| {
-            if key.ends_with("thumbnail.png") {
+            if key.ends_with("thumbnail.png") || key.starts_with("@DLC/") {
                 self.thumb_revision
             } else {
                 0

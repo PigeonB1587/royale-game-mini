@@ -20,7 +20,7 @@ mod autosave;
 mod feedback;
 mod presentation;
 mod verify;
-pub(crate) use verify::{studio_shot, verify, verify_projects};
+pub(crate) use verify::{studio_shot, verify, verify_dlc, verify_projects};
 
 pub(super) enum Screen {
     Hub,
@@ -33,7 +33,7 @@ pub(super) struct App {
     pub modal: Modal,
     pub prefs: Preferences,
     pub languages: Arc<Vec<String>>,
-    initial_vsync: bool,
+    pub(super) initial_vsync: bool,
     pub hub: Hub,
     pub tint_memory: [f32; 2],
     pub studio: Studio,
@@ -91,15 +91,7 @@ impl App {
     fn frame(&self, b: &Booth, size: Vec2, status: Option<String>) -> Frame {
         let mut f = Frame::new(size);
         if let Modal::Settings(page) = self.modal {
-            settings::view(
-                &mut f,
-                page,
-                &self.prefs,
-                &self.languages,
-                self.initial_vsync,
-                &self.studio,
-                &self.offsets,
-            );
+            settings::view(&mut f, page, self, &b.characters[0].wardrobe().library);
         } else {
             match &self.screen {
                 Screen::Hub => self.hub.view(&mut f, &self.offsets),

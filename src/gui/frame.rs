@@ -71,6 +71,7 @@ pub(super) enum List {
     Breeds,
     Transform,
     Settings,
+    Dlc,
 }
 #[derive(Clone, Copy)]
 pub(super) struct Scroll {
@@ -88,6 +89,15 @@ impl Scroll {
     pub fn page(self) -> f32 {
         self.axis(self.area.size())
     }
+    pub fn scrollbar(self, pos: f32) -> Option<(Rect, Rect)> {
+        if self.id != List::Dlc || self.max <= 0. {
+            return None;
+        }
+        let track = Rect::new(self.area.right() + 5., self.area.y, 5., self.area.h);
+        let h = (track.h * track.h / (track.h + self.max)).max(28.);
+        let y = track.y + (track.h - h) * (pos / self.max).clamp(0., 1.);
+        Some((track, Rect { y, h, ..track }))
+    }
 }
 #[derive(Default, Clone, Copy)]
 struct Offset {
@@ -95,7 +105,7 @@ struct Offset {
     target: f32,
 }
 #[derive(Default)]
-pub(super) struct Offsets([Offset; 10]);
+pub(super) struct Offsets([Offset; List::Dlc as usize + 1]);
 impl Offsets {
     pub fn get(&self, id: List) -> f32 {
         self.0[id as usize].pos
@@ -368,6 +378,10 @@ impl Frame {
         scroll.max = max;
         if max > 0. {
             self.scroll.push(scroll);
+            if let Some((track, thumb)) = scroll.scrollbar(pos) {
+                self.shape(track, Shape::Button, self.palette.control);
+                self.shape(thumb, Shape::Button, self.palette.muted);
+            }
         }
         self.paint.push((
             area,

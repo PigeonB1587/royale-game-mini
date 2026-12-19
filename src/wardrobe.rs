@@ -6,6 +6,10 @@ use crate::{
 use rusty_spine::{Atlas, Physics, SkeletonData, Skin, c::*, controller::SkeletonController};
 use serde::Deserialize;
 use std::{collections::HashMap, ffi::CString, sync::Arc};
+mod catalog;
+mod shapes;
+pub(crate) use catalog::Catalog;
+pub(crate) use shapes::Shapes;
 
 pub const CATEGORIES: [&str; 5] = ["Neck", "Clothes", "Glasses", "Hat", "Beard"];
 type Translations = HashMap<String, HashMap<String, String>>;
@@ -73,6 +77,8 @@ pub struct Wardrobe {
     pub equipment: EquipmentData,
     pub action: Action,
     umbrella_atlas: Arc<Atlas>,
+    pub(crate) library: Arc<crate::dlc::Library>,
+    dlc_atlases: Arc<Vec<Atlas>>,
 }
 
 fn read<T: serde::de::DeserializeOwned>(name: &str) -> Result<T, String> {
@@ -102,16 +108,28 @@ fn localized_description<'a>(
 }
 
 impl Wardrobe {
-    pub fn display_description<'a>(&'a self, text: &'a str) -> &'a str {
+    pub fn display_description<'a>(&'a self, id: &str, text: &'a str) -> &'a str {
+        let meta = &self.library.metadata;
+        if let Some(entry) = meta.catalog.get(id) {
+            return meta
+                .descriptions
+                .get(id)
+                .and_then(|v| v.get(&self.language).or_else(|| v.get("english")))
+                .unwrap_or(&entry.description);
+        }
         localized_description(&self.descriptions, &self.language, text)
     }
     pub fn display_name<'a>(&'a self, id: &'a str) -> &'a str {
-        self.names
+        self.library
+            .metadata
+            .names
             .get(id)
+            .or_else(|| self.names.get(id))
             .and_then(|v| {
                 v.get(&self.language)
                     .filter(|s| !s.is_empty())
                     .or_else(|| v.get("english"))
+                    .or_else(|| v.get("schinese"))
             })
             .map(String::as_str)
             .unwrap_or(id)
@@ -129,8 +147,11 @@ impl Wardrobe {
     }
     /// Search only the selected translation; display fallback must not affect filtering.
     pub fn search_name<'a>(&'a self, id: &str) -> &'a str {
-        self.names
+        self.library
+            .metadata
+            .names
             .get(id)
+            .or_else(|| self.names.get(id))
             .and_then(|names| names.get(&self.language))
             .map(String::as_str)
             .unwrap_or("")
@@ -176,25 +197,17 @@ impl Wardrobe {
                 descriptions.insert(description.to_owned(), translations);
             }
         }
-        let items: [Vec<Item>; 5] = [
-            read("neck")?,
-            read("clothes")?,
-            read("glasses")?,
-            read("hats")?,
-            read("beards")?,
-        ];
-        if items
-            .iter()
-            .any(|items| items.is_empty() || !items[0].spine_parts.is_empty())
-        {
-            return Err("Every wardrobe category must start with an empty item".into());
-        }
+        let Catalog {
+            items,
+            equipment_catalog,
+            library,
+            dlc_atlases,
+        } = Catalog::load()?;
         tracing::info!(
             "Wardrobe loaded: {} characters; {} cosmetic items",
             characters.len(),
             items.iter().map(Vec::len).sum::<usize>()
         );
-        let equipment_catalog = Arc::new(equipment::Catalog::load()?);
         let mut equipment = EquipmentData::default();
         equipment_catalog.initialize_loadout(&mut equipment);
         equipment.weapon = equipment_catalog
@@ -203,7 +216,9 @@ impl Wardrobe {
         equipment.emote = Some(equipment_catalog.configured_emote(&equipment).to_owned());
         Ok(Self {
             characters: Arc::new(characters),
-            items: Arc::new(items),
+            items,
+            library,
+            dlc_atlases,
             selected: [0; 5],
             category: 0,
             current_character,
@@ -248,6 +263,8 @@ impl Wardrobe {
             equipment: self.equipment.clone(),
             action: self.action,
             umbrella_atlas: self.umbrella_atlas.clone(),
+            library: self.library.clone(),
+            dlc_atlases: self.dlc_atlases.clone(),
         }
     }
 
@@ -359,6 +376,11 @@ impl Wardrobe {
             let external = main_region.is_none() && *visibility == 2;
             let atlas_region = main_region
                 .or_else(|| {
+                    self.dlc_atlases
+                        .iter()
+                        .find_map(|atlas| atlas.find_region(region))
+                })
+                .or_else(|| {
                     if external {
                         self.umbrella_atlas
                             .find_region(region.rsplit('/').next().unwrap_or(region))
@@ -367,6 +389,20 @@ impl Wardrobe {
                     }
                 })
                 .ok_or_else(|| format!("Missing atlas region {region}"))?;
+            if let Some(variants) = self.library.shapes.get(&part.template) {
+                let shape = variants
+                    .get(&character.spine_base_skin)
+                    .unwrap_or(&variants["default"]);
+                shape.attach(
+                    &self.data,
+                    &mut skin,
+                    slot_index,
+                    &region_name,
+                    atlas_region.c_ptr(),
+                )?;
+                visible.push((part.slot.clone(), region.to_owned(), *visibility));
+                continue;
+            }
             // All pointers originate from data/atlas held by this wardrobe. Skin owns
             // copies through Spine's refcount; no original attachment is mutated.
             unsafe {

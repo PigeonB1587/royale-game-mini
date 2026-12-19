@@ -7,6 +7,7 @@ enum Gesture {
     Idle,
     Press(Vec2, Option<Msg>, Option<Scroll>),
     Scrolling(Vec2, Scroll),
+    Scrollbar(Scroll, f32),
     Tint(bool),
     Slider(Rect, Msg),
 }
@@ -115,7 +116,11 @@ impl Router {
             return Some((h.msg, h.slider.unwrap_or_default()));
         }
         let pos = layout::mouse();
-        let list = f.scroll.iter().find(|s| s.area.contains(pos)).copied();
+        let list = f.scroll.iter().copied().find(|s| {
+            s.area.contains(pos)
+                || s.scrollbar(offsets.get(s.id))
+                    .is_some_and(|(track, _)| layout::inset(track, -5.).contains(pos))
+        });
         let (x, y) = mouse_wheel();
         let wheel = if list.is_some_and(Scroll::horizontal) && x.abs() > y.abs() {
             x
@@ -160,6 +165,17 @@ impl Router {
         if is_mouse_button_pressed(MouseButton::Left) {
             self.focus = None;
             self.gesture = match hit {
+                None if let Some(s) = list
+                    && pos.x >= s.area.right()
+                    && let Some((_, thumb)) = s.scrollbar(offsets.get(s.id)) =>
+                {
+                    let grab = if (thumb.y..=thumb.bottom()).contains(&pos.y) {
+                        pos.y - thumb.y
+                    } else {
+                        thumb.h / 2.
+                    };
+                    Gesture::Scrollbar(s, grab)
+                }
                 Some(h) if matches!(h.msg, Msg::PickTint(..)) => {
                     Gesture::Tint(matches!(h.msg, Msg::PickTint(true, ..)))
                 }
@@ -210,6 +226,12 @@ impl Router {
             }
         } else if is_mouse_button_down(MouseButton::Left) {
             match self.gesture {
+                Gesture::Scrollbar(s, grab) => {
+                    let pos_before = offsets.get(s.id).min(s.max);
+                    let (track, thumb) = s.scrollbar(pos_before)?;
+                    let target = (pos.y - grab - track.y) * s.max / (track.h - thumb.h);
+                    offsets.shift(s, target - pos_before, true);
+                }
                 Gesture::Slider(r, m) => return Some((m, ((pos.x - r.x) / r.w).clamp(0., 1.))),
                 Gesture::Press(start, _, Some(s)) | Gesture::Scrolling(start, s)
                     if matches!(self.gesture, Gesture::Scrolling(..))

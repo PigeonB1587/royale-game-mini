@@ -1,5 +1,7 @@
 use super::*;
 use std::path::Path;
+mod dlc;
+pub(crate) use dlc::verify_dlc;
 
 async fn finish_job(app: &mut App, b: &mut Booth) -> Result<(), String> {
     let start = Instant::now();
@@ -136,6 +138,7 @@ pub(crate) async fn verify(
             ("settings-display", Modal::Settings(Page::Display)),
             ("settings-studio", Modal::Settings(Page::Studio)),
             ("settings-output", Modal::Settings(Page::Output)),
+            ("settings-dlc", Modal::Settings(Page::Dlc(None))),
             ("project-menu", Modal::Project),
             ("exit-confirm", Modal::Leave),
             ("picker-weapons", Modal::Equipment),

@@ -187,7 +187,7 @@ mod tests {
     #[test]
     fn empty_alpha_is_omitted_and_visible_bounds_are_tight() {
         let mut rgba = vec![255; 4 * 3 * 4];
-        for px in rgba.chunks_exact_mut(4) {
+        for px in rgba.as_chunks_mut::<4>().0 {
             px[3] = 0;
         }
         assert!(Layer::crop("empty".into(), *b"norm", 4, 3, &rgba).is_none());

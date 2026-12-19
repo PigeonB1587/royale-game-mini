@@ -1,0 +1,38 @@
+[
+  {
+    "inventoryID": "ClothesBellCollar",
+    "icon": "ClothesBellCollar",
+    "spineParts": [
+      {
+        "slot": "costumes_tie",
+        "template": "collar_bell",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/tie/bell_collar"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesTycoonNeck",
+    "icon": "ClothesTycoonNeck",
+    "spineParts": [
+      {
+        "slot": "costumes_tie",
+        "template": "dlc/mobile-legacy/costumes_tie/tycoon",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/tie/tycoon"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesRabbitaSmithNeck",
+    "icon": "ClothesRabbitaSmithNeck",
+    "spineParts": [
+      {
+        "slot": "costumes_tie",
+        "template": "scarf_RabbitaSmith",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/tie/scarf_RabbitaSmith"
+      }
+    ]
+  }
+]

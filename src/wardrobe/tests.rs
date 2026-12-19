@@ -1,5 +1,6 @@
 use super::*;
 use rusty_spine::{AnimationStateData, SkeletonBinary};
+mod motion;
 
 #[test]
 fn item_descriptions_follow_the_selected_language_and_fall_back_cleanly() {

@@ -27,3 +27,17 @@ The upstream implementation accidentally assigned clamped red to green, blue
 and alpha, turning independent tints into grayscale and making a red tint below
 one unexpectedly translucent. `tests/spine_color.rs` in the application checks
 independent RGBA values and out-of-range clamping.
+
+In `src/c/spine_c.rs`, `_spDeformTimeline_apply` rebases absolute unweighted
+keys for fitted copies that share a timeline but have a different setup pose.
+The 4.2 left front sleeve is unweighted. Without rebasing it snaps to standard
+width on the first keyed frame. Weighted meshes already use relative keys.
+The wardrobe motion test compares fitted copies to native slot animation.
+
+For alternate weighted topologies, `spMeshAttachment` has an optional, zero-
+initialized `deformSamples` field. This local Rust build does not share the
+extended struct with an external Spine binary. Unlinked meshes own it; linked
+meshes borrow it like vertices. `spVertexAttachment_computeWorldVertices`
+samples the native blended slot buffer at draw time, preserving the original
+layout for animation mixing and attachment switches. The wardrobe generates
+one sample per target influence, never from package-provided indices.

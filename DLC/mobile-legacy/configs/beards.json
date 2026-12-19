@@ -1,0 +1,146 @@
+[
+  {
+    "inventoryID": "BeardWealth",
+    "icon": "BeardWealth",
+    "spineParts": [
+      {
+        "slot": "costumes_beard",
+        "template": "dlc/mobile-legacy/costumes_beard/beard3",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/beard/beard_wealth_grey"
+      }
+    ]
+  },
+  {
+    "inventoryID": "BeardNipple",
+    "icon": "BeardNipple",
+    "spineParts": [
+      {
+        "slot": "costumes_moustache",
+        "template": "dlc/mobile-legacy/costumes_moustache/nipple",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/nipple"
+      }
+    ]
+  },
+  {
+    "inventoryID": "BeardBlush",
+    "icon": "BeardBlush",
+    "spineParts": [
+      {
+        "slot": "costumes_beard2",
+        "template": "dlc/mobile-legacy/costumes_beard2/blush",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/beard/blush"
+      }
+    ]
+  },
+  {
+    "inventoryID": "BeardBattleBlue",
+    "icon": "BeardBattleBlue",
+    "spineParts": [
+      {
+        "slot": "costumes_moustache",
+        "template": "dlc/mobile-legacy/costumes_moustache/battle_blue",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/beard/battle_blue"
+      }
+    ]
+  },
+  {
+    "inventoryID": "BeardFaceMaskBlue",
+    "icon": "BeardFaceMaskBlue",
+    "spineParts": [
+      {
+        "slot": "costumes_moustache",
+        "template": "dlc/mobile-legacy/costumes_moustache/facemask",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/glasses/facemask_blue"
+      }
+    ]
+  },
+  {
+    "inventoryID": "BeardMoon",
+    "icon": "BeardMoon",
+    "spineParts": [
+      {
+        "slot": "costumes_beard2",
+        "template": "dlc/mobile-legacy/costumes_beard2/moon",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/beard/moon"
+      }
+    ]
+  },
+  {
+    "inventoryID": "BeardStar",
+    "icon": "BeardStar",
+    "spineParts": [
+      {
+        "slot": "costumes_beard2",
+        "template": "dlc/mobile-legacy/costumes_beard2/star",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/beard/star"
+      }
+    ]
+  },
+  {
+    "inventoryID": "BeardTigerPlayer",
+    "icon": "BeardTigerPlayer",
+    "spineParts": [
+      {
+        "slot": "costumes_beard2",
+        "template": "dlc/mobile-legacy/costumes_beard2/star",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/beard/tiger_player"
+      }
+    ]
+  },
+  {
+    "inventoryID": "BeardOpera",
+    "icon": "BeardOpera",
+    "spineParts": [
+      {
+        "slot": "costumes_beard2",
+        "template": "dlc/mobile-legacy/costumes_beard2/star",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/beard/opera"
+      }
+    ]
+  },
+  {
+    "inventoryID": "BeardOverlord",
+    "icon": "BeardOverlord",
+    "spineParts": [
+      {
+        "slot": "costumes_beard",
+        "template": "dlc/mobile-legacy/costumes_beard/overlord",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/beard/overlord"
+      }
+    ]
+  },
+  {
+    "inventoryID": "BeardElectricSweater",
+    "icon": "BeardElectricSweater",
+    "spineParts": [
+      {
+        "slot": "costumes_moustache",
+        "template": "dlc/mobile-legacy/costumes_moustache/electric_sweater",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/beard/electric_sweater"
+      }
+    ]
+  },
+  {
+    "inventoryID": "BeardScrawl",
+    "icon": "BeardScrawl",
+    "spineParts": [
+      {
+        "slot": "costumes_beard2",
+        "template": "dlc/mobile-legacy/costumes_beard2/star",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/beard/scrawl"
+      }
+    ]
+  }
+]

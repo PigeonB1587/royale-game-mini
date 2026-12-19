@@ -16,6 +16,7 @@ serde_json = "1"
 unicode-normalization = "0.1"
 inputbox = "0.1.5"
 image = { version = "0.24", default-features = false, features = ["png"] }
+zip = { version = "8.3.0", default-features = false, features = ["deflate-flate2-zlib-rs"] }
 
 [patch.crates-io]
 rusty_spine = { path = "vendor/rusty_spine" }

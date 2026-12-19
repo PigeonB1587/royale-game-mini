@@ -36,6 +36,16 @@ pub(crate) fn tr(key: Key) -> &'static str {
 
 // Columns follow LANGUAGES above. Keep the two Spanish variants independent.
 messages! {
+    Packages => ["资源包", "Resource packs", "資源包", "リソースパック", "리소스 팩", "Пакеты ресурсов", "Ressourcenpakete", "Pacchetti risorse", "Packs de ressources", "Paquetes de recursos", "Pacotes de recursos", "Paquetes de recursos"],
+    InstalledDlc => ["已安装 DLC", "Installed DLC", "已安裝 DLC", "インストール済み DLC", "설치된 DLC", "Установленные DLC", "Installierte DLCs", "DLC installati", "DLC installés", "DLC instalados", "DLCs instalados", "DLC instalados"],
+    NoDlc => ["尚未安装 DLC", "No DLC installed", "尚未安裝 DLC", "DLC はありません", "설치된 DLC 없음", "Нет установленных DLC", "Keine DLCs installiert", "Nessun DLC installato", "Aucun DLC installé", "No hay DLC instalados", "Nenhum DLC instalado", "No hay DLC instalados"],
+    Dlc => ["DLC 管理", "DLC MANAGER", "DLC 管理", "DLC 管理", "DLC 관리", "Управление DLC", "DLC-Verwaltung", "Gestione DLC", "Gestion des DLC", "Gestor de DLC", "Gerenciar DLC", "Gestor de DLC"],
+    MainPackage => ["游戏主资源包", "Main game assets", "遊戲主資源包", "本体リソース", "기본 리소스", "Основные ресурсы", "Hauptspiel", "Gioco base", "Jeu de base", "Juego base", "Jogo base", "Juego base"],
+    ImportZip => ["导入 ZIP", "Import ZIP", "匯入 ZIP", "ZIP をインポート", "ZIP 가져오기", "Импорт ZIP", "ZIP importieren", "Importa ZIP", "Importer ZIP", "Importar ZIP", "Importar ZIP", "Importar ZIP"],
+    ZipPath => ["DLC ZIP 文件路径", "DLC ZIP file path", "DLC ZIP 檔案路徑", "DLC ZIP のパス", "DLC ZIP 경로", "Путь к ZIP DLC", "DLC-ZIP-Pfad", "Percorso ZIP DLC", "Chemin du ZIP DLC", "Ruta del ZIP de DLC", "Caminho do ZIP do DLC", "Ruta del ZIP de DLC"],
+    Uninstall => ["移除 DLC", "Remove DLC", "移除 DLC", "DLC を削除", "DLC 삭제", "Удалить DLC", "DLC entfernen", "Rimuovi DLC", "Retirer le DLC", "Quitar DLC", "Remover DLC", "Quitar DLC"],
+    DlcRestore => ["当前装扮将卸下此包物品，依赖它的存档需重装后才能打开。", "Items will be unequipped. Reinstall to open dependent projects.", "將卸下此包物品，相關專案需重裝後才能開啟。", "装備を外します。関連作品を開くには再インストールしてください。", "장착이 해제됩니다. 관련 프로젝트를 열려면 재설치하세요.", "Предметы будут сняты. Для старых проектов верните DLC.", "Objekte werden abgelegt. Alte Projekte benötigen das DLC.", "Oggetti rimossi. Reinstalla per aprire i progetti collegati.", "Objets retirés. Réinstallez pour ouvrir les projets liés.", "Se desequiparán objetos. Reinstala para abrir proyectos vinculados.", "Itens serão removidos. Reinstale para abrir projetos associados.", "Se desequiparán objetos. Reinstala para abrir proyectos vinculados."],
+    DlcUpdated => ["DLC 和衣柜已更新", "DLC and wardrobe updated", "DLC 和衣櫃已更新", "DLC と衣装を更新しました", "DLC와 옷장 업데이트 완료", "DLC и гардероб обновлены", "DLC und Kleidung aktualisiert", "DLC e guardaroba aggiornati", "DLC et garde-robe à jour", "DLC y vestuario actualizados", "DLC e guarda-roupa atualizados", "DLC y vestuario actualizados"],
     On => ["开启", "ON", "開啟", "オン", "켜기", "ВКЛ", "AN", "ACCESO", "ON", "SÍ", "LIG.", "ENCENDIDO"],
     Off => ["关闭", "OFF", "關閉", "オフ", "끄기", "ВЫКЛ", "AUS", "SPENTO", "OFF", "NO", "DESL.", "APAGADO"],
     Settings => ["设置", "Settings", "遊戲設定選項", "設定", "환경 설정", "Настройки", "Einstellungen", "Impostazioni", "Options", "Opciones", "Configurações", "Opciones"],

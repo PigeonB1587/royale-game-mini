@@ -5,6 +5,7 @@ use crate::preferences::Preferences;
 use macroquad::prelude::*;
 
 use crate::i18n::LANGUAGES;
+mod dlc;
 pub(super) const OUTPUT: [Setting; 4] =
     [Setting::Photo, Setting::Gif, Setting::Fps, Setting::Colors];
 pub(super) const VISIBLE: [Setting; 3] = [Setting::Shadows, Setting::Pets, Setting::Gems];
@@ -37,18 +38,23 @@ pub(super) fn change(p: &mut Preferences, key: Setting, languages: &[String]) {
     }
 }
 
+// Use the common settings shell, including its modal and scroll routing.
 pub(super) fn view(
     f: &mut Frame,
     page: Page,
-    p: &Preferences,
-    languages: &[String],
-    initial_vsync: bool,
-    studio: &super::studio::Studio,
-    offsets: &Offsets,
+    app: &super::app::App,
+    library: &crate::dlc::Library,
 ) {
+    let (p, languages, initial_vsync, studio, offsets) = (
+        &app.prefs,
+        &app.languages,
+        app.initial_vsync,
+        &app.studio,
+        &app.offsets,
+    );
     f.begin_modal();
     let x = (f.size.x * 0.05).max(f.size.x * 0.5 - 650.);
-    let nav = Rect::new(x, 106., 268., 232.);
+    let nav = Rect::new(x, 106., 268., 284.);
     let body = Rect::new(nav.right() + 22., nav.y, 610., f.size.y - 216.);
     f.left(
         Rect::new(x, 30., 360., 52.),
@@ -79,12 +85,17 @@ pub(super) fn view(
             tr(Key::Output),
             "assets/ui/studio/PanelOutput.png",
         ),
+        (
+            Page::Dlc(None),
+            tr(Key::Dlc),
+            "assets/ui/studio/BoothTabSave.png",
+        ),
     ]
     .into_iter()
     .enumerate()
     {
         let r = Rect::new(x + 20., nav.y + 17. + 52. * i as f32, 228., 42.);
-        let (fill, ink) = if tab == page {
+        let (fill, ink) = if std::mem::discriminant(&tab) == std::mem::discriminant(&page) {
             (SELECTION, ON_SELECTION)
         } else {
             (f.palette.control, f.palette.text)
@@ -94,7 +105,14 @@ pub(super) fn view(
         f.left(Rect::new(r.x + 44., r.y, 170., r.h), name, BODY, ink);
         f.hit(r, Msg::Dialog(Modal::Settings(tab)));
     }
+    f.button(
+        Rect::new(f.size.x - x - 126., f.size.y - 74., 126., 44.),
+        tr(Key::EscBack),
+        Msg::Back,
+        Tone::Plain,
+    );
     let keys: &[Setting] = match page {
+        Page::Dlc(remove) => return dlc::view(f, body, library, remove, offsets, &p.language),
         Page::General => &[],
         Page::Display => &DISPLAY,
         Page::Studio => &VISIBLE,
@@ -147,18 +165,13 @@ pub(super) fn view(
         Page::Display => tr(Key::DisplayHint),
         Page::Studio => tr(Key::StudioHint),
         Page::Output => tr(Key::OutputHint),
+        Page::Dlc(_) => return,
     };
     f.left(
         Rect::new(area.x + 16., body.bottom() - 49., area.w - 32., ROW),
         hint,
         SMALL,
         f.palette.muted,
-    );
-    f.button(
-        Rect::new(f.size.x - x - 126., f.size.y - 74., 126., 44.),
-        tr(Key::EscBack),
-        Msg::Back,
-        Tone::Plain,
     );
 }
 fn output_info(

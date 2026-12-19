@@ -91,9 +91,12 @@ fn read<T: serde::de::DeserializeOwned>(name: &str) -> Result<T, String> {
     crate::assets::read_config(name)
 }
 impl Catalog {
+    #[cfg(test)]
     pub fn load() -> Result<Self, String> {
+        Self::with_umbrellas(read("umbrellas")?)
+    }
+    pub(crate) fn with_umbrellas(umbrellas: Vec<Item>) -> Result<Self, String> {
         let weapons: Vec<Weapon> = read("weapons")?;
-        let umbrellas: Vec<Item> = read("umbrellas")?;
         let pets: Vec<Pet> = read("pets")?;
         let emotes: Vec<Emote> = read("emotes")?;
         let mut categories = vec![];

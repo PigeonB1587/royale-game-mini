@@ -46,7 +46,7 @@ impl Style {
                 CategoryKind::Emote => (tr(Key::Emote), Some("emote")),
             },
         };
-        let sub = w.display_description(rarity::description(id));
+        let sub = w.display_description(id, rarity::description(id));
         let r = Rect::new(
             preview.x,
             layout::ITEM_INFO_TOP,
@@ -68,8 +68,13 @@ impl Style {
         );
         let mut cx = x;
         if !catalog::is_empty_cosmetic(self.tab, index) {
-            let (name, color) = rarity::lookup(id).badge();
-            let badge = Rect::new(x, y, 54., 26.);
+            let (name, color) = rarity::for_item(w, id).badge();
+            // Leave room for translated rarity names without shrinking the text.
+            let width = name
+                .chars()
+                .map(|c| if c.is_ascii() { 11. } else { 16. })
+                .sum::<f32>();
+            let badge = Rect::new(x, y, (width + 20.).max(54.), 26.);
             f.shape(badge, Shape::Button, color);
             f.shape(
                 layout::inset(badge, 1.6),
@@ -77,7 +82,7 @@ impl Style {
                 color_u8!(24, 22, 33, 255),
             );
             f.label(badge, name, BODY, color);
-            cx += 66.;
+            cx = badge.right() + PAD;
         }
         if let Some(icon) = icon {
             f.image(
@@ -86,7 +91,12 @@ impl Style {
             );
             cx += 28.;
         }
-        f.left(Rect::new(cx, y, 200., 26.), category, BODY, WHITE);
+        f.left(
+            Rect::new(cx, y, r.right() - 24. - cx, 26.),
+            category,
+            BODY,
+            WHITE,
+        );
         if !sub.is_empty() {
             f.left(Rect::new(x, r.y + 98., r.w - 48., 30.), sub, BODY, WHITE);
         }
@@ -302,7 +312,7 @@ impl Style {
             f.left_bold(
                 Rect::new(cell.x + 46., cell.y, cell.w - 58., cell.h),
                 label,
-                if (1..=5).contains(&i) { SMALL } else { BODY },
+                SMALL,
                 if active {
                     WHITE
                 } else {
@@ -366,7 +376,7 @@ impl Style {
             let y = (j / 6) as f32 * pitch - window.shift;
             let tile = layout::inset(Rect::new(r.x + x, r.y + y, pitch, pitch), 8.);
             let (icon, id) = catalog::entry(w, self.tab, index);
-            let (path, color) = rarity::lookup(id).background();
+            let (path, color) = rarity::for_item(w, id).background();
             f.tile_backing(
                 tile,
                 format!("assets/{path}"),

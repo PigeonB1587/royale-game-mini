@@ -139,6 +139,16 @@ fn index(response: Response) -> HashMap<String, (Rarity, String)> {
         .collect()
 }
 
+pub(super) fn for_item(w: &crate::wardrobe::Wardrobe, id: &str) -> Rarity {
+    if let Some(entry) = w.library.metadata.catalog.get(id) {
+        return Rarity {
+            tier: Some(entry.rarity),
+            premium: entry.premium,
+        };
+    }
+    lookup(id)
+}
+
 pub(super) fn lookup(id: &str) -> Rarity {
     ITEMS
         .get()

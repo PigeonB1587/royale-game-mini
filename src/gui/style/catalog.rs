@@ -71,7 +71,7 @@ pub(super) fn filter(
         .collect();
     {
         sort_by_rarity(&mut filtered, tab, |index| {
-            rarity::lookup(entry(wardrobe, tab, index).1)
+            rarity::for_item(wardrobe, entry(wardrobe, tab, index).1)
         });
     }
     let selected = if tab == 0 {

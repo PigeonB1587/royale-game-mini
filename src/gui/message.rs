@@ -14,6 +14,7 @@ pub(super) enum Page {
     Display,
     Studio,
     Output,
+    Dlc(Option<usize>),
 }
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
 pub(super) enum Setting {
@@ -32,6 +33,7 @@ pub(super) enum Setting {
 pub(super) enum Prompt {
     Create,
     Import,
+    Dlc,
     Export,
     Rename,
     Find,
@@ -89,6 +91,7 @@ pub(super) enum Msg {
     Refresh,
     ProbeEncoder,
     ResetOutput,
+    RemoveDlc(usize),
     Select(usize),
     Open,
     Save,

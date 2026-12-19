@@ -3,6 +3,9 @@
 pub const FALLBACK: &str = crate::assets::FALLBACK_ICON;
 
 pub fn path(icon: &str) -> String {
+    if icon.starts_with("DLC/") {
+        return icon.to_owned();
+    }
     let path = format!("{}/icons/{}.png", crate::assets::ROOT, icon.to_lowercase());
     if icon.is_empty() || !std::path::Path::new(&path).is_file() {
         FALLBACK.into()

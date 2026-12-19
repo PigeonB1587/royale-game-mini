@@ -1,0 +1,4382 @@
+[
+  {
+    "inventoryID": "ClothesSkeletonCostume_error",
+    "icon": "ClothesSkeletonCostume_error",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/skeleton"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_skeleton"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_skeleton"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_skeleton"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_skeleton"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesBoxersHeart",
+    "icon": "ClothesBoxersHeart",
+    "spineParts": [
+      {
+        "slot": "costumes_pants",
+        "template": "pants_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/pants/pants_boxers_heart"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_boxers_heart"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_boxers_heart"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesBlessingChinese",
+    "icon": "ClothesBlessingChinese",
+    "spineParts": [
+      {
+        "slot": "costumes_dress",
+        "template": "dress_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/coat/blessing_chinese"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_common"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_common"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_blessing_chinese"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_blessing_chinese"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesWealthChinese",
+    "icon": "ClothesWealthChinese",
+    "spineParts": [
+      {
+        "slot": "costumes_dress",
+        "template": "dress_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/coat/wealth_chinese"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_wealth_chinese"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_wealth_chinese"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_wealth_chinese"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_wealth_chinese"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesSuitRedStripes",
+    "icon": "ClothesSuitRedStripes",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/barbershop_quartet"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_common"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_common"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_schoolgirl_tartan"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_schoolgirl_tartan"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesBodyTaptap",
+    "icon": "ClothesBodyTaptap",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/body_Taptap"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_Taptap"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_Taptap"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_Taptap"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_Taptap"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesDressSwanPurple",
+    "icon": "ClothesDressSwanPurple",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dress_CawCaw",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/dress_swan_purple"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_dress_swan_purple"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_dress_swan_purple"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesDressSwanWihte",
+    "icon": "ClothesDressSwanWihte",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dress_CawCaw",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/dress_swan_wihte"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_dress_swan_wihte"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_dress_swan_wihte"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesBodySARrestrict",
+    "icon": "ClothesBodySARrestrict",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/body_SARrestrict"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_SARrestrict"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_SARrestrict"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesDressPeachBlossom",
+    "icon": "ClothesDressPeachBlossom",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/dress_peach_blossom",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/dress_peach_blossom"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_dress_peach_blossom"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_dress_peach_blossom"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesDressPeachPompous",
+    "icon": "ClothesDressPeachPompous",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dress_CawCaw",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/dress_peach_pompous"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_dress_peach_pompous"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_dress_peach_pompous"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesDressCottonCandy",
+    "icon": "ClothesDressCottonCandy",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dress_CawCaw",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/dress_cotton_candy"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_dress_cotton_candy"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_dress_cotton_candy"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesDressEatLemon",
+    "icon": "ClothesDressEatLemon",
+    "spineParts": [
+      {
+        "slot": "costumes_dress",
+        "template": "dress_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/dress_eat_lemon"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesFrenchFries",
+    "icon": "ClothesFrenchFries",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/french_fries"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesPortableConsole",
+    "icon": "ClothesPortableConsole",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/portable_console",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/portable_console"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesUniformNurse",
+    "icon": "ClothesUniformNurse",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dress_CawCaw",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/dress_uniform_nurse"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_princess_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_dress_uniform_nurse"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_princess_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_dress_uniform_nurse"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_dress_uniform_nurse_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_dress_uniform_nurse_L"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesUniformNurseMan",
+    "icon": "ClothesUniformNurseMan",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/uniform_nurse_man"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_suniform_nurse_man"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_suniform_nurse_man"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_suniform_nurse_man"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_suniform_nurse_man"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesUniformStewardess",
+    "icon": "ClothesUniformStewardess",
+    "spineParts": [
+      {
+        "slot": "costumes_dress",
+        "template": "dress_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/coat/uniform_stewardess"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_uniform_stewardess"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_uniform_stewardess"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_suniform_stewardess"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_suniform_stewardess"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesUniformCaptain",
+    "icon": "ClothesUniformCaptain",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/uniform_captain"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_uniform_captain"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_uniform_captain"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_common"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_common"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesUniformOfficeLady",
+    "icon": "ClothesUniformOfficeLady",
+    "spineParts": [
+      {
+        "slot": "costumes_dress",
+        "template": "dress_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/coat/uniform_office_lady"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_uniform_office"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_uniform_office"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesUniformOfficeMan",
+    "icon": "ClothesUniformOfficeMan",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/uniform_office_man"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_uniform_office"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_uniform_office"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_common"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_common"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesNeverReload",
+    "icon": "ClothesNeverReload",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/never_reload"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_never_reload"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_never_reload"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesPurpleDiamond",
+    "icon": "ClothesPurpleDiamond",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/purple_diamond"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_purple_diamond"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_purple_diamond"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_purple_diamond_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_purple_diamond_L"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesPantsDiaper",
+    "icon": "ClothesPantsDiaper",
+    "spineParts": [
+      {
+        "slot": "costumes_pants",
+        "template": "pants_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/pants/pants_diaper"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesDragonBoat",
+    "icon": "ClothesDragonBoat",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/dragon_boat"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_zhongkui_chinese",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_dragon_boat_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_zhongkui_chinese",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_dragon_boat_L"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesZhongKui",
+    "icon": "ClothesZhongKui",
+    "spineParts": [
+      {
+        "slot": "costumes_dress",
+        "template": "dress_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/coat/zhongkui_chinese"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_zhongkui_chinese"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_zhongkui_chinese"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_zhongkui_chinese",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_zhongkui_chinese"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_zhongkui_chinese",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_zhongkui_chinese"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesHanFu2021",
+    "icon": "ClothesHanFu2021",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/dress_peach_blossom",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/hanfu_2021"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_hanfu_2021"
+      },
+      {
+        "slot": "costumes_R_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve_front/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_hanfu_2021"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_hanfu_2021"
+      },
+      {
+        "slot": "costumes_L_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve_front/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_hanfu_2021"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesXiaKe",
+    "icon": "ClothesXiaKe",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/xiake"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_xiake_R"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_xiake_L"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_zhongkui_chinese",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_xiake_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_zhongkui_chinese",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_xiake_L"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesMorphoHelena",
+    "icon": "ClothesMorphoHelena",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dress_CawCaw",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/dress_morpho_helena"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_morpho_helena"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_morpho_helena"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_morpho_helena_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_morpho_helena_L"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesGraduate",
+    "icon": "ClothesGraduate",
+    "spineParts": [
+      {
+        "slot": "costumes_dress",
+        "template": "dress_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/dress_graduate"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_graduate"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_graduate"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesZongzi",
+    "icon": "ClothesZongzi",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/zongzi",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/special/zongzi"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesLittleBee",
+    "icon": "ClothesLittleBee",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/little_bee",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/special/little_bee"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_little_bee"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_little_bee"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_little_bee"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_little_bee"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesKindergarten",
+    "icon": "ClothesKindergarten",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/kindergarten"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_tshirt_common"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_tshirt_common"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_kindergarten"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_kindergarten"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesOverallFlower",
+    "icon": "ClothesOverallFlower",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/overall_flower"
+      },
+      {
+        "slot": "costumes_floatie",
+        "template": "dlc/mobile-legacy/costumes_floatie/sunflower",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/special/sunflower"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_tshirt_striped",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_tshirt_common"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_tshirt_striped",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_tshirt_common"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_common"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_common"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesPantsLeopardMan",
+    "icon": "ClothesPantsLeopardMan",
+    "spineParts": [
+      {
+        "slot": "costumes_pants",
+        "template": "pants_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/pants/pants_leopard_man"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_leopard_man_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_leopard_man_L"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesLeopardWoman",
+    "icon": "ClothesLeopardWoman",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/bikini/bikini_leopard_woman"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesBikiniStars",
+    "icon": "ClothesBikiniStars",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/bikini/bikini_stars"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesBagSnail",
+    "icon": "ClothesBagSnail",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/bag_snail"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesSandyHula",
+    "icon": "ClothesSandyHula",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/dress_peach_blossom",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/sandy_hula"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_sandy_hula"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_sandy_hula"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesBathrobe",
+    "icon": "ClothesBathrobe",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/bathrobe"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_bathrobe"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_bathrobe"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_bathrobe"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_bathrobe"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesMingWoman",
+    "icon": "ClothesMingWoman",
+    "spineParts": [
+      {
+        "slot": "costumes_dress",
+        "template": "dress_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/dress_ming_woman"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_ming_woman"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_ming_woman"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesMingMan",
+    "icon": "ClothesMingMan",
+    "spineParts": [
+      {
+        "slot": "costumes_dress",
+        "template": "dress_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/dress_ming_man"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_ming_man"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_ming_man"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesOutingWoman",
+    "icon": "ClothesOutingWoman",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dress_CawCaw",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/dress_outing_woman"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_dress_outing_woman"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_dress_outing_woman"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesOutingMan",
+    "icon": "ClothesOutingMan",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/outing_man"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_outing_man"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_outing_man"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_outing_man_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_outing_man_L"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesQingxin1",
+    "icon": "ClothesQingxin1",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dress_CawCaw",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/qingxin1"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_qingxin1"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_qingxin1"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_qingxin1"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_qingxin1"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesQingxin2",
+    "icon": "ClothesQingxin2",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/qingxin2"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_qingxin2"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_qingxin2"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_qingxin2"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_qingxin2"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesSummer",
+    "icon": "ClothesSummer",
+    "spineParts": [
+      {
+        "slot": "costumes_floatie",
+        "template": "dlc/mobile-legacy/costumes_floatie/floatie_swan",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/special/floatie_swan"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesBattleBlue",
+    "icon": "ClothesBattleBlue",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/battle_blue"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_battle_blue"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_battle_blue"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_battle_blue_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_battle_blue_L"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesBattleRed",
+    "icon": "ClothesBattleRed",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dress_CawCaw",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/battle_red"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_battle_red"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_battle_red"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_battle_red_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_battle_red_L"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesBasketball",
+    "icon": "ClothesBasketball",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/basketball"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_basketball_R"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_basketball_L"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_basketball_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_basketball_L"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesSarongBeachParty",
+    "icon": "ClothesSarongBeachParty",
+    "spineParts": [
+      {
+        "slot": "costumes_dress",
+        "template": "dress_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/sarong_beach_party"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesShirtBeachParty",
+    "icon": "ClothesShirtBeachParty",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/shirt_beach_party"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_shirt_beach_party"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_shirt_beach_party"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_shirt_beach_party"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_shirt_beach_party"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesCorn",
+    "icon": "ClothesCorn",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/corn",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/special/corn"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_corn_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_corn_L"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesCabbage",
+    "icon": "ClothesCabbage",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/cabbage"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_cabbage"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_cabbage"
+      },
+      {
+        "slot": "costumes_floatie",
+        "template": "dlc/mobile-legacy/costumes_floatie/cabbage",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/special/cabbage"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesCucumber",
+    "icon": "ClothesCucumber",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/cucumber",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/special/cucumber"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesPears",
+    "icon": "ClothesPears",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dress_CawCaw",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/pears"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_pears"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_pears"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_pears"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_pears"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesAzalea",
+    "icon": "ClothesAzalea",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/azalea"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_azalea"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_azalea"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesMelonSuspenders",
+    "icon": "ClothesMelonSuspenders",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/melon_suspenders"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_melon_suspenders"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_melon_suspenders"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_melon_suspenders_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_melon_suspenders_L"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesGrapesPurple",
+    "icon": "ClothesGrapesPurple",
+    "spineParts": [
+      {
+        "slot": "costumes_dress",
+        "template": "dress_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/grapes_purple"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_grapes_purple"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_grapes_purple"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_grapes_purple"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_grapes_purple"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesMoonlight",
+    "icon": "ClothesMoonlight",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/dress_moonlight",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/moonlight"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_moonlight"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_moonlight"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_moonlight_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_moonlight_L"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesBatPurple",
+    "icon": "ClothesBatPurple",
+    "spineParts": [
+      {
+        "slot": "costumes_dress",
+        "template": "dress_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/bat_purple"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_bat_purple"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_bat_purple"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesBatBlack",
+    "icon": "ClothesBatBlack",
+    "spineParts": [
+      {
+        "slot": "costumes_dress",
+        "template": "dress_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/bat_black"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_bat_black"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_bat_black"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesPajamasRabbit",
+    "icon": "ClothesPajamasRabbit",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dress_CawCaw",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/pajamas_rabbit"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_pajamas_rabbit_R"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_pajamas_rabbit_L"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_pajamas_rabbit"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_pajamas_rabbit"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesStrawberry",
+    "icon": "ClothesStrawberry",
+    "spineParts": [
+      {
+        "slot": "costumes_dress",
+        "template": "strawberry",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/special/strawberry"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesFormalRabbit",
+    "icon": "ClothesFormalRabbit",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/body_template_width",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/formal_rabbit"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_formal_rabbit"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_formal_rabbit"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_formal_rabbit_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_formal_rabbit_L"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesAlice",
+    "icon": "ClothesAlice",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/dress_moonlight",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/alice"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_alice"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_alice"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_alice"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_alice"
+      },
+      {
+        "slot": "costumes_cape",
+        "template": "dlc/mobile-legacy/costumes_cape/alice_bow",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/special/alice_bow"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesLittleRed",
+    "icon": "ClothesLittleRed",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/dress_moonlight",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/little_red"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_little_red"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_little_red"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_little_red_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_little_red_L"
+      },
+      {
+        "slot": "costumes_body_back",
+        "template": "dlc/mobile-legacy/costumes_body_back/costumes_body_back",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/little_red_back"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesSwordsman",
+    "icon": "ClothesSwordsman",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/swordsman"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_swordsman"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_swordsman"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_swordsman"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_swordsman"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesMadHatter",
+    "icon": "ClothesMadHatter",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/body_template_width",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/mad_hatter"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_mad_hatter"
+      },
+      {
+        "slot": "costumes_R_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve_front/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_mad_hatter"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_mad_hatter"
+      },
+      {
+        "slot": "costumes_L_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve_front/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_mad_hatter"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_mad_hatter"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_mad_hatter"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesDressRedQueen",
+    "icon": "ClothesDressRedQueen",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/red_queen",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/special/red_queen"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_red_queen_R"
+      },
+      {
+        "slot": "costumes_R_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve_front/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_red_queen_R2"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_red_queen_L"
+      },
+      {
+        "slot": "costumes_L_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve_front/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_red_queen_L"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesScarecrowPeople",
+    "icon": "ClothesScarecrowPeople",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/scarecrow_people"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_scarecrow_people_R"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_scarecrow_people_L"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_scarecrow_people_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_scarecrow_people_L"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesAladdin",
+    "icon": "ClothesAladdin",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/aladdin"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_aladdin"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_aladdin"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_zhongkui_chinese",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_aladdin"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_zhongkui_chinese",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_aladdin"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesDirector",
+    "icon": "ClothesDirector",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/director"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_director"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_director"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_director_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_director_L"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesPhotographer",
+    "icon": "ClothesPhotographer",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/photographer"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_photographer"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_photographer"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_photographer"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_photographer"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesStar",
+    "icon": "ClothesStar",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dress_CawCaw",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/star"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_star"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_star"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_star_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_star_L"
+      },
+      {
+        "slot": "costumes_cape",
+        "template": "dlc/mobile-legacy/costumes_cape/star_back",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/star_back"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesLittlePrinceCloak",
+    "icon": "ClothesLittlePrinceCloak",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/little_prince_crown"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_little_prince_crown"
+      },
+      {
+        "slot": "costumes_R_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve_front/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_little_prince_crown"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_little_prince_crown"
+      },
+      {
+        "slot": "costumes_L_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve_front/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_little_prince_crown"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_zhongkui_chinese",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_little_prince_crown_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_zhongkui_chinese",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_little_prince_crown_L"
+      },
+      {
+        "slot": "costumes_cape",
+        "template": "dlc/mobile-legacy/costumes_cape/little_prince_crown_back",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/special/little_prince_crown_back"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesGift",
+    "icon": "ClothesGift",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/body_template_width",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/gift"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_gift"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_gift"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesPenguin",
+    "icon": "ClothesPenguin",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/body_template_width",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/penguin"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve/sleeve_long_puppet",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_penguin"
+      },
+      {
+        "slot": "costumes_R_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve_front/sleeve_long_puppet",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_penguin"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve/sleeve_long_puppet",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_penguin"
+      },
+      {
+        "slot": "costumes_L_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve_front/sleeve_long_puppet",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_penguin"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_zhongkui_chinese",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_penguin"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_zhongkui_chinese",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_penguin"
+      },
+      {
+        "slot": "hand_extra2",
+        "template": "dlc/mobile-legacy/costumes_L_hand/costumes_L_hand",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_penguin_hand"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesSnow",
+    "icon": "ClothesSnow",
+    "spineParts": [
+      {
+        "slot": "costumes_dress",
+        "template": "dlc/mobile-legacy/costumes_coat/snow",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/special/snow"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesXmas",
+    "icon": "ClothesXmas",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dress_CawCaw",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/Xmas"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_Xmas"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_Xmas"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_Xmas_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_Xmas_L"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesWhiteCrane",
+    "icon": "ClothesWhiteCrane",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/dress_peach_blossom",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/white_crane"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_white_crane"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_white_crane"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_white_crane"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_white_crane"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesFisherman2021",
+    "icon": "ClothesFisherman2021",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/body_template_width_width",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/fisherman_2021"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_fisherman_2021"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_fisherman_2021"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_fisherman_2021"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_fisherman_2021"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesCRISPRMasTree",
+    "icon": "ClothesCRISPRMasTree",
+    "spineParts": [
+      {
+        "slot": "costumes_dress",
+        "template": "dress_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/CRISPRmas_tree"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesCottonPanda",
+    "icon": "ClothesCottonPanda",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dress_CawCaw",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/cotton_panda"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_cotton_panda"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_cotton_panda"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_zhongkui_chinese",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_cotton_panda"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_zhongkui_chinese",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_cotton_panda"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesTigerBoy",
+    "icon": "ClothesTigerBoy",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/body_template_width",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/tiger_boy"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve/sleeve_long_puppet",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_tiger_boy"
+      },
+      {
+        "slot": "costumes_R_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve_front/sleeve_long_puppet",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_tiger_boy"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve/sleeve_long_puppet",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_tiger_boy"
+      },
+      {
+        "slot": "costumes_L_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve_front/sleeve_long_puppet",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_tiger_boy"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_tiger_boy_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_tiger_boy_L"
+      },
+      {
+        "slot": "hand_extra2",
+        "template": "dlc/mobile-legacy/costumes_L_hand/costumes_L_hand",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_tiger_boy_hand"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesTigerGirl",
+    "icon": "ClothesTigerGirl",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/body_template_width",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/tiger_girl"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_tiger_girl"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_tiger_girl"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_tiger_girl"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_tiger_girl"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesSkating",
+    "icon": "ClothesSkating",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/skating"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_skating_R"
+      },
+      {
+        "slot": "costumes_R_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve_front/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_skating_R"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_skating_L"
+      },
+      {
+        "slot": "costumes_L_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve_front/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_skating_L"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_template_long",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_skating_L"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_template_long",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_skating_L"
+      },
+      {
+        "slot": "hand_extra2",
+        "template": "dlc/mobile-legacy/costumes_L_hand/costumes_L_hand",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_skating_hand"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesSkiing",
+    "icon": "ClothesSkiing",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/skiing"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_skiing"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_skiing"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_skiing_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_skiing_L"
+      },
+      {
+        "slot": "hand_extra2",
+        "template": "dlc/mobile-legacy/costumes_L_hand/costumes_L_hand",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_skiing_hand"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesDressTwilight",
+    "icon": "ClothesDressTwilight",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/dress_peach_blossom",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/dress_twilight"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve/sleeve_long_puppet",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_dress_twilight"
+      },
+      {
+        "slot": "costumes_R_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve_front/sleeve_long_puppet",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_dress_twilight"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve/sleeve_long_puppet",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_dress_twilight"
+      },
+      {
+        "slot": "costumes_L_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve_front/sleeve_long_puppet",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_dress_twilight"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesCoatWinter",
+    "icon": "ClothesCoatWinter",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dress_CawCaw",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/coat_winter"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_coat_winter"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_coat_winter"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_coat_winter"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_coat_winter"
+      },
+      {
+        "slot": "hand_extra2",
+        "template": "dlc/mobile-legacy/costumes_L_hand/costumes_L_hand",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_coat_winter_hand"
+      },
+      {
+        "slot": "costumes_pants",
+        "template": "pants_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/pants/pants_coat_winter"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesSteampunk",
+    "icon": "ClothesSteampunk",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dress_CawCaw",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/steampunk"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_steampunk"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_steampunk"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_steampunk"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_steampunk"
+      },
+      {
+        "slot": "costumes_pants",
+        "template": "pants_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/pants/pants_steampunk"
+      },
+      {
+        "slot": "costumes_dress",
+        "template": "dlc/mobile-legacy/costumes_coat/steampunk_gear",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/steampunk_gear"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesKoi",
+    "icon": "ClothesKoi",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/body_template_width_width",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/koi"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_koi"
+      },
+      {
+        "slot": "costumes_R_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve_front/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_koi"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_koi"
+      },
+      {
+        "slot": "costumes_L_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve_front/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_koi"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesOrange",
+    "icon": "ClothesOrange",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/orange"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve/sleeve_long_puppet",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_orange"
+      },
+      {
+        "slot": "costumes_R_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve_front/sleeve_long_puppet",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_orange"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve/sleeve_long_puppet",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_orange"
+      },
+      {
+        "slot": "costumes_L_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve_front/sleeve_long_puppet",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_orange"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_zhongkui_chinese",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_orange"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_zhongkui_chinese",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_orange"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesSpringFestival",
+    "icon": "ClothesSpringFestival",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/little_bee",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/spring_festival"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_spring_festival"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_spring_festival"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_spring_festival"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_spring_festival"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesMahjong",
+    "icon": "ClothesMahjong",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/body_template_width",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/mahjong"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_mahjong"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_mahjong"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_mahjong"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_mahjong"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesTigerPlayer",
+    "icon": "ClothesTigerPlayer",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/body_template_width",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/tiger_player"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_tiger_player_R"
+      },
+      {
+        "slot": "costumes_R_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve_front/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_tiger_player_R"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_tiger_player_L"
+      },
+      {
+        "slot": "costumes_L_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve_front/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_tiger_player_L"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_zhongkui_chinese",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_tiger_player"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_zhongkui_chinese",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_tiger_player"
+      },
+      {
+        "slot": "costumes_pants",
+        "template": "dlc/mobile-legacy/costumes_pants/tiger_player_tail",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/tiger_player_tail"
+      },
+      {
+        "slot": "bodyarmor3_R_arm",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve_shoulder/tiger_player_rightarm",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/tiger_player_rightarm"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesOpera",
+    "icon": "ClothesOpera",
+    "spineParts": [
+      {
+        "slot": "costumes_dress",
+        "template": "dress_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/opera"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_opera"
+      },
+      {
+        "slot": "costumes_R_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve_front/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_opera"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_opera"
+      },
+      {
+        "slot": "costumes_L_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve_front/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_opera"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_opera"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_opera"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesOverlord",
+    "icon": "ClothesOverlord",
+    "spineParts": [
+      {
+        "slot": "costumes_dress",
+        "template": "dress_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/overlord"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_overlord"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_overlord"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesYuji",
+    "icon": "ClothesYuji",
+    "spineParts": [
+      {
+        "slot": "costumes_dress",
+        "template": "dlc/mobile-legacy/costumes_coat/dress_template_width",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/yuji"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_yuji"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_yuji"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesJingyiwei",
+    "icon": "ClothesJingyiwei",
+    "spineParts": [
+      {
+        "slot": "costumes_dress",
+        "template": "dress_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/jingyiwei"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_jingyiwei"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_jingyiwei"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_jingyiwei"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_jingyiwei"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesFeather",
+    "icon": "ClothesFeather",
+    "spineParts": [
+      {
+        "slot": "costumes_dress",
+        "template": "dlc/mobile-legacy/costumes_coat/dress_template_width",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/feather"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_feather"
+      },
+      {
+        "slot": "costumes_R_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve_front/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_feather"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_feather"
+      },
+      {
+        "slot": "costumes_L_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve_front/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_feather"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesUniformBlueWhite",
+    "icon": "ClothesUniformBlueWhite",
+    "spineParts": [
+      {
+        "slot": "costumes_dress",
+        "template": "dress_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/uniform_bluewhite"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_uniform_bluewhite_R"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_uniform_bluewhite_L"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_uniform_bluewhite_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_uniform_bluewhite_L"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesXiaoShengHanFu",
+    "icon": "ClothesXiaoShengHanFu",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/dress_peach_blossom",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/xiaosheng_hanfu"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_xiaosheng_hanfu"
+      },
+      {
+        "slot": "costumes_R_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve_front/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_xiaosheng_hanfu"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_xiaosheng_hanfu"
+      },
+      {
+        "slot": "costumes_L_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve_front/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_xiaosheng_hanfu"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesDragonPattern",
+    "icon": "ClothesDragonPattern",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/dragon_pattern"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_dragon_pattern"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_dragon_pattern"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_zhongkui_chinese",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_dragon_pattern"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_zhongkui_chinese",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_dragon_pattern"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesBlackGloden",
+    "icon": "ClothesBlackGloden",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/black_gloden"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_black_gloden"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_black_gloden"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_black_gloden"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_black_gloden"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesCookies",
+    "icon": "ClothesCookies",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/body_template_width_width",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/cookies"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_cookies"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_cookies"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesMushroom",
+    "icon": "ClothesMushroom",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/mushroom"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_mushroom_R"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_mushroom_L"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_mushroom"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_mushroom"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesPear",
+    "icon": "ClothesPear",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dress_CawCaw",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/pear"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_pear_R"
+      },
+      {
+        "slot": "costumes_R_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve_front/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_pear_R"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_pear_L"
+      },
+      {
+        "slot": "costumes_L_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve_front/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_pear_L"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_pear_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_pear_L"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesJasminumFlower",
+    "icon": "ClothesJasminumFlower",
+    "spineParts": [
+      {
+        "slot": "costumes_dress",
+        "template": "dlc/mobile-legacy/costumes_coat/dress_template_width",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/jasminum_flower"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_jasminum_flower_R"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_jasminum_flower_L"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_jasminum_flower_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_jasminum_flower_L"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesJasmine",
+    "icon": "ClothesJasmine",
+    "spineParts": [
+      {
+        "slot": "costumes_dress",
+        "template": "dlc/mobile-legacy/costumes_coat/dress_template_width",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/jasmine"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_jasmine"
+      },
+      {
+        "slot": "costumes_R_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve_front/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_jasmine"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_jasmine"
+      },
+      {
+        "slot": "costumes_L_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve_front/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_jasmine"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_zhongkui_chinese",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_jasmine"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_zhongkui_chinese",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_jasmine"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesRhododendron",
+    "icon": "ClothesRhododendron",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/dress_peach_blossom",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/rhododendron"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_rhododendron"
+      },
+      {
+        "slot": "costumes_R_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_R_sleeve_front/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_rhododendron"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_rhododendron"
+      },
+      {
+        "slot": "costumes_L_sleeve_front",
+        "template": "dlc/mobile-legacy/costumes_L_sleeve_front/sleeve_long_template_wide",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_rhododendron"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesTycoon",
+    "icon": "ClothesTycoon",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/tycoon"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_tycoon_R"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_tycoon_L"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_tycoon"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_tycoon"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesElectricSweater",
+    "icon": "ClothesElectricSweater",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/electric_sweater"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_electric_sweater_R"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_electric_sweater_L"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_electric_sweater"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_electric_sweater"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesFireJacket",
+    "icon": "ClothesFireJacket",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/fire_jacket"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_fire_jacket_R"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_fire_jacket_L"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_fire_jacket"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_fire_jacket"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesBasketballVest",
+    "icon": "ClothesBasketballVest",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/basketball_vest"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_basketball_vest_R"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_basketball_vest_L"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_basketball_vest"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_basketball_vest"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesVestNo23",
+    "icon": "ClothesVestNo23",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/vest_no23"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_vest_no23"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_vest_no23_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_vest_no23_L"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesVestNo24",
+    "icon": "ClothesVestNo24",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/vest_no24"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_vest_no24"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_vest_no24_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_vest_no24_L"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesRedMakeRank",
+    "icon": "ClothesRedMakeRank",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/body_template_width_width",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/purple_makerank"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_red_makerank_R"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_red_makerank_L"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_red_makerank_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_red_makerank_L"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesPurpleMakeRank",
+    "icon": "ClothesPurpleMakeRank",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/body_template_width_width",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/red_makerank"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_purple_makerank_R"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_purple_makerank_L"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_purple_makerank_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_purple_makerank_L"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesScrawl",
+    "icon": "ClothesScrawl",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/body_template_width_width",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/scrawl"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_scrawl_R"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_scrawl_L"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_scrawl"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_scrawl"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesOneyear",
+    "icon": "ClothesOneyear",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/oneyear",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/oneyear"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_oneyear"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_oneyear"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_oneyear"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_oneyear"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesMech",
+    "icon": "ClothesMech",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/mech"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_mech_R"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_mech_L"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_mech_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_mech_L"
+      },
+      {
+        "slot": "hand_extra2",
+        "template": "dlc/mobile-legacy/costumes_L_hand/costumes_L_hand",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_mech_hand"
+      },
+      {
+        "slot": "costumes_dress",
+        "template": "dlc/mobile-legacy/costumes_coat/mech_yi",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/mech_yi"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesRabbitaSmith",
+    "icon": "ClothesRabbitaSmith",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/RabbitaSmith"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_RabbitaSmith"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_RabbitaSmith"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_RabbitaSmith"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_RabbitaSmith"
+      },
+      {
+        "slot": "costumes_dress",
+        "template": "dress_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/coat/coat_RabbitaSmith"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesMagician",
+    "icon": "ClothesMagician",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/magician"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_magician"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_magician"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_magician_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_magician_L"
+      },
+      {
+        "slot": "costumes_cape",
+        "template": "dlc/mobile-legacy/costumes_cape/star_back",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/magician_back"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesJuggleCrazy",
+    "icon": "ClothesJuggleCrazy",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "dlc/mobile-legacy/costumes_body/body_template_width",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/juggle_crazy"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_juggle_crazy"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_juggle_crazy"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_juggle_crazy"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_juggle_crazy"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesClownFemale",
+    "icon": "ClothesClownFemale",
+    "spineParts": [
+      {
+        "slot": "costumes_dress",
+        "template": "dlc/mobile-legacy/costumes_coat/dress_template_width",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/clown_female"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_clown_female_R"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_clown_female_L"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_clown_female_R"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_clown_female_L"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesMatchman",
+    "icon": "ClothesMatchman",
+    "spineParts": [
+      {
+        "slot": "costumes_body",
+        "template": "body_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/full/matchman"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_matchman"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_long_template",
+        "skin": "default",
+        "includeFront": true,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_matchman"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_matchman"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "leg_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_matchman"
+      },
+      {
+        "slot": "hand_extra2",
+        "template": "dlc/mobile-legacy/costumes_L_hand/costumes_L_hand",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_matchman_hand"
+      }
+    ]
+  },
+  {
+    "inventoryID": "ClothesOveralls",
+    "icon": "ClothesOveralls",
+    "spineParts": [
+      {
+        "slot": "costumes_dress",
+        "template": "dress_template",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/dress/overalls"
+      },
+      {
+        "slot": "costumes_R_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_overalls"
+      },
+      {
+        "slot": "costumes_L_sleeve",
+        "template": "sleeve_shirt_template",
+        "skin": "default",
+        "includeFront": false,
+        "region": "dlc/mobile-legacy/costumes/sleeves/sleeve_overalls"
+      },
+      {
+        "slot": "costumes_R_leg",
+        "template": "dlc/mobile-legacy/costumes_R_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_overalls"
+      },
+      {
+        "slot": "costumes_L_leg",
+        "template": "dlc/mobile-legacy/costumes_L_leg/leg_template_short",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/legs/leg_overalls"
+      }
+    ]
+  }
+]

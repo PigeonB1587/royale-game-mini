@@ -134,6 +134,15 @@ impl Character {
         self.copy_entity(id, placement, self.animation.clone())
     }
 
+    pub(crate) fn refreshed(&self, catalog: &crate::wardrobe::Catalog) -> Result<Self, String> {
+        self.copy_with_wardrobe(
+            self.id.clone(),
+            self.placement.clone(),
+            self.animation.clone(),
+            self.wardrobe.refreshed(catalog),
+        )
+    }
+
     fn copy_entity(
         &self,
         id: String,

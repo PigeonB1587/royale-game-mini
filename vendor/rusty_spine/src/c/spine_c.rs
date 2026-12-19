@@ -704,6 +704,26 @@ pub struct spMeshAttachment {
     pub edges: *mut c_ushort,
     pub width: c_float,
     pub height: c_float,
+    // Optional, owned by the unlinked mesh. One sample per weighted influence.
+    pub deformSamples: *mut DeformSample,
+}
+#[derive(Copy, Clone, Default)]
+#[repr(C)]
+pub struct DeformSample {
+    pub offsets: [usize; 3],
+    pub weights: [f32; 3],
+}
+impl DeformSample {
+    fn sample(&self, deltas: &[f32]) -> (f32, f32) {
+        let (mut x, mut y) = (0., 0.);
+        for (&i, w) in self.offsets.iter().zip(self.weights) {
+            if let Some([dx, dy, ..]) = deltas.get(i..) {
+                x += dx * w;
+                y += dy * w;
+            }
+        }
+        (x, y)
+    }
 }
 #[derive(Copy, Clone)]
 #[repr(C)]
@@ -5064,6 +5084,24 @@ pub unsafe extern "C" fn _spDeformTimeline_apply(
         return;
     }
     (*slot).deformCount = vertexCount;
+    // Unweighted keys contain absolute positions in the timeline owner's
+    // setup pose. For a fitted copy, rebase only the incoming key's share
+    // after blending. Never change shared frames or accumulate on redraw.
+    let rebase = || {
+        let current = (*slot).attachment.cast::<spVertexAttachment>();
+        let source = (*self_0).attachment.cast::<spVertexAttachment>();
+        if current == source || !(*current).bones.is_null() || !(*source).bones.is_null()
+            || (*current).vertices == (*source).vertices
+            || (*current).verticesCount != vertexCount || (*source).verticesCount != vertexCount
+        {
+            return;
+        }
+        // SAFETY: the matching timeline and counts above establish the common
+        // layout. Only this slot's allocated deform buffer is written.
+        for j in 0..vertexCount as usize {
+            *deformArray.add(j) += (*(*current).vertices.add(j) - *(*source).vertices.add(j)) * alpha;
+        }
+    };
     if time >= *frames.offset((framesCount - 1 as c_int) as isize) {
         let mut lastVertices: *const c_float =
             *((*self_0).frameVertices).offset((framesCount - 1 as c_int) as isize);
@@ -5150,6 +5188,7 @@ pub unsafe extern "C" fn _spDeformTimeline_apply(
                 _ => {}
             }
         }
+        rebase();
         return;
     }
     frame = search((*self_0).super_0.super_0.frames, time);
@@ -5255,6 +5294,7 @@ pub unsafe extern "C" fn _spDeformTimeline_apply(
             _ => {}
         }
     };
+    rebase();
 }
 #[no_mangle]
 pub unsafe extern "C" fn _spDeformTimeline_dispose(mut timeline: *mut spTimeline) {
@@ -13355,6 +13395,7 @@ pub unsafe extern "C" fn _spMeshAttachment_dispose(mut attachment: *mut spAttach
     _spFree((*self_0).uvs.cast::<c_void>());
     if ((*self_0).parentMesh).is_null() {
         _spVertexAttachment_deinit(&mut (*self_0).super_0);
+        _spFree((*self_0).deformSamples.cast::<c_void>());
         _spFree((*self_0).regionUVs.cast::<c_void>());
         _spFree((*self_0).triangles.cast::<c_void>());
         _spFree((*self_0).edges.cast::<c_void>());
@@ -13454,6 +13495,15 @@ pub unsafe extern "C" fn _spMeshAttachment_copy(
     }
     (*copy).width = (*self_0).width;
     (*copy).height = (*self_0).height;
+    if !(*self_0).deformSamples.is_null() {
+        let n = (*self_0).super_0.verticesCount as usize / 3;
+        (*copy).deformSamples = _spMalloc(
+            (n * ::core::mem::size_of::<DeformSample>()) as c_ulong,
+            (b"spine.c\0" as *const u8).cast::<c_char>(), 0,
+        ).cast();
+        (*copy).deformSamples.copy_from_nonoverlapping((*self_0).deformSamples, n);
+        (*copy).super_0.timelineAttachment = (*self_0).super_0.timelineAttachment;
+    }
     &mut (*copy).super_0.super_0
 }
 #[no_mangle]
@@ -13636,6 +13686,7 @@ pub unsafe extern "C" fn spMeshAttachment_setParentMesh(
         (*self_0).super_0.bonesCount = (*parentMesh).super_0.bonesCount;
         (*self_0).super_0.vertices = (*parentMesh).super_0.vertices;
         (*self_0).super_0.verticesCount = (*parentMesh).super_0.verticesCount;
+        (*self_0).deformSamples = (*parentMesh).deformSamples;
         (*self_0).regionUVs = (*parentMesh).regionUVs;
         (*self_0).triangles = (*parentMesh).triangles;
         (*self_0).trianglesCount = (*parentMesh).trianglesCount;
@@ -27894,10 +27945,12 @@ pub unsafe extern "C" fn spVertexAttachment_computeWorldVertices(
     let mut deformArray: *mut c_float = std::ptr::null_mut::<c_float>();
     let mut vertices: *mut c_float = std::ptr::null_mut::<c_float>();
     let mut bones: *mut c_int = std::ptr::null_mut::<c_int>();
+    let mut samples: *const DeformSample = std::ptr::null();
     if (*self_0).super_0.type_0 as c_uint == SP_ATTACHMENT_MESH as c_int as c_uint
         || (*self_0).super_0.type_0 as c_uint == SP_ATTACHMENT_LINKED_MESH as c_int as c_uint
     {
         let mut mesh: *mut spMeshAttachment = self_0.cast::<spMeshAttachment>();
+        samples = (*mesh).deformSamples;
         if !((*mesh).sequence).is_null() {
             spSequence_apply((*mesh).sequence, slot, &mut (*self_0).super_0);
         }
@@ -27987,10 +28040,19 @@ pub unsafe extern "C" fn spVertexAttachment_computeWorldVertices(
                 while v_0 < n_1 {
                     let mut bone_1: *mut spBone =
                         *skeletonBones.offset(*bones.offset(v_0 as isize) as isize);
-                    let mut vx_1: c_float =
-                        *vertices.offset(b_0 as isize) + *deformArray.offset(f as isize);
-                    let mut vy_1: c_float = *vertices.offset((b_0 + 1 as c_int) as isize)
-                        + *deformArray.offset((f + 1 as c_int) as isize);
+                    // Keep the slot in its native timeline layout for mixing. Only
+                    // project when reading it for an alternate weighted topology.
+                    let (dx, dy) = if samples.is_null() {
+                        (*deformArray.offset(f as isize), *deformArray.offset(f as isize + 1))
+                    } else {
+                        // SAFETY: the mesh owns one sample per xyz triple; f accounts
+                        // for skipped influences. Source indices are bounds checked.
+                        (*samples.add(f as usize / 2)).sample(::core::slice::from_raw_parts(
+                            deformArray, deformLength as usize,
+                        ))
+                    };
+                    let mut vx_1: c_float = *vertices.offset(b_0 as isize) + dx;
+                    let mut vy_1: c_float = *vertices.offset(b_0 as isize + 1) + dy;
                     let mut weight_0: c_float = *vertices.offset((b_0 + 2 as c_int) as isize);
                     wx_0 += (vx_1 * (*bone_1).a + vy_1 * (*bone_1).b + (*bone_1).worldX) * weight_0;
                     wy_0 += (vx_1 * (*bone_1).c + vy_1 * (*bone_1).d + (*bone_1).worldY) * weight_0;

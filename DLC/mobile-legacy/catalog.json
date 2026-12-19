@@ -1,0 +1,1856 @@
+{
+  "ClothesSkeletonCostume_error": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 301161,
+    "sourceRarity": 4
+  },
+  "ClothesBoxersHeart": {
+    "rarity": 1,
+    "description": "战斗结算随机获得",
+    "sourceId": 301212,
+    "sourceRarity": 2
+  },
+  "ClothesBlessingChinese": {
+    "rarity": 2,
+    "description": "商城售卖",
+    "sourceId": 301223,
+    "sourceRarity": 3
+  },
+  "ClothesWealthChinese": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 301224,
+    "sourceRarity": 4
+  },
+  "ClothesSuitRedStripes": {
+    "rarity": 3,
+    "description": "参与新手7日登录活动获得",
+    "sourceId": 301225,
+    "sourceRarity": 4
+  },
+  "ClothesBodyTaptap": {
+    "rarity": 3,
+    "description": "参与TapTap预约里程碑活动获得",
+    "sourceId": 301227,
+    "sourceRarity": 4
+  },
+  "ClothesDressSwanPurple": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 301228,
+    "sourceRarity": 4
+  },
+  "ClothesDressSwanWihte": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 301229,
+    "sourceRarity": 4
+  },
+  "ClothesBodySARrestrict": {
+    "rarity": 3,
+    "description": "参与预约邀请活动获得",
+    "sourceId": 301230,
+    "sourceRarity": 4
+  },
+  "ClothesDressPeachBlossom": {
+    "rarity": 3,
+    "description": "可在S1超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301247,
+    "sourceRarity": 4
+  },
+  "ClothesDressPeachPompous": {
+    "rarity": 3,
+    "description": "可在S1超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301248,
+    "sourceRarity": 4
+  },
+  "ClothesDressCottonCandy": {
+    "rarity": 3,
+    "description": "商城限时售卖",
+    "sourceId": 301249,
+    "sourceRarity": 4
+  },
+  "ClothesDressEatLemon": {
+    "rarity": 3,
+    "description": "参与吸管杯众筹活动获得",
+    "sourceId": 301250,
+    "sourceRarity": 4
+  },
+  "ClothesFrenchFries": {
+    "rarity": 3,
+    "description": "经历初次内测炸服事件获得",
+    "sourceId": 301251,
+    "sourceRarity": 4
+  },
+  "ClothesPortableConsole": {
+    "rarity": 3,
+    "description": "参与内测连续登录活动获得",
+    "sourceId": 301252,
+    "sourceRarity": 4
+  },
+  "ClothesUniformNurse": {
+    "rarity": 3,
+    "description": "可在S1超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301254,
+    "sourceRarity": 4
+  },
+  "ClothesUniformNurseMan": {
+    "rarity": 3,
+    "description": "可在S1超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301255,
+    "sourceRarity": 4
+  },
+  "ClothesUniformStewardess": {
+    "rarity": 3,
+    "description": "可在S1超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301256,
+    "sourceRarity": 4
+  },
+  "ClothesUniformCaptain": {
+    "rarity": 3,
+    "description": "可在S1超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301257,
+    "sourceRarity": 4
+  },
+  "ClothesUniformOfficeLady": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 301258,
+    "sourceRarity": 4
+  },
+  "ClothesUniformOfficeMan": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 301259,
+    "sourceRarity": 4
+  },
+  "ClothesNeverReload": {
+    "rarity": 2,
+    "description": "达成【换弹癌】成就获得",
+    "sourceId": 301260,
+    "sourceRarity": 3
+  },
+  "ClothesPurpleDiamond": {
+    "rarity": 3,
+    "description": "达成【能炸出紫晶吗？】成就获得",
+    "sourceId": 301261,
+    "sourceRarity": 4
+  },
+  "ClothesPantsDiaper": {
+    "rarity": 3,
+    "description": "参与儿童节收集活动获得",
+    "sourceId": 301262,
+    "sourceRarity": 4
+  },
+  "ClothesDragonBoat": {
+    "rarity": 2,
+    "description": "参与端午收集活动获得",
+    "sourceId": 301265,
+    "sourceRarity": 3
+  },
+  "ClothesZhongKui": {
+    "rarity": 3,
+    "description": "可在S2超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301266,
+    "sourceRarity": 4
+  },
+  "ClothesHanFu2021": {
+    "rarity": 3,
+    "description": "可在S2超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301267,
+    "sourceRarity": 4
+  },
+  "ClothesXiaKe": {
+    "rarity": 3,
+    "description": "参与端午收集活动获得",
+    "sourceId": 301268,
+    "sourceRarity": 4
+  },
+  "ClothesMorphoHelena": {
+    "rarity": 4,
+    "description": "参与万圣扭蛋活动获得",
+    "sourceId": 301269,
+    "sourceRarity": 5
+  },
+  "ClothesGraduate": {
+    "rarity": 2,
+    "description": "商城售卖",
+    "sourceId": 301270,
+    "sourceRarity": 3
+  },
+  "ClothesZongzi": {
+    "rarity": 3,
+    "description": "可在S2超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301271,
+    "sourceRarity": 4
+  },
+  "ClothesLittleBee": {
+    "rarity": 3,
+    "description": "可在S2超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301272,
+    "sourceRarity": 4
+  },
+  "ClothesBellCollar": {
+    "rarity": 2,
+    "description": "可在S2赛季手册奖励或时光机商店中获得",
+    "sourceId": 301273,
+    "sourceRarity": 3
+  },
+  "ClothesKindergarten": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 301274,
+    "sourceRarity": 4
+  },
+  "ClothesOverallFlower": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 301275,
+    "sourceRarity": 4
+  },
+  "ClothesPantsLeopardMan": {
+    "rarity": 2,
+    "description": "可在S3赛季手册奖励或时光机商店中获得",
+    "sourceId": 301276,
+    "sourceRarity": 3
+  },
+  "ClothesLeopardWoman": {
+    "rarity": 3,
+    "description": "可在S3超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301277,
+    "sourceRarity": 4
+  },
+  "ClothesBikiniStars": {
+    "rarity": 3,
+    "description": "可在S3赛季手册奖励或时光机商店中获得",
+    "sourceId": 301278,
+    "sourceRarity": 4
+  },
+  "ClothesBagSnail": {
+    "rarity": 3,
+    "description": "可在S3超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301279,
+    "sourceRarity": 4
+  },
+  "ClothesSandyHula": {
+    "rarity": 3,
+    "description": "可在S3超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301280,
+    "sourceRarity": 4
+  },
+  "ClothesBathrobe": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 301281,
+    "sourceRarity": 4
+  },
+  "ClothesMingWoman": {
+    "rarity": 3,
+    "description": "商城限时售卖（设计师：根正苗红红领JING）",
+    "sourceId": 301282,
+    "sourceRarity": 4
+  },
+  "ClothesMingMan": {
+    "rarity": 3,
+    "description": "商城限时售卖（设计师：根正苗红红领JING）",
+    "sourceId": 301283,
+    "sourceRarity": 4
+  },
+  "ClothesOutingWoman": {
+    "rarity": 3,
+    "description": "参与夏日收集活动获得",
+    "sourceId": 301284,
+    "sourceRarity": 4
+  },
+  "ClothesOutingMan": {
+    "rarity": 3,
+    "description": "参与夏日收集活动获得",
+    "sourceId": 301285,
+    "sourceRarity": 4
+  },
+  "ClothesQingxin1": {
+    "rarity": 3,
+    "description": "参与七夕收集活动获得",
+    "sourceId": 301286,
+    "sourceRarity": 4
+  },
+  "ClothesQingxin2": {
+    "rarity": 3,
+    "description": "参与七夕收集活动获得",
+    "sourceId": 301287,
+    "sourceRarity": 4
+  },
+  "ClothesSummer": {
+    "rarity": 3,
+    "description": "参与夏日大作战活动获得",
+    "sourceId": 301288,
+    "sourceRarity": 4
+  },
+  "ClothesBattleBlue": {
+    "rarity": 3,
+    "description": "参与夏日大作战活动获得",
+    "sourceId": 301289,
+    "sourceRarity": 4
+  },
+  "ClothesBattleRed": {
+    "rarity": 3,
+    "description": "参与夏日大作战活动获得",
+    "sourceId": 301290,
+    "sourceRarity": 4
+  },
+  "ClothesBasketball": {
+    "rarity": 2,
+    "description": "可在补给中心获得",
+    "sourceId": 301291,
+    "sourceRarity": 3
+  },
+  "ClothesSarongBeachParty": {
+    "rarity": 3,
+    "description": "暂未开放，敬请期待",
+    "sourceId": 301294,
+    "sourceRarity": 4
+  },
+  "ClothesShirtBeachParty": {
+    "rarity": 3,
+    "description": "暂未开放，敬请期待",
+    "sourceId": 301295,
+    "sourceRarity": 4
+  },
+  "ClothesCorn": {
+    "rarity": 3,
+    "description": "可在S4赛季手册奖励或时光机商店中获得",
+    "sourceId": 301296,
+    "sourceRarity": 4
+  },
+  "ClothesCabbage": {
+    "rarity": 3,
+    "description": "可在S4超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301297,
+    "sourceRarity": 4
+  },
+  "ClothesCucumber": {
+    "rarity": 3,
+    "description": "可在S4超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301298,
+    "sourceRarity": 4
+  },
+  "ClothesPears": {
+    "rarity": 3,
+    "description": "可在S4超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301299,
+    "sourceRarity": 4
+  },
+  "ClothesAzalea": {
+    "rarity": 3,
+    "description": "可在S4超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301300,
+    "sourceRarity": 4
+  },
+  "ClothesMelonSuspenders": {
+    "rarity": 3,
+    "description": "可在S4超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301301,
+    "sourceRarity": 4
+  },
+  "ClothesGrapesPurple": {
+    "rarity": 3,
+    "description": "可在S4超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301302,
+    "sourceRarity": 4
+  },
+  "ClothesMoonlight": {
+    "rarity": 3,
+    "description": "商城限时售卖",
+    "sourceId": 301303,
+    "sourceRarity": 4
+  },
+  "ClothesBatPurple": {
+    "rarity": 3,
+    "description": "参与万圣扭蛋活动获得",
+    "sourceId": 301304,
+    "sourceRarity": 4
+  },
+  "ClothesBatBlack": {
+    "rarity": 3,
+    "description": "参与万圣扭蛋活动获得",
+    "sourceId": 301305,
+    "sourceRarity": 4
+  },
+  "ClothesPajamasRabbit": {
+    "rarity": 3,
+    "description": "参与白兔的谢礼活动获得",
+    "sourceId": 301306,
+    "sourceRarity": 4
+  },
+  "ClothesStrawberry": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 301307,
+    "sourceRarity": 4
+  },
+  "ClothesFormalRabbit": {
+    "rarity": 3,
+    "description": "可在S5超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301309,
+    "sourceRarity": 4
+  },
+  "ClothesAlice": {
+    "rarity": 3,
+    "description": "可在S5赛季手册奖励或时光机商店中获得",
+    "sourceId": 301310,
+    "sourceRarity": 4
+  },
+  "ClothesLittleRed": {
+    "rarity": 2,
+    "description": "可在S5赛季手册奖励或时光机商店中获得（设计师：-RC-）",
+    "sourceId": 301311,
+    "sourceRarity": 3
+  },
+  "ClothesSwordsman": {
+    "rarity": 3,
+    "description": "可在S5超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301312,
+    "sourceRarity": 4
+  },
+  "ClothesMadHatter": {
+    "rarity": 3,
+    "description": "可在S5超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301313,
+    "sourceRarity": 4
+  },
+  "ClothesDressRedQueen": {
+    "rarity": 3,
+    "description": "商城限时售卖",
+    "sourceId": 301314,
+    "sourceRarity": 4
+  },
+  "ClothesScarecrowPeople": {
+    "rarity": 2,
+    "description": "可在S5超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301315,
+    "sourceRarity": 3
+  },
+  "ClothesAladdin": {
+    "rarity": 3,
+    "description": "可在S5赛季手册奖励或时光机商店中获得",
+    "sourceId": 301316,
+    "sourceRarity": 4
+  },
+  "ClothesDirector": {
+    "rarity": 3,
+    "description": "参与剧团活动获得",
+    "sourceId": 301317,
+    "sourceRarity": 4
+  },
+  "ClothesPhotographer": {
+    "rarity": 3,
+    "description": "参与剧团活动获得",
+    "sourceId": 301318,
+    "sourceRarity": 4
+  },
+  "ClothesStar": {
+    "rarity": 3,
+    "description": "参与剧团活动获得",
+    "sourceId": 301319,
+    "sourceRarity": 4
+  },
+  "ClothesLittlePrinceCloak": {
+    "rarity": 3,
+    "description": "商城限时售卖",
+    "sourceId": 301320,
+    "sourceRarity": 4
+  },
+  "ClothesGift": {
+    "rarity": 3,
+    "description": "参与圣诞兑换活动获得",
+    "sourceId": 301321,
+    "sourceRarity": 4
+  },
+  "ClothesPenguin": {
+    "rarity": 3,
+    "description": "参与圣诞兑换活动获得（设计师：芥子-吃土中XP）",
+    "sourceId": 301322,
+    "sourceRarity": 4
+  },
+  "ClothesSnow": {
+    "rarity": 3,
+    "description": "参与圣诞兑换活动获得",
+    "sourceId": 301323,
+    "sourceRarity": 4
+  },
+  "ClothesXmas": {
+    "rarity": 4,
+    "description": "商城限时售卖",
+    "sourceId": 301324,
+    "sourceRarity": 5
+  },
+  "ClothesWhiteCrane": {
+    "rarity": 3,
+    "description": "参与鄱阳湖联动活动获得",
+    "sourceId": 301325,
+    "sourceRarity": 4
+  },
+  "ClothesFisherman2021": {
+    "rarity": 3,
+    "description": "参与鄱阳湖联动活动获得",
+    "sourceId": 301326,
+    "sourceRarity": 4
+  },
+  "ClothesCRISPRMasTree": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 301327,
+    "sourceRarity": 4
+  },
+  "ClothesCottonPanda": {
+    "rarity": 2,
+    "description": "可在S6超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301328,
+    "sourceRarity": 3
+  },
+  "ClothesTigerBoy": {
+    "rarity": 3,
+    "description": "可在S6超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301329,
+    "sourceRarity": 4
+  },
+  "ClothesTigerGirl": {
+    "rarity": 3,
+    "description": "可在S6赛季手册奖励或时光机商店中获得",
+    "sourceId": 301330,
+    "sourceRarity": 4
+  },
+  "ClothesSkating": {
+    "rarity": 2,
+    "description": "可在S6赛季手册奖励或时光机商店中获得",
+    "sourceId": 301331,
+    "sourceRarity": 3
+  },
+  "ClothesSkiing": {
+    "rarity": 3,
+    "description": "可在S6赛季手册奖励或时光机商店中获得",
+    "sourceId": 301332,
+    "sourceRarity": 4
+  },
+  "ClothesDressTwilight": {
+    "rarity": 2,
+    "description": "可在S6超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301333,
+    "sourceRarity": 3
+  },
+  "ClothesCoatWinter": {
+    "rarity": 4,
+    "description": "可在S6超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301334,
+    "sourceRarity": 5
+  },
+  "ClothesSteampunk": {
+    "rarity": 3,
+    "description": "购买蒸汽朋克小狐狸手办获得",
+    "sourceId": 301335,
+    "sourceRarity": 4
+  },
+  "ClothesKoi": {
+    "rarity": 3,
+    "description": "参与春节活动获得（设计师：豆乳猪猪糖）",
+    "sourceId": 301336,
+    "sourceRarity": 4
+  },
+  "ClothesOrange": {
+    "rarity": 3,
+    "description": "参与春节活动获得",
+    "sourceId": 301337,
+    "sourceRarity": 4
+  },
+  "ClothesSpringFestival": {
+    "rarity": 3,
+    "description": "参与春节活动获得",
+    "sourceId": 301338,
+    "sourceRarity": 4
+  },
+  "ClothesMahjong": {
+    "rarity": 3,
+    "description": "参与春节活动获得（设计师：十）",
+    "sourceId": 301339,
+    "sourceRarity": 4
+  },
+  "ClothesTigerPlayer": {
+    "rarity": 3,
+    "description": "商城限时售卖（设计师：粉之毛）",
+    "sourceId": 301340,
+    "sourceRarity": 4
+  },
+  "ClothesOpera": {
+    "rarity": 3,
+    "description": "可在S7超级赛季手册奖励或时光机商店中获得（设计师：丸子鱼）",
+    "sourceId": 301341,
+    "sourceRarity": 4
+  },
+  "ClothesOverlord": {
+    "rarity": 3,
+    "description": "可在S7超级赛季手册奖励或时光机商店中获得（设计师：-刺山-）",
+    "sourceId": 301342,
+    "sourceRarity": 4
+  },
+  "ClothesYuji": {
+    "rarity": 3,
+    "description": "可在S7超级赛季手册奖励或时光机商店中获得（设计师：-刺山-）",
+    "sourceId": 301343,
+    "sourceRarity": 4
+  },
+  "ClothesJingyiwei": {
+    "rarity": 3,
+    "description": "可在S7超级赛季手册奖励或时光机商店中获得（设计师：夏落樱）",
+    "sourceId": 301344,
+    "sourceRarity": 4
+  },
+  "ClothesFeather": {
+    "rarity": 3,
+    "description": "可在S7超级赛季手册奖励或时光机商店中获得（设计师：NAE）",
+    "sourceId": 301345,
+    "sourceRarity": 4
+  },
+  "ClothesUniformBlueWhite": {
+    "rarity": 3,
+    "description": "可在S7超级赛季手册奖励或时光机商店中获得（设计师：西瓜吐籽宝）",
+    "sourceId": 301346,
+    "sourceRarity": 4
+  },
+  "ClothesXiaoShengHanFu": {
+    "rarity": 3,
+    "description": "可在S7赛季手册奖励或时光机商店中获得（设计师：叶勇）",
+    "sourceId": 301347,
+    "sourceRarity": 4
+  },
+  "ClothesDragonPattern": {
+    "rarity": 3,
+    "description": "可在S7赛季手册奖励或时光机商店中获得（设计师：Another332）",
+    "sourceId": 301348,
+    "sourceRarity": 4
+  },
+  "ClothesBlackGloden": {
+    "rarity": 3,
+    "description": "可在S7超级赛季手册奖励或时光机商店中获得（设计师：布尔什维克）",
+    "sourceId": 301349,
+    "sourceRarity": 4
+  },
+  "ClothesCookies": {
+    "rarity": 3,
+    "description": "参与活动获得",
+    "sourceId": 301350,
+    "sourceRarity": 4
+  },
+  "ClothesMushroom": {
+    "rarity": 3,
+    "description": "商城限时售卖",
+    "sourceId": 301351,
+    "sourceRarity": 4
+  },
+  "ClothesPear": {
+    "rarity": 3,
+    "description": "商城限时售卖",
+    "sourceId": 301352,
+    "sourceRarity": 4
+  },
+  "ClothesJasminumFlower": {
+    "rarity": 3,
+    "description": "参与春日旅行纪念册活动获得",
+    "sourceId": 301353,
+    "sourceRarity": 4
+  },
+  "ClothesJasmine": {
+    "rarity": 3,
+    "description": "参与春日旅行纪念册活动获得",
+    "sourceId": 301354,
+    "sourceRarity": 4
+  },
+  "ClothesRhododendron": {
+    "rarity": 3,
+    "description": "参与春日旅行纪念册活动获得",
+    "sourceId": 301355,
+    "sourceRarity": 4
+  },
+  "ClothesTycoon": {
+    "rarity": 3,
+    "description": "可在S8超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301356,
+    "sourceRarity": 4
+  },
+  "ClothesTycoonNeck": {
+    "rarity": 3,
+    "description": "可在S8超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301356,
+    "sourceRarity": 4
+  },
+  "ClothesElectricSweater": {
+    "rarity": 3,
+    "description": "可在S8超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301357,
+    "sourceRarity": 4
+  },
+  "ClothesFireJacket": {
+    "rarity": 3,
+    "description": "可在S8超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301358,
+    "sourceRarity": 4
+  },
+  "ClothesBasketballVest": {
+    "rarity": 3,
+    "description": "可在S8赛季手册奖励或时光机商店中获得",
+    "sourceId": 301359,
+    "sourceRarity": 4
+  },
+  "ClothesVestNo23": {
+    "rarity": 3,
+    "description": "可在S8超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301360,
+    "sourceRarity": 4
+  },
+  "ClothesVestNo24": {
+    "rarity": 3,
+    "description": "可在S8赛季手册奖励或时光机商店中获得",
+    "sourceId": 301361,
+    "sourceRarity": 4
+  },
+  "ClothesRedMakeRank": {
+    "rarity": 3,
+    "description": "可在S8超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301362,
+    "sourceRarity": 4
+  },
+  "ClothesPurpleMakeRank": {
+    "rarity": 3,
+    "description": "可在S8超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 301363,
+    "sourceRarity": 4
+  },
+  "ClothesScrawl": {
+    "rarity": 3,
+    "description": "参与涂鸦活动获得",
+    "sourceId": 301364,
+    "sourceRarity": 4
+  },
+  "ClothesOneyear": {
+    "rarity": 3,
+    "description": "参加周年庆活动获得",
+    "sourceId": 301365,
+    "sourceRarity": 4
+  },
+  "ClothesMech": {
+    "rarity": 4,
+    "description": "参加周年庆累充活动获得",
+    "sourceId": 301366,
+    "sourceRarity": 5
+  },
+  "ClothesRabbitaSmith": {
+    "rarity": 3,
+    "description": "参加周年庆活动获得",
+    "sourceId": 301367,
+    "sourceRarity": 4
+  },
+  "ClothesRabbitaSmithNeck": {
+    "rarity": 3,
+    "description": "参加周年庆活动获得",
+    "sourceId": 301367,
+    "sourceRarity": 4
+  },
+  "ClothesMagician": {
+    "rarity": 3,
+    "description": "可在S9赛季手册奖励中获得",
+    "sourceId": 301368,
+    "sourceRarity": 4
+  },
+  "ClothesJuggleCrazy": {
+    "rarity": 3,
+    "description": "参加周年庆活动获得",
+    "sourceId": 301369,
+    "sourceRarity": 4
+  },
+  "ClothesClownFemale": {
+    "rarity": 3,
+    "description": "可在S9赛季手册奖励中获得",
+    "sourceId": 301370,
+    "sourceRarity": 4
+  },
+  "ClothesMatchman": {
+    "rarity": 4,
+    "description": "可在动物城与肥狐对话获得",
+    "sourceId": 301371,
+    "sourceRarity": 5
+  },
+  "ClothesOveralls": {
+    "rarity": 3,
+    "description": "可在S9赛季手册奖励中获得",
+    "sourceId": 301372,
+    "sourceRarity": 4
+  },
+  "HatCowboy": {
+    "rarity": 2,
+    "description": "商城售卖",
+    "sourceId": 305103,
+    "sourceRarity": 3
+  },
+  "HatHelmetSAWCamp": {
+    "rarity": 1,
+    "description": "战斗结算随机获得",
+    "sourceId": 305108,
+    "sourceRarity": 2
+  },
+  "HatHelmetRebellionCamp": {
+    "rarity": 1,
+    "description": "战斗结算随机获得",
+    "sourceId": 305109,
+    "sourceRarity": 2
+  },
+  "HatChineseBlessing": {
+    "rarity": 2,
+    "description": "商城售卖",
+    "sourceId": 305111,
+    "sourceRarity": 3
+  },
+  "HatTophatWhite": {
+    "rarity": 3,
+    "description": "参与新手7日登录活动获得",
+    "sourceId": 305112,
+    "sourceRarity": 4
+  },
+  "HatChineseWealth": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 305113,
+    "sourceRarity": 4
+  },
+  "HatPompomChinese": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 305114,
+    "sourceRarity": 4
+  },
+  "HatBaseballTaptap": {
+    "rarity": 3,
+    "description": "参与TapTap预约里程碑活动获得",
+    "sourceId": 305115,
+    "sourceRarity": 4
+  },
+  "HatBaseballSARrestrict": {
+    "rarity": 3,
+    "description": "参与预约邀请活动获得",
+    "sourceId": 305116,
+    "sourceRarity": 4
+  },
+  "HatBeanieBeta": {
+    "rarity": 2,
+    "description": "暂未开放，敬请期待",
+    "sourceId": 305117,
+    "sourceRarity": 3
+  },
+  "HatPeachHeaddress": {
+    "rarity": 2,
+    "description": "可在S1赛季手册奖励或时光机商店中获得",
+    "sourceId": 305126,
+    "sourceRarity": 3
+  },
+  "HatCottonCandy": {
+    "rarity": 3,
+    "description": "商城限时售卖",
+    "sourceId": 305128,
+    "sourceRarity": 4
+  },
+  "HatAcidLemon": {
+    "rarity": 3,
+    "description": "参与吸管杯众筹活动获得",
+    "sourceId": 305129,
+    "sourceRarity": 4
+  },
+  "HatKetchup": {
+    "rarity": 3,
+    "description": "经历初次内测炸服事件获得",
+    "sourceId": 305130,
+    "sourceRarity": 4
+  },
+  "HatCarnationRing": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 305131,
+    "sourceRarity": 4
+  },
+  "HatUniformNurse": {
+    "rarity": 2,
+    "description": "可在S1超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 305132,
+    "sourceRarity": 3
+  },
+  "HatUniformNurseMan": {
+    "rarity": 2,
+    "description": "可在S1赛季手册奖励或时光机商店中获得",
+    "sourceId": 305133,
+    "sourceRarity": 3
+  },
+  "HatUniformStewardess": {
+    "rarity": 2,
+    "description": "可在S1超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 305134,
+    "sourceRarity": 3
+  },
+  "HatUniformCaptain": {
+    "rarity": 2,
+    "description": "可在S1赛季手册奖励或时光机商店中获得",
+    "sourceId": 305135,
+    "sourceRarity": 3
+  },
+  "HatHamsterball": {
+    "rarity": 3,
+    "description": "达成【这波是肉蛋战车】成就获得",
+    "sourceId": 305136,
+    "sourceRarity": 4
+  },
+  "HatPurpleDiamond": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 305137,
+    "sourceRarity": 4
+  },
+  "HatBambooDragonfly": {
+    "rarity": 3,
+    "description": "参与儿童节拼图活动获得",
+    "sourceId": 305138,
+    "sourceRarity": 4
+  },
+  "HatZongzi": {
+    "rarity": 2,
+    "description": "可在S2赛季手册奖励或时光机商店中获得",
+    "sourceId": 305140,
+    "sourceRarity": 3
+  },
+  "HatGarlic": {
+    "rarity": 3,
+    "description": "可在S2超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 305141,
+    "sourceRarity": 4
+  },
+  "HatZongziTianA": {
+    "rarity": 2,
+    "description": "暂未开放，敬请期待",
+    "sourceId": 305142,
+    "sourceRarity": 3
+  },
+  "HatZongziXianA": {
+    "rarity": 2,
+    "description": "暂未开放，敬请期待",
+    "sourceId": 305143,
+    "sourceRarity": 3
+  },
+  "HatZongziXianB": {
+    "rarity": 2,
+    "description": "可在S2赛季手册奖励或时光机商店中获得",
+    "sourceId": 305144,
+    "sourceRarity": 3
+  },
+  "HatZongziTianB": {
+    "rarity": 2,
+    "description": "可在S2赛季手册奖励或时光机商店中获得",
+    "sourceId": 305145,
+    "sourceRarity": 3
+  },
+  "HatZhongKui": {
+    "rarity": 3,
+    "description": "可在S2超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 305146,
+    "sourceRarity": 4
+  },
+  "HatHanfu2021": {
+    "rarity": 3,
+    "description": "可在S2超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 305147,
+    "sourceRarity": 4
+  },
+  "HatXiaKe": {
+    "rarity": 3,
+    "description": "参与端午收集活动获得",
+    "sourceId": 305148,
+    "sourceRarity": 4
+  },
+  "HatLady": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 305149,
+    "sourceRarity": 4
+  },
+  "HatMorphoHelena": {
+    "rarity": 4,
+    "description": "参与万圣扭蛋活动获得",
+    "sourceId": 305150,
+    "sourceRarity": 5
+  },
+  "HatLittleBee": {
+    "rarity": 3,
+    "description": "可在S2赛季手册奖励或时光机商店中获得",
+    "sourceId": 305151,
+    "sourceRarity": 4
+  },
+  "HatSmallYellowCap": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 305152,
+    "sourceRarity": 4
+  },
+  "HatFlowerHairpin": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 305153,
+    "sourceRarity": 4
+  },
+  "HatBeanieFrog": {
+    "rarity": 3,
+    "description": "可在S3赛季手册奖励或时光机商店中获得",
+    "sourceId": 305154,
+    "sourceRarity": 4
+  },
+  "HatHelmetSnail": {
+    "rarity": 3,
+    "description": "可在S3赛季手册奖励或时光机商店中获得",
+    "sourceId": 305155,
+    "sourceRarity": 4
+  },
+  "HatVisorFan": {
+    "rarity": 4,
+    "description": "暂未开放，敬请期待",
+    "sourceId": 305156,
+    "sourceRarity": 5
+  },
+  "HatSandyHula": {
+    "rarity": 3,
+    "description": "可在S3超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 305157,
+    "sourceRarity": 4
+  },
+  "HatHachiMaki": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 305158,
+    "sourceRarity": 4
+  },
+  "HaPlushBall": {
+    "rarity": 3,
+    "description": "商城限时售卖（设计师：根正苗红红领JING）",
+    "sourceId": 305159,
+    "sourceRarity": 4
+  },
+  "HatMingHat": {
+    "rarity": 3,
+    "description": "商城限时售卖（设计师：根正苗红红领JING）",
+    "sourceId": 305160,
+    "sourceRarity": 4
+  },
+  "HatOutingWoman": {
+    "rarity": 3,
+    "description": "参与夏日收集活动获得",
+    "sourceId": 305161,
+    "sourceRarity": 4
+  },
+  "HatPineapple": {
+    "rarity": 3,
+    "description": "暂未开放，敬请期待",
+    "sourceId": 305162,
+    "sourceRarity": 4
+  },
+  "HatBodian": {
+    "rarity": 3,
+    "description": "参与七夕收集活动获得",
+    "sourceId": 305163,
+    "sourceRarity": 4
+  },
+  "HatBodianBowknot": {
+    "rarity": 3,
+    "description": "参与七夕收集活动获得",
+    "sourceId": 305164,
+    "sourceRarity": 4
+  },
+  "HatSummer": {
+    "rarity": 3,
+    "description": "参与夏日大作战活动获得",
+    "sourceId": 305165,
+    "sourceRarity": 4
+  },
+  "HatBattleBlue": {
+    "rarity": 3,
+    "description": "参与夏日大作战活动获得",
+    "sourceId": 305166,
+    "sourceRarity": 4
+  },
+  "HatBattleRed": {
+    "rarity": 3,
+    "description": "参与夏日大作战活动获得",
+    "sourceId": 305167,
+    "sourceRarity": 4
+  },
+  "HatIceCreamCone": {
+    "rarity": 3,
+    "description": "可在补给中心获得",
+    "sourceId": 305168,
+    "sourceRarity": 4
+  },
+  "HatPinkPolkadotBow": {
+    "rarity": 3,
+    "description": "暂未开放，敬请期待",
+    "sourceId": 305169,
+    "sourceRarity": 4
+  },
+  "HatEasterNest": {
+    "rarity": 3,
+    "description": "暂未开放，敬请期待",
+    "sourceId": 305170,
+    "sourceRarity": 4
+  },
+  "HatPears": {
+    "rarity": 3,
+    "description": "可在S4赛季手册奖励或时光机商店中获得",
+    "sourceId": 305174,
+    "sourceRarity": 4
+  },
+  "HatChili": {
+    "rarity": 3,
+    "description": "可在S4超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 305175,
+    "sourceRarity": 4
+  },
+  "HatMelonBeret": {
+    "rarity": 3,
+    "description": "可在S4超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 305176,
+    "sourceRarity": 4
+  },
+  "HatGrapes": {
+    "rarity": 3,
+    "description": "可在S4赛季手册奖励或时光机商店中获得",
+    "sourceId": 305177,
+    "sourceRarity": 4
+  },
+  "HatAppleBeret": {
+    "rarity": 3,
+    "description": "可在S4超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 305178,
+    "sourceRarity": 4
+  },
+  "HatMoonlight": {
+    "rarity": 3,
+    "description": "商城限时售卖",
+    "sourceId": 305179,
+    "sourceRarity": 4
+  },
+  "HatBatPurple": {
+    "rarity": 3,
+    "description": "参与万圣扭蛋活动获得",
+    "sourceId": 305180,
+    "sourceRarity": 4
+  },
+  "HatBatBlack": {
+    "rarity": 3,
+    "description": "参与万圣扭蛋活动获得",
+    "sourceId": 305181,
+    "sourceRarity": 4
+  },
+  "HatBeanieBandageCat": {
+    "rarity": 3,
+    "description": "参与万圣扭蛋活动获得",
+    "sourceId": 305182,
+    "sourceRarity": 4
+  },
+  "HatBeanieBandageBear": {
+    "rarity": 3,
+    "description": "参与万圣扭蛋活动获得",
+    "sourceId": 305183,
+    "sourceRarity": 4
+  },
+  "HatRabbit": {
+    "rarity": 3,
+    "description": "参与白兔的谢礼活动获得",
+    "sourceId": 305184,
+    "sourceRarity": 4
+  },
+  "HatPajamasRabbit": {
+    "rarity": 3,
+    "description": "参与中秋登录活动获得",
+    "sourceId": 305185,
+    "sourceRarity": 4
+  },
+  "HatPaperhatNewspaper": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 305186,
+    "sourceRarity": 4
+  },
+  "HatFormalRabbit": {
+    "rarity": 3,
+    "description": "可在S5超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 305187,
+    "sourceRarity": 4
+  },
+  "HatAlice": {
+    "rarity": 3,
+    "description": "可在S5超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 305188,
+    "sourceRarity": 4
+  },
+  "HatLittleRed": {
+    "rarity": 2,
+    "description": "可在S5超级赛季手册奖励或时光机商店中获得（设计师：-RC-）",
+    "sourceId": 305189,
+    "sourceRarity": 3
+  },
+  "HatSwordsman": {
+    "rarity": 3,
+    "description": "可在S5赛季手册奖励或时光机商店中获得",
+    "sourceId": 305190,
+    "sourceRarity": 4
+  },
+  "HatMadHatter": {
+    "rarity": 3,
+    "description": "可在S5超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 305191,
+    "sourceRarity": 4
+  },
+  "HatCrownRedQueen": {
+    "rarity": 3,
+    "description": "商城限时售卖",
+    "sourceId": 305192,
+    "sourceRarity": 4
+  },
+  "HatScarecrowPeople": {
+    "rarity": 2,
+    "description": "可在S5赛季手册奖励或时光机商店中获得",
+    "sourceId": 305193,
+    "sourceRarity": 3
+  },
+  "HatAladdin": {
+    "rarity": 3,
+    "description": "可在S5超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 305194,
+    "sourceRarity": 4
+  },
+  "HatHunter": {
+    "rarity": 3,
+    "description": "用于躲猫猫模式区分阵营，不在角色系统展示",
+    "sourceId": 305195,
+    "sourceRarity": 4
+  },
+  "HatHider": {
+    "rarity": 3,
+    "description": "用于躲猫猫模式区分阵营，不在角色系统展示",
+    "sourceId": 305196,
+    "sourceRarity": 4
+  },
+  "HatBowDotsSkull": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 305197,
+    "sourceRarity": 4
+  },
+  "HatDirector": {
+    "rarity": 3,
+    "description": "参与剧团活动获得",
+    "sourceId": 305198,
+    "sourceRarity": 4
+  },
+  "HatPhotographer": {
+    "rarity": 3,
+    "description": "参与剧团活动获得",
+    "sourceId": 305199,
+    "sourceRarity": 4
+  },
+  "HatStar": {
+    "rarity": 3,
+    "description": "参与剧团活动获得",
+    "sourceId": 305200,
+    "sourceRarity": 4
+  },
+  "HatLittlePrinceCrown": {
+    "rarity": 3,
+    "description": "商城限时售卖",
+    "sourceId": 305201,
+    "sourceRarity": 4
+  },
+  "HatGift": {
+    "rarity": 3,
+    "description": "参与圣诞兑换活动获得",
+    "sourceId": 305202,
+    "sourceRarity": 4
+  },
+  "HatPenguin": {
+    "rarity": 3,
+    "description": "参与圣诞兑换活动获得（设计师：芥子-吃土中XP）",
+    "sourceId": 305203,
+    "sourceRarity": 4
+  },
+  "HatBellsFlower": {
+    "rarity": 3,
+    "description": "参与圣诞兑换活动获得",
+    "sourceId": 305204,
+    "sourceRarity": 4
+  },
+  "HatSnow": {
+    "rarity": 3,
+    "description": "参与圣诞兑换活动获得",
+    "sourceId": 305205,
+    "sourceRarity": 4
+  },
+  "HatXmas": {
+    "rarity": 4,
+    "description": "商城限时售卖",
+    "sourceId": 305206,
+    "sourceRarity": 5
+  },
+  "HatWhiteCrane": {
+    "rarity": 3,
+    "description": "参与鄱阳湖联动活动获得",
+    "sourceId": 305207,
+    "sourceRarity": 4
+  },
+  "HatFisherman2021": {
+    "rarity": 3,
+    "description": "参与鄱阳湖联动活动获得",
+    "sourceId": 305208,
+    "sourceRarity": 4
+  },
+  "HatPlushPanda": {
+    "rarity": 2,
+    "description": "可在S6超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 305209,
+    "sourceRarity": 3
+  },
+  "HatTigerBoy": {
+    "rarity": 3,
+    "description": "可在S6赛季手册奖励或时光机商店中获得",
+    "sourceId": 305210,
+    "sourceRarity": 4
+  },
+  "HatTigerGirl": {
+    "rarity": 3,
+    "description": "可在S6超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 305211,
+    "sourceRarity": 4
+  },
+  "HatSkiingHelmet": {
+    "rarity": 3,
+    "description": "可在S6超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 305212,
+    "sourceRarity": 4
+  },
+  "HatCloakPlush": {
+    "rarity": 2,
+    "description": "可在S6赛季手册奖励或时光机商店中获得",
+    "sourceId": 305213,
+    "sourceRarity": 3
+  },
+  "HatEaveSnow": {
+    "rarity": 3,
+    "description": "可在S6超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 305214,
+    "sourceRarity": 4
+  },
+  "HatMachinery": {
+    "rarity": 3,
+    "description": "购买蒸汽朋克小狐狸手办获得",
+    "sourceId": 305215,
+    "sourceRarity": 4
+  },
+  "HatKoi": {
+    "rarity": 3,
+    "description": "参与春节活动获得（设计师：豆乳猪猪糖）",
+    "sourceId": 305216,
+    "sourceRarity": 4
+  },
+  "HatKoiFish": {
+    "rarity": 3,
+    "description": "参与春节活动获得",
+    "sourceId": 305217,
+    "sourceRarity": 4
+  },
+  "HatSpringFestival": {
+    "rarity": 3,
+    "description": "参与春节活动获得",
+    "sourceId": 305219,
+    "sourceRarity": 4
+  },
+  "HatMahjong": {
+    "rarity": 3,
+    "description": "参与春节活动获得（设计师：十）",
+    "sourceId": 305220,
+    "sourceRarity": 4
+  },
+  "HatTigerPlayer": {
+    "rarity": 3,
+    "description": "商城限时售卖（设计师：粉之毛）",
+    "sourceId": 305221,
+    "sourceRarity": 4
+  },
+  "HatNianRed": {
+    "rarity": 3,
+    "description": "行鸡走肉用",
+    "sourceId": 305222,
+    "sourceRarity": 4
+  },
+  "HatNianWhite": {
+    "rarity": 3,
+    "description": "行鸡走肉用",
+    "sourceId": 305223,
+    "sourceRarity": 4
+  },
+  "HatOpera": {
+    "rarity": 3,
+    "description": "可在S7赛季手册奖励或时光机商店中获得（设计师：丸子鱼）",
+    "sourceId": 305224,
+    "sourceRarity": 4
+  },
+  "HatOverlord": {
+    "rarity": 3,
+    "description": "可在S7赛季手册奖励或时光机商店中获得（设计师：-刺山-）",
+    "sourceId": 305225,
+    "sourceRarity": 4
+  },
+  "HatYuji": {
+    "rarity": 3,
+    "description": "可在S7超级赛季手册奖励或时光机商店中获得（设计师：-刺山-）",
+    "sourceId": 305226,
+    "sourceRarity": 4
+  },
+  "HatFuTou": {
+    "rarity": 3,
+    "description": "可在S7超级赛季手册奖励或时光机商店中获得（设计师：夏落樱）",
+    "sourceId": 305227,
+    "sourceRarity": 4
+  },
+  "HatPiaoPiao": {
+    "rarity": 3,
+    "description": "可在S7超级赛季手册奖励或时光机商店中获得（设计师：NAE）",
+    "sourceId": 305228,
+    "sourceRarity": 4
+  },
+  "HatClaspStudent": {
+    "rarity": 3,
+    "description": "可在S7超级赛季手册奖励或时光机商店中获得（设计师：西瓜吐籽宝）",
+    "sourceId": 305229,
+    "sourceRarity": 4
+  },
+  "HatTowelConfucian": {
+    "rarity": 3,
+    "description": "可在S7超级赛季手册奖励或时光机商店中获得（设计师：叶勇）",
+    "sourceId": 305230,
+    "sourceRarity": 4
+  },
+  "HatDragonDance": {
+    "rarity": 3,
+    "description": "可在S7超级赛季手册奖励或时光机商店中获得（设计师：Another332）",
+    "sourceId": 305231,
+    "sourceRarity": 4
+  },
+  "HatGoldIngotChinese": {
+    "rarity": 2,
+    "description": "商城售卖",
+    "sourceId": 305232,
+    "sourceRarity": 3
+  },
+  "HatChocolate": {
+    "rarity": 3,
+    "description": "参与活动获得",
+    "sourceId": 305233,
+    "sourceRarity": 4
+  },
+  "HatPear": {
+    "rarity": 3,
+    "description": "商城限时售卖",
+    "sourceId": 305235,
+    "sourceRarity": 4
+  },
+  "HatJasminumFlower": {
+    "rarity": 3,
+    "description": "参与春日旅行纪念册活动获得",
+    "sourceId": 305236,
+    "sourceRarity": 4
+  },
+  "HatJasmine": {
+    "rarity": 3,
+    "description": "参与春日旅行纪念册活动获得",
+    "sourceId": 305237,
+    "sourceRarity": 4
+  },
+  "HatRhododendron": {
+    "rarity": 3,
+    "description": "参与春日旅行纪念册活动获得",
+    "sourceId": 305238,
+    "sourceRarity": 4
+  },
+  "HatDaisy": {
+    "rarity": 3,
+    "description": "完成春日旅行纪念册活动限时成就获得",
+    "sourceId": 305239,
+    "sourceRarity": 4
+  },
+  "HatElectricSweater": {
+    "rarity": 3,
+    "description": "可在S8超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 305240,
+    "sourceRarity": 4
+  },
+  "HatFireEarphone": {
+    "rarity": 4,
+    "description": "可在S8超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 305241,
+    "sourceRarity": 5
+  },
+  "HatBasketballScarf": {
+    "rarity": 3,
+    "description": "可在S8超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 305242,
+    "sourceRarity": 4
+  },
+  "HatBasketballCapNo23": {
+    "rarity": 3,
+    "description": "可在S8超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 305243,
+    "sourceRarity": 4
+  },
+  "HatHairBandNo24": {
+    "rarity": 3,
+    "description": "可在S8超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 305244,
+    "sourceRarity": 4
+  },
+  "HatRedHeadset": {
+    "rarity": 3,
+    "description": "可在S8赛季手册奖励或时光机商店中获得",
+    "sourceId": 305245,
+    "sourceRarity": 4
+  },
+  "HatPurpleHeadset": {
+    "rarity": 3,
+    "description": "可在S8赛季手册奖励或时光机商店中获得",
+    "sourceId": 305246,
+    "sourceRarity": 4
+  },
+  "HatScrawl": {
+    "rarity": 3,
+    "description": "参与涂鸦活动获得",
+    "sourceId": 305247,
+    "sourceRarity": 4
+  },
+  "HatOneyear": {
+    "rarity": 3,
+    "description": "参加周年庆活动获得",
+    "sourceId": 305248,
+    "sourceRarity": 4
+  },
+  "HatMech": {
+    "rarity": 4,
+    "description": "参加周年庆累充活动获得",
+    "sourceId": 305249,
+    "sourceRarity": 5
+  },
+  "HatMagician": {
+    "rarity": 3,
+    "description": "可在S9赛季手册奖励中获得",
+    "sourceId": 305250,
+    "sourceRarity": 4
+  },
+  "HatJuggleCrazy": {
+    "rarity": 3,
+    "description": "参加周年庆活动获得",
+    "sourceId": 305251,
+    "sourceRarity": 4
+  },
+  "HatClownFemale": {
+    "rarity": 3,
+    "description": "可在S9赛季手册奖励中获得",
+    "sourceId": 305252,
+    "sourceRarity": 4
+  },
+  "HatMatchman": {
+    "rarity": 4,
+    "description": "可在动物城与肥狐对话获得",
+    "sourceId": 305253,
+    "sourceRarity": 5
+  },
+  "HatTaco": {
+    "rarity": 3,
+    "description": "可在S9赛季手册奖励中获得",
+    "sourceId": 305254,
+    "sourceRarity": 4
+  },
+  "BeardWealth": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 303040,
+    "sourceRarity": 4
+  },
+  "BeardNipple": {
+    "rarity": 3,
+    "description": "参与儿童节收集活动获得",
+    "sourceId": 303041,
+    "sourceRarity": 4
+  },
+  "BeardBlush": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 303042,
+    "sourceRarity": 4
+  },
+  "BeardBattleBlue": {
+    "rarity": 3,
+    "description": "参与夏日大作战活动获得",
+    "sourceId": 303043,
+    "sourceRarity": 4
+  },
+  "BeardFaceMaskBlue": {
+    "rarity": 3,
+    "description": "可在补给中心获得",
+    "sourceId": 303044,
+    "sourceRarity": 4
+  },
+  "BeardMoon": {
+    "rarity": 3,
+    "description": "达成【看过最多星星的兔子】成就获得",
+    "sourceId": 303045,
+    "sourceRarity": 4
+  },
+  "BeardStar": {
+    "rarity": 3,
+    "description": "参与剧团活动获得",
+    "sourceId": 303046,
+    "sourceRarity": 4
+  },
+  "BeardTigerPlayer": {
+    "rarity": 3,
+    "description": "商城限时售卖（设计师：粉之毛）",
+    "sourceId": 303047,
+    "sourceRarity": 4
+  },
+  "BeardOpera": {
+    "rarity": 3,
+    "description": "可在S7超级赛季手册奖励或时光机商店中获得（设计师：丸子鱼）",
+    "sourceId": 303048,
+    "sourceRarity": 4
+  },
+  "BeardOverlord": {
+    "rarity": 3,
+    "description": "可在S7赛季手册奖励或时光机商店中获得（设计师：-刺山-）",
+    "sourceId": 303049,
+    "sourceRarity": 4
+  },
+  "BeardElectricSweater": {
+    "rarity": 3,
+    "description": "可在S8赛季手册奖励或时光机商店中获得",
+    "sourceId": 303050,
+    "sourceRarity": 4
+  },
+  "BeardScrawl": {
+    "rarity": 3,
+    "description": "参与涂鸦活动获得",
+    "sourceId": 303051,
+    "sourceRarity": 4
+  },
+  "GlassesTriangleYellow": {
+    "rarity": 2,
+    "description": "商城售卖",
+    "sourceId": 304039,
+    "sourceRarity": 3
+  },
+  "GlassesTriangleRed": {
+    "rarity": 2,
+    "description": "商城售卖",
+    "sourceId": 304041,
+    "sourceRarity": 3
+  },
+  "GlassesChineseMoney": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 304044,
+    "sourceRarity": 4
+  },
+  "GlassesSunglassesRoundYellow": {
+    "rarity": 2,
+    "description": "参与新手7日登录活动获得",
+    "sourceId": 304045,
+    "sourceRarity": 3
+  },
+  "GlassesHypnotic": {
+    "rarity": 4,
+    "description": "商城售卖",
+    "sourceId": 304046,
+    "sourceRarity": 5
+  },
+  "GlassesFireAimVR": {
+    "rarity": 3,
+    "description": "暂未开放，敬请期待",
+    "sourceId": 304049,
+    "sourceRarity": 4
+  },
+  "GlassesTiga": {
+    "rarity": 3,
+    "description": "参与儿童节拼图活动获得",
+    "sourceId": 304050,
+    "sourceRarity": 4
+  },
+  "GlassesSwimSnail": {
+    "rarity": 3,
+    "description": "可在S3赛季手册奖励或时光机商店中获得",
+    "sourceId": 304053,
+    "sourceRarity": 4
+  },
+  "GlassesFunnyMask": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 304054,
+    "sourceRarity": 4
+  },
+  "GlassesSummer": {
+    "rarity": 3,
+    "description": "参与夏日大作战活动获得",
+    "sourceId": 304055,
+    "sourceRarity": 4
+  },
+  "GlassesBattleRed": {
+    "rarity": 3,
+    "description": "参与夏日大作战活动获得",
+    "sourceId": 304056,
+    "sourceRarity": 4
+  },
+  "GlassesWatermelon": {
+    "rarity": 3,
+    "description": "可在补给中心获得",
+    "sourceId": 304057,
+    "sourceRarity": 4
+  },
+  "GlassesSunglassesBeachParty": {
+    "rarity": 3,
+    "description": "暂未开放，敬请期待",
+    "sourceId": 304061,
+    "sourceRarity": 4
+  },
+  "GlassesSkiing": {
+    "rarity": 3,
+    "description": "可在S6超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 304063,
+    "sourceRarity": 4
+  },
+  "GlassesSingleChipSnow": {
+    "rarity": 3,
+    "description": "可在S6赛季手册奖励或时光机商店中获得",
+    "sourceId": 304064,
+    "sourceRarity": 4
+  },
+  "GlassesMahjong": {
+    "rarity": 3,
+    "description": "参与春节活动获得（设计师：十）",
+    "sourceId": 304065,
+    "sourceRarity": 4
+  },
+  "GlassesOpera": {
+    "rarity": 3,
+    "description": "可在S7超级赛季手册奖励或时光机商店中获得（设计师：丸子鱼）",
+    "sourceId": 304067,
+    "sourceRarity": 4
+  },
+  "GlassesTycoon": {
+    "rarity": 3,
+    "description": "可在S8赛季手册奖励或时光机商店中获得",
+    "sourceId": 304068,
+    "sourceRarity": 4
+  },
+  "GlassesFireShades": {
+    "rarity": 3,
+    "description": "可在S8赛季手册奖励或时光机商店中获得",
+    "sourceId": 304069,
+    "sourceRarity": 4
+  },
+  "UmbrellaChineseLantern": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 300052,
+    "sourceRarity": 4
+  },
+  "UmbrellaLotus": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 300053,
+    "sourceRarity": 4
+  },
+  "UmbrellaDevil": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 300054,
+    "sourceRarity": 4
+  },
+  "UmbrellaWindmillPetal": {
+    "rarity": 2,
+    "description": "可在S1赛季手册奖励或时光机商店中获得",
+    "sourceId": 300057,
+    "sourceRarity": 3
+  },
+  "UmbrellaEightDiagrams": {
+    "rarity": 3,
+    "description": "可在S2超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 300059,
+    "sourceRarity": 4
+  },
+  "UmbrellaZongzi": {
+    "rarity": 3,
+    "description": "可在S2赛季手册奖励或时光机商店中获得",
+    "sourceId": 300060,
+    "sourceRarity": 4
+  },
+  "UmbrellaLotusLeaf": {
+    "rarity": 3,
+    "description": "可在S3超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 300061,
+    "sourceRarity": 4
+  },
+  "UmbrellaPaperQiXi": {
+    "rarity": 3,
+    "description": "商城限时售卖",
+    "sourceId": 300062,
+    "sourceRarity": 4
+  },
+  "UmbrellaCoke": {
+    "rarity": 2,
+    "description": "可在补给中心获得",
+    "sourceId": 300063,
+    "sourceRarity": 3
+  },
+  "UmbrellaOrangeJuice": {
+    "rarity": 2,
+    "description": "可在补给中心获得",
+    "sourceId": 300064,
+    "sourceRarity": 3
+  },
+  "UmbrellaSpringBlue": {
+    "rarity": 3,
+    "description": "暂未开放，敬请期待",
+    "sourceId": 300065,
+    "sourceRarity": 4
+  },
+  "UmbrellaCRISPRMasLights": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 300067,
+    "sourceRarity": 4
+  },
+  "UmbrellaSnow": {
+    "rarity": 3,
+    "description": "商城售卖",
+    "sourceId": 300068,
+    "sourceRarity": 4
+  },
+  "UmbrellaIceSnow": {
+    "rarity": 4,
+    "description": "可在S6超级赛季手册奖励或时光机商店中获得",
+    "sourceId": 300069,
+    "sourceRarity": 5
+  },
+  "UmbrellaIron": {
+    "rarity": 3,
+    "description": "可在S7超级赛季手册奖励或时光机商店中获得（设计师：夏落樱）",
+    "sourceId": 300070,
+    "sourceRarity": 4
+  }
+}

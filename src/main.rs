@@ -2,6 +2,8 @@ mod animation;
 mod assets;
 mod booth;
 mod character;
+mod dlc;
+mod dlc_io;
 mod equipment;
 mod gui;
 mod i18n;
@@ -72,6 +74,7 @@ async fn main() {
                     matches!(
                         arg.as_str(),
                         "--verify-psd"
+                            | "--verify-dlc"
                             | "--verify-recorder"
                             | "--verify-booth"
                             | "--verify-projects"
@@ -93,6 +96,23 @@ async fn main() {
         gui::app::verify_projects(&mut booth)
             .await
             .expect("Project verification failed");
+        return;
+    }
+    if let Some(directory) = std::env::args()
+        .skip_while(|arg| arg != "--verify-dlc")
+        .nth(1)
+    {
+        if let Err(error) = gui::app::verify_dlc(
+            &mut booth,
+            std::path::Path::new(&directory),
+            &font_regular,
+            &font_bold,
+        )
+        .await
+        {
+            tracing::error!("DLC verification failed: {error}");
+            std::process::exit(1);
+        }
         return;
     }
     if let Some(directory) = std::env::args()

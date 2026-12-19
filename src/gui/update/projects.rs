@@ -4,6 +4,13 @@ use crate::i18n::{Key, tr};
 use crate::project::{self, Project, ProjectFile};
 use std::{path::PathBuf, time::Instant};
 impl App {
+    pub(super) fn change_dlc(&mut self, change: crate::dlc_io::Change) -> Result<(), String> {
+        self.job.start(tr(Key::Dlc), move || {
+            crate::dlc_io::change(change).map_err(|e| e.to_string())?;
+            crate::wardrobe::Catalog::load().map(Done::Dlc)
+        })?;
+        Ok(())
+    }
     pub(in crate::gui) fn refresh(&mut self) -> Result<(), String> {
         self.last_click = None;
         self.job.read(tr(Key::LoadingProjects), || {
@@ -70,6 +77,7 @@ impl App {
     }
     pub(super) fn prompt(&mut self, b: &Booth, p: Prompt) {
         let (title, caption, value) = match p {
+            Prompt::Dlc => (tr(Key::ImportZip), tr(Key::ZipPath), String::new()),
             Prompt::Create => (
                 tr(Key::NewProject),
                 tr(Key::ProjectName),
@@ -118,6 +126,7 @@ impl App {
         text: String,
     ) -> Result<(), String> {
         match p {
+            Prompt::Dlc => self.change_dlc(crate::dlc_io::Change::Import(text.trim().into()))?,
             Prompt::Create => self.create(b, &text, None)?,
             Prompt::Import => self.job.read(tr(Key::ImportProject), move || {
                 ProjectFile::read(std::path::Path::new(text.trim())).map(Done::Import)
@@ -163,6 +172,18 @@ impl App {
     }
     pub(in crate::gui) fn complete(&mut self, b: &mut Booth, result: Done) -> Result<(), String> {
         match result {
+            Done::Dlc(catalog) => {
+                b.characters = b
+                    .characters
+                    .iter()
+                    .map(|c| c.refreshed(&catalog))
+                    .collect::<Result<_, _>>()?;
+                if matches!(self.screen, Screen::Wardrobe(_)) {
+                    self.screen = Screen::Studio;
+                }
+                self.invalidate = true;
+                notifications::success(tr(Key::DlcUpdated));
+            }
             Done::Library(list) => self.hub.load(list, self.prefs.last_project.as_deref()),
             Done::Import(file) => self.create(b, &file.name.clone(), Some(file))?,
             Done::Created(p) => {

@@ -7,6 +7,7 @@ use crate::{
 use std::{fmt, path::PathBuf, sync::mpsc, thread, time::Instant};
 
 pub(super) enum Done {
+    Dlc(crate::wardrobe::Catalog),
     Library(Vec<Project>),
     Open(Project, CharacterFile, SceneFile),
     Import(ProjectFile),

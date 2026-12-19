@@ -1,0 +1,230 @@
+[
+  {
+    "inventoryID": "GlassesTriangleYellow",
+    "icon": "GlassesTriangleYellow",
+    "spineParts": [
+      {
+        "slot": "costumes_glasses",
+        "template": "triangle_shades",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/extras/triangle_shades_yellow"
+      }
+    ]
+  },
+  {
+    "inventoryID": "GlassesTriangleRed",
+    "icon": "GlassesTriangleRed",
+    "spineParts": [
+      {
+        "slot": "costumes_glasses",
+        "template": "triangle_shades",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/glasses/triangle_shades_red"
+      }
+    ]
+  },
+  {
+    "inventoryID": "GlassesChineseMoney",
+    "icon": "GlassesChineseMoney",
+    "spineParts": [
+      {
+        "slot": "costumes_glasses",
+        "template": "dlc/mobile-legacy/costumes_glasses/glasses_chinese_money",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/glasses/glasses_chinese_money"
+      }
+    ]
+  },
+  {
+    "inventoryID": "GlassesSunglassesRoundYellow",
+    "icon": "GlassesSunglassesRoundYellow",
+    "spineParts": [
+      {
+        "slot": "costumes_glasses",
+        "template": "sunglasses_round",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/glasses/sunglasses_round_yellow"
+      }
+    ]
+  },
+  {
+    "inventoryID": "GlassesHypnotic",
+    "icon": "GlassesHypnotic",
+    "spineParts": [
+      {
+        "slot": "costumes_glasses",
+        "template": "dlc/mobile-legacy/costumes_glasses/glasses_hypnotic_animated",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/glasses/glasses_hypnotic_animated"
+      }
+    ]
+  },
+  {
+    "inventoryID": "GlassesFireAimVR",
+    "icon": "GlassesFireAimVR",
+    "spineParts": [
+      {
+        "slot": "costumes_glasses",
+        "template": "dlc/mobile-legacy/costumes_glasses/glasses_FireAimVR",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/glasses/FireAimVR"
+      }
+    ]
+  },
+  {
+    "inventoryID": "GlassesTiga",
+    "icon": "GlassesTiga",
+    "spineParts": [
+      {
+        "slot": "costumes_glasses2",
+        "template": "dlc/mobile-legacy/costumes_glasses2/tiga",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/glasses/glasses_tiga"
+      }
+    ]
+  },
+  {
+    "inventoryID": "GlassesSwimSnail",
+    "icon": "GlassesSwimSnail",
+    "spineParts": [
+      {
+        "slot": "costumes_glasses",
+        "template": "dlc/mobile-legacy/costumes_glasses/glasses_swim_snail",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/glasses/glasses_swim_snail"
+      }
+    ]
+  },
+  {
+    "inventoryID": "GlassesFunnyMask",
+    "icon": "GlassesFunnyMask",
+    "spineParts": [
+      {
+        "slot": "costumes_mask",
+        "template": "dlc/mobile-legacy/costumes_mask/funny_mask",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/glasses/funny_mask"
+      }
+    ]
+  },
+  {
+    "inventoryID": "GlassesSummer",
+    "icon": "GlassesSummer",
+    "spineParts": [
+      {
+        "slot": "costumes_glasses",
+        "template": "dlc/mobile-legacy/costumes_glasses/glasses_summer",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/glasses/glasses_summer"
+      }
+    ]
+  },
+  {
+    "inventoryID": "GlassesBattleRed",
+    "icon": "GlassesBattleRed",
+    "spineParts": [
+      {
+        "slot": "costumes_glasses",
+        "template": "dlc/mobile-legacy/costumes_glasses/glasses_battle_red",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/glasses/battle_red"
+      }
+    ]
+  },
+  {
+    "inventoryID": "GlassesWatermelon",
+    "icon": "GlassesWatermelon",
+    "spineParts": [
+      {
+        "slot": "costumes_glasses",
+        "template": "dlc/mobile-legacy/costumes_glasses/glasses_watermelon",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/glasses/glasses_watermelon"
+      }
+    ]
+  },
+  {
+    "inventoryID": "GlassesSunglassesBeachParty",
+    "icon": "GlassesSunglassesBeachParty",
+    "spineParts": [
+      {
+        "slot": "costumes_glasses",
+        "template": "sunglasses_beach_party",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/glasses/sunglasses_beach_party"
+      }
+    ]
+  },
+  {
+    "inventoryID": "GlassesSkiing",
+    "icon": "GlassesSkiing",
+    "spineParts": [
+      {
+        "slot": "costumes_glasses",
+        "template": "dlc/mobile-legacy/costumes_glasses/glasses_skiing",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/glasses/glasses_skiing"
+      }
+    ]
+  },
+  {
+    "inventoryID": "GlassesSingleChipSnow",
+    "icon": "GlassesSingleChipSnow",
+    "spineParts": [
+      {
+        "slot": "costumes_glasses2",
+        "template": "monocle",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/glasses/chip_snow"
+      }
+    ]
+  },
+  {
+    "inventoryID": "GlassesMahjong",
+    "icon": "GlassesMahjong",
+    "spineParts": [
+      {
+        "slot": "costumes_glasses",
+        "template": "dlc/mobile-legacy/costumes_glasses/glasses_mahjong",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/glasses/glasses_mahjong"
+      }
+    ]
+  },
+  {
+    "inventoryID": "GlassesOpera",
+    "icon": "GlassesOpera",
+    "spineParts": [
+      {
+        "slot": "costumes_glasses",
+        "template": "dlc/mobile-legacy/costumes_glasses/glasses_opera",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/glasses/glasses_opera"
+      }
+    ]
+  },
+  {
+    "inventoryID": "GlassesTycoon",
+    "icon": "GlassesTycoon",
+    "spineParts": [
+      {
+        "slot": "costumes_glasses",
+        "template": "dlc/mobile-legacy/costumes_glasses/glasses_tycoon",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/glasses/glasses_tycoon"
+      }
+    ]
+  },
+  {
+    "inventoryID": "GlassesFireShades",
+    "icon": "GlassesFireShades",
+    "spineParts": [
+      {
+        "slot": "costumes_glasses",
+        "template": "dlc/mobile-legacy/costumes_glasses/glasses_fireshades",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/glasses/glasses_fireshades"
+      }
+    ]
+  }
+]

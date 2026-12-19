@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "id": "mobile-legacy",
+  "name": "初代手游·限定衣橱",
+  "names": {
+    "schinese": "初代手游·限定衣橱",
+    "tchinese": "初代手遊·限定衣櫥",
+    "english": "Mobile Legacy: Exclusive Wardrobe",
+    "japanese": "初代モバイル版・限定衣装集",
+    "koreana": "초기 모바일판 한정 의상 컬렉션",
+    "russian": "Эксклюзивы первой мобильной версии",
+    "german": "Exklusive Outfits der ersten Mobilversion",
+    "italian": "Esclusive della prima edizione mobile",
+    "french": "Tenues exclusives de la première version mobile",
+    "spanish": "Exclusivas de la primera edición móvil",
+    "brazilian": "Exclusivos da primeira edição móvel",
+    "latam": "Exclusivas de la primera edición móvil"
+  },
+  "version": "2.0",
+  "spine": "4.2",
+  "categories": [
+    "beards",
+    "clothes",
+    "glasses",
+    "hats",
+    "neck",
+    "umbrellas"
+  ]
+}

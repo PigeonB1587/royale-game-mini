@@ -35,6 +35,16 @@ impl App {
                 }
             }
             Msg::Back => self.back(),
+            Msg::RemoveDlc(i) if self.modal == Modal::Settings(Page::Dlc(Some(i))) => {
+                let package = b.characters[0]
+                    .wardrobe()
+                    .library
+                    .installed
+                    .get(i)
+                    .ok_or(tr(Key::Unavailable))?;
+                self.change_dlc(crate::dlc_io::Change::Remove(package.manifest.id.clone()))?;
+                self.modal = Modal::Settings(Page::Dlc(None));
+            }
             Msg::PickTint(hue, x, y) if self.modal == Modal::Color => {
                 if let Some(c) = b.selected_mut() {
                     super::dialogs::tint::pick(
@@ -55,6 +65,11 @@ impl App {
                 }
                 if matches!(m, Modal::Settings(_)) && self.modal != m {
                     self.offsets.set(List::Settings, 0);
+                }
+                if m == Modal::Settings(Page::Dlc(None))
+                    && !matches!(self.modal, Modal::Settings(Page::Dlc(_)))
+                {
+                    self.offsets.set(List::Dlc, 0);
                 }
                 self.modal = m;
                 self.offsets.set(List::Gear, 0);
@@ -142,6 +157,10 @@ impl App {
         };
     }
     fn back(&mut self) {
+        if matches!(self.modal, Modal::Settings(Page::Dlc(Some(_)))) {
+            self.modal = Modal::Settings(Page::Dlc(None));
+            return;
+        }
         if self.modal != Modal::Closed {
             self.modal = Modal::Closed;
             self.quitting = false;

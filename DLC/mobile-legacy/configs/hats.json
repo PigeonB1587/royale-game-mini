@@ -1,0 +1,1799 @@
+[
+  {
+    "inventoryID": "HatCowboy",
+    "icon": "HatCowboy",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "hat_cowboy",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/hat_cowboy"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatHelmetSAWCamp",
+    "icon": "HatHelmetSAWCamp",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "helmet_military",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/helmet_SAW_camp"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatHelmetRebellionCamp",
+    "icon": "HatHelmetRebellionCamp",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "helmet_military",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/helmet_rebellion_camp"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatChineseBlessing",
+    "icon": "HatChineseBlessing",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "chinese",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/chinese_blessing"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatTophatWhite",
+    "icon": "HatTophatWhite",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "tophat",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/tophat_white"
+      }
+    ],
+    "hideHair1": true
+  },
+  {
+    "inventoryID": "HatChineseWealth",
+    "icon": "HatChineseWealth",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/wealth_chinese",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/hat_wealth_chinese"
+      }
+    ],
+    "hideHair1": true
+  },
+  {
+    "inventoryID": "HatPompomChinese",
+    "icon": "HatPompomChinese",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "pompom_chinese",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/pompom_chinese"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatBaseballTaptap",
+    "icon": "HatBaseballTaptap",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "baseball",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/baseball_Taptap"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatBaseballSARrestrict",
+    "icon": "HatBaseballSARrestrict",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "crown",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/chicken_SARrestrict"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatBeanieBeta",
+    "icon": "HatBeanieBeta",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/beanie_beta",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/beanie_beta"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatPeachHeaddress",
+    "icon": "HatPeachHeaddress",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "chinese",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/peach_headdress"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatCottonCandy",
+    "icon": "HatCottonCandy",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/cotton_candy",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/cotton_candy"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatAcidLemon",
+    "icon": "HatAcidLemon",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "hat_thanksgiving",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/acid_lemon"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatKetchup",
+    "icon": "HatKetchup",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "chinese",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/ket_chup"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatCarnationRing",
+    "icon": "HatCarnationRing",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/cotton_candy",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/carnation_ring"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatUniformNurse",
+    "icon": "HatUniformNurse",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/uniform_nurse",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/uniform_nurse"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatUniformNurseMan",
+    "icon": "HatUniformNurseMan",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/uniform_nurse",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/uniform_nurse_man"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatUniformStewardess",
+    "icon": "HatUniformStewardess",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/uniform_nurse",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/uniform_stewardess"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatUniformCaptain",
+    "icon": "HatUniformCaptain",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "captain",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/uniform_captain"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatHamsterball",
+    "icon": "HatHamsterball",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "dlc/mobile-legacy/costumes_hat1/hamsterball",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/hamsterball"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatPurpleDiamond",
+    "icon": "HatPurpleDiamond",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "helmet_military",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/helmet_purple_diamond"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatBambooDragonfly",
+    "icon": "HatBambooDragonfly",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "dlc/mobile-legacy/costumes_hat1/bamboo_dragonfly",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/bamboo_dragonfly"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatZongzi",
+    "icon": "HatZongzi",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "hat_taco",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/hat_zongzi"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatGarlic",
+    "icon": "HatGarlic",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/hat_zongzi",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/hat_garlic"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatZongziTianA",
+    "icon": "HatZongziTianA",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "hat_ricepaddy",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/hat_ricepaddy_zongzi_tian"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatZongziXianA",
+    "icon": "HatZongziXianA",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "hat_ricepaddy",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/hat_ricepaddy_zongzi_xian"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatZongziXianB",
+    "icon": "HatZongziXianB",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/hat_zongzi",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/hat_zongzi_xian"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatZongziTianB",
+    "icon": "HatZongziTianB",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/hat_zongzi",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/hat_zongzi_tian"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatZhongKui",
+    "icon": "HatZhongKui",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/wealth_chinese",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/hat_zhongkui_chinese"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatHanfu2021",
+    "icon": "HatHanfu2021",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "hat_thanksgiving",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/hat_hanfu_2021"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatXiaKe",
+    "icon": "HatXiaKe",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "dlc/mobile-legacy/costumes_hat1/hat_xiake",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/hat_xiake"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatLady",
+    "icon": "HatLady",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "hat_lady",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/hat_lady"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatMorphoHelena",
+    "icon": "HatMorphoHelena",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "dlc/mobile-legacy/costumes_hat1/hat_morpho_helena",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/hat_morpho_helena"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatLittleBee",
+    "icon": "HatLittleBee",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "antlers",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/little_bee"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatSmallYellowCap",
+    "icon": "HatSmallYellowCap",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "chinese",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/small_yellow_cap"
+      }
+    ],
+    "hideHair1": true
+  },
+  {
+    "inventoryID": "HatFlowerHairpin",
+    "icon": "HatFlowerHairpin",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "peach_blossom",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/flower_hairpin"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatBeanieFrog",
+    "icon": "HatBeanieFrog",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "animal_beanie",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/beanies_frog",
+        "regionCut": "dlc/mobile-legacy/costumes/hat/beanies_frog_cut"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatHelmetSnail",
+    "icon": "HatHelmetSnail",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/animal_helmet_snail",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/helmet_snail",
+        "regionCut": "dlc/mobile-legacy/costumes/hat/helmet_snail_cut"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatVisorFan",
+    "icon": "HatVisorFan",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "dlc/mobile-legacy/costumes_hat1/visor_fan",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/visor_fan"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatSandyHula",
+    "icon": "HatSandyHula",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "flower_crown",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/sandy_hula"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatHachiMaki",
+    "icon": "HatHachiMaki",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "flower_crown",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/hachi_maki"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HaPlushBall",
+    "icon": "HaPlushBall",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "pompom_chinese",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/pompom_plush_bal"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatMingHat",
+    "icon": "HatMingHat",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "crown",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/ming_hat"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatOutingWoman",
+    "icon": "HatOutingWoman",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "boater_hat",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/outing_woman"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatPineapple",
+    "icon": "HatPineapple",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/hat_pineapple",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/hat_pineapple"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatBodian",
+    "icon": "HatBodian",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/hat_bodian",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/bodian"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatBodianBowknot",
+    "icon": "HatBodianBowknot",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "peach_blossom",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/bodian_bowknot"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatSummer",
+    "icon": "HatSummer",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "flower_crown",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/hat_summer"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatBattleBlue",
+    "icon": "HatBattleBlue",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/hat_bodian",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/battle_blue"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatBattleRed",
+    "icon": "HatBattleRed",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/hat_bodian",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/battle_red"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatIceCreamCone",
+    "icon": "HatIceCreamCone",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/icecream_cone",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/icecream_cone"
+      }
+    ],
+    "hideHair1": true
+  },
+  {
+    "inventoryID": "HatPinkPolkadotBow",
+    "icon": "HatPinkPolkadotBow",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "bigbow",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/bigbow_easter"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatEasterNest",
+    "icon": "HatEasterNest",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/cotton_candy",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/nest"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatPears",
+    "icon": "HatPears",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/hat_pears",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/hat_pears"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatChili",
+    "icon": "HatChili",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/animal_helmet_snail",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/chili"
+      }
+    ],
+    "hideHair1": true
+  },
+  {
+    "inventoryID": "HatMelonBeret",
+    "icon": "HatMelonBeret",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "hat_pumpkin",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/melon_beret"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatGrapes",
+    "icon": "HatGrapes",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/hat_grapes",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/hat_grapes"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatAppleBeret",
+    "icon": "HatAppleBeret",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "dlc/mobile-legacy/costumes_hat1/hat_apple_beret",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/hat_apple_beret"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatMoonlight",
+    "icon": "HatMoonlight",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/moonlight",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/moonlight"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatBatPurple",
+    "icon": "HatBatPurple",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/bat_black",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/bat_purple"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatBatBlack",
+    "icon": "HatBatBlack",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/bat_black",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/bat_black"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatBeanieBandageCat",
+    "icon": "HatBeanieBandageCat",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "animal_beanie",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/beanie_bandage_cat",
+        "regionCut": "dlc/mobile-legacy/costumes/hat/beanie_bandage_cat_cut"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatBeanieBandageBear",
+    "icon": "HatBeanieBandageBear",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "animal_beanie",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/beanie_bandage_bear",
+        "regionCut": "dlc/mobile-legacy/costumes/hat/beanie_bandage_bear_cut"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatRabbit",
+    "icon": "HatRabbit",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "chinese",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/rabbit"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatPajamasRabbit",
+    "icon": "HatPajamasRabbit",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/pajamas_rabbit",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/pajamas_rabbit"
+      }
+    ],
+    "hideHair1": true
+  },
+  {
+    "inventoryID": "HatPaperhatNewspaper",
+    "icon": "HatPaperhatNewspaper",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/hat_bodian",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/paperhat_newspaper"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatFormalRabbit",
+    "icon": "HatFormalRabbit",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "hat_thanksgiving",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/hat_formal_rabbit"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatAlice",
+    "icon": "HatAlice",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "antlers",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/hat_alice"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatLittleRed",
+    "icon": "HatLittleRed",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/little_red",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/little_red"
+      },
+      {
+        "slot": "neck_attachments",
+        "template": "dlc/mobile-legacy/costumes_hat_back/little_red",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/little_red_back"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatSwordsman",
+    "icon": "HatSwordsman",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "hat_witch",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/swordsman"
+      }
+    ],
+    "hideHair1": true
+  },
+  {
+    "inventoryID": "HatMadHatter",
+    "icon": "HatMadHatter",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/animal_helmet_snail",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/mad_hatter",
+        "regionCut": "dlc/mobile-legacy/costumes/hat/mad_hatter"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatCrownRedQueen",
+    "icon": "HatCrownRedQueen",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "chinese",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/crown_red_queen"
+      }
+    ],
+    "hideHair1": true
+  },
+  {
+    "inventoryID": "HatScarecrowPeople",
+    "icon": "HatScarecrowPeople",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "hat_cowboy",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/scarecrow_people"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatAladdin",
+    "icon": "HatAladdin",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/aladdin",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/aladdin"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatHunter",
+    "icon": "HatHunter",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/hunter",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/hunter"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatHider",
+    "icon": "HatHider",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "dlc/mobile-legacy/costumes_hat1/hider",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/hider"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatBowDotsSkull",
+    "icon": "HatBowDotsSkull",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/bow_dots",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/bow_skull"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatDirector",
+    "icon": "HatDirector",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "newsboy",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/director"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatPhotographer",
+    "icon": "HatPhotographer",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "hat_mountie",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/photographer"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatStar",
+    "icon": "HatStar",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/star",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/star"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatLittlePrinceCrown",
+    "icon": "HatLittlePrinceCrown",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "chinese",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/little_prince_crown"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatGift",
+    "icon": "HatGift",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/bat_black",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/gift"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatPenguin",
+    "icon": "HatPenguin",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/penguin",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/penguin"
+      },
+      {
+        "slot": "neck_attachments",
+        "template": "dlc/mobile-legacy/costumes_hat_back/penguin",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/penguin_back"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatBellsFlower",
+    "icon": "HatBellsFlower",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/penguin",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/bells_flower"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatSnow",
+    "icon": "HatSnow",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/penguin",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/snow"
+      },
+      {
+        "slot": "neck_attachments",
+        "template": "dlc/mobile-legacy/costumes_hat_back/penguin",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/snow_back"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatXmas",
+    "icon": "HatXmas",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/hat_bodian",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/Xmas"
+      }
+    ],
+    "hideHair1": true
+  },
+  {
+    "inventoryID": "HatWhiteCrane",
+    "icon": "HatWhiteCrane",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "chinese",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/white_crane"
+      }
+    ],
+    "hideHair1": true
+  },
+  {
+    "inventoryID": "HatFisherman2021",
+    "icon": "HatFisherman2021",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "hat_ricepaddy",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/fisherman_2021"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatPlushPanda",
+    "icon": "HatPlushPanda",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/animal_helmet_snail",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/cotton_panda",
+        "regionCut": "dlc/mobile-legacy/costumes/hat/cotton_panda_cut"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatTigerBoy",
+    "icon": "HatTigerBoy",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/animal_helmet_tiger",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/helmet_tiger_boy"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatTigerGirl",
+    "icon": "HatTigerGirl",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/animal_helmet_tiger",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/helmet_tiger_girl"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatSkiingHelmet",
+    "icon": "HatSkiingHelmet",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "helmet_skydive_camera",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/helmet_skiing_helmet"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatCloakPlush",
+    "icon": "HatCloakPlush",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/penguin",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/cloak_plush"
+      },
+      {
+        "slot": "neck_attachments",
+        "template": "dlc/mobile-legacy/costumes_hat_back/penguin",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/cloak_plush_back"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatEaveSnow",
+    "icon": "HatEaveSnow",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "dlc/mobile-legacy/costumes_hat1/eave_snow",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/eave_snow"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatMachinery",
+    "icon": "HatMachinery",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/hat_bodian",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/machinery"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatKoi",
+    "icon": "HatKoi",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "flower_crown",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/koi"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatKoiFish",
+    "icon": "HatKoiFish",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/penguin",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/koi_fish"
+      },
+      {
+        "slot": "neck_attachments",
+        "template": "dlc/mobile-legacy/costumes_hat_back/penguin",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/koi_fish_back"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatSpringFestival",
+    "icon": "HatSpringFestival",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/wealth_chinese",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/spring_festival"
+      }
+    ],
+    "hideHair1": true
+  },
+  {
+    "inventoryID": "HatMahjong",
+    "icon": "HatMahjong",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/mahjong",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/mahjong"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatTigerPlayer",
+    "icon": "HatTigerPlayer",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/animal_helmet_snail",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/tiger_player",
+        "regionCut": "dlc/mobile-legacy/costumes/hat/tiger_player_cut"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatNianRed",
+    "icon": "HatNianRed",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/nian_red",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/nian_red"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatNianWhite",
+    "icon": "HatNianWhite",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/nian_red",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/nian_white"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatOpera",
+    "icon": "HatOpera",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "dlc/mobile-legacy/costumes_hat1/opera",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/opera"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatOverlord",
+    "icon": "HatOverlord",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/overlord",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/overlord"
+      },
+      {
+        "slot": "neck_attachments",
+        "template": "dlc/mobile-legacy/costumes_hat_back/overlord",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/overlord_back"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatYuji",
+    "icon": "HatYuji",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/yuji",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/yuji"
+      },
+      {
+        "slot": "neck_attachments",
+        "template": "dlc/mobile-legacy/costumes_hat_back/yuji",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/yuji_back"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatFuTou",
+    "icon": "HatFuTou",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/hat_bodian",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/fu_tou"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatPiaoPiao",
+    "icon": "HatPiaoPiao",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "hat_witch",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/piaopiao"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatClaspStudent",
+    "icon": "HatClaspStudent",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "antlers",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/clasp_student"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatTowelConfucian",
+    "icon": "HatTowelConfucian",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/wealth_chinese",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/towel_confucian"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatDragonDance",
+    "icon": "HatDragonDance",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/dragon_dance",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/dragon_dance"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatGoldIngotChinese",
+    "icon": "HatGoldIngotChinese",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "chinese",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/gold_ingot_chinese"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatChocolate",
+    "icon": "HatChocolate",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "military",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/chocolate"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatPear",
+    "icon": "HatPear",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/pear",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/pear"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatJasminumFlower",
+    "icon": "HatJasminumFlower",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "hat_pumpkin",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/jasminum_flower"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatJasmine",
+    "icon": "HatJasmine",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "chinese",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/jasmine"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatRhododendron",
+    "icon": "HatRhododendron",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/mahjong",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/rhododendron"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatDaisy",
+    "icon": "HatDaisy",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "unicorn",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/daisy"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatElectricSweater",
+    "icon": "HatElectricSweater",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/penguin",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/electric_sweater"
+      },
+      {
+        "slot": "neck_attachments",
+        "template": "dlc/mobile-legacy/costumes_hat_back/penguin",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/electric_sweater_back"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatFireEarphone",
+    "icon": "HatFireEarphone",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/fire_earphone",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/fire_earphone"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatBasketballScarf",
+    "icon": "HatBasketballScarf",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "bandana",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/basketball_scarf"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatBasketballCapNo23",
+    "icon": "HatBasketballCapNo23",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/basketball_capno",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/basketball_capno23"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatHairBandNo24",
+    "icon": "HatHairBandNo24",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/hairband",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/hairband_no24"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatRedHeadset",
+    "icon": "HatRedHeadset",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "dlc/mobile-legacy/costumes_hat1/ermai",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/red_headset"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatPurpleHeadset",
+    "icon": "HatPurpleHeadset",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "dlc/mobile-legacy/costumes_hat1/ermai",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/ermai"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatScrawl",
+    "icon": "HatScrawl",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "headband",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/scrawl"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatOneyear",
+    "icon": "HatOneyear",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "dlc/mobile-legacy/costumes_hat1/baseball_oneyear",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/oneyear"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatMech",
+    "icon": "HatMech",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "antlers",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/mech"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatMagician",
+    "icon": "HatMagician",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "hat_thanksgiving",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/magician"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatJuggleCrazy",
+    "icon": "HatJuggleCrazy",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/juggle_crazy",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/juggle_crazy"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatClownFemale",
+    "icon": "HatClownFemale",
+    "spineParts": [
+      {
+        "slot": "costumes_hat1",
+        "template": "dlc/mobile-legacy/costumes_hat1/clown_female",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/clown_female"
+      }
+    ]
+  },
+  {
+    "inventoryID": "HatMatchman",
+    "icon": "HatMatchman",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "dlc/mobile-legacy/costumes_hat2/penguin",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/matchman"
+      },
+      {
+        "slot": "neck_attachments",
+        "template": "dlc/mobile-legacy/costumes_hat_back/penguin",
+        "skin": "default",
+        "region": "dlc/mobile-legacy/costumes/hat/matchman_back"
+      }
+    ],
+    "hideHair1": true,
+    "hideHair2": true
+  },
+  {
+    "inventoryID": "HatTaco",
+    "icon": "HatTaco",
+    "spineParts": [
+      {
+        "slot": "costumes_hat2",
+        "template": "hat_taco",
+        "skin": "#BASE_ANIMAL",
+        "region": "dlc/mobile-legacy/costumes/hat/hat_taco"
+      }
+    ],
+    "hideHair1": true
+  }
+]
