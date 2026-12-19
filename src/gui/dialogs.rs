@@ -44,12 +44,12 @@ pub(super) fn view(
         Modal::Leave | Modal::Delete => {
             let delete = m == Modal::Delete;
             let r = if delete {
-                f.dialog(456., 222.)
+                f.compact_dialog(346., 156.)
             } else {
                 f.compact_dialog(308., 198.)
             };
             f.title(
-                row(r, if delete { 20. } else { 12. }),
+                row(r, 12.),
                 if delete {
                     tr(Key::RemoveThisCharacter)
                 } else if quitting {
@@ -58,19 +58,11 @@ pub(super) fn view(
                     tr(Key::SaveBeforeLeaving)
                 },
             );
-            f.button(
-                if delete {
-                    row(r, r.h - PAD - ROW)
-                } else {
-                    menu_row(r, 2)
-                },
-                tr(Key::Cancel),
-                Msg::Back,
-                Tone::Plain,
-            );
             if delete {
-                f.button(row(r, 112.), tr(Key::Remove), Msg::Delete, Tone::Accent);
+                f.button(menu_row(r, 0), tr(Key::Remove), Msg::Delete, Tone::Accent);
+                f.button(menu_row(r, 1), tr(Key::Cancel), Msg::Back, Tone::Plain);
             } else {
+                f.button(menu_row(r, 2), tr(Key::Cancel), Msg::Back, Tone::Plain);
                 f.button(
                     menu_row(r, 0),
                     tr(Key::SaveAndLeave),
