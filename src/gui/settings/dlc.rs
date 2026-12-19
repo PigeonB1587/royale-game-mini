@@ -56,13 +56,7 @@ pub(super) fn view(
         f.shape(r, Shape::Card, f.palette.control);
         if let Some(p) = library.installed.get(i) {
             let m = &p.manifest;
-            let detail = format!(
-                "v{}  ·  Spine {}  ·  {}: {}",
-                m.version,
-                m.spine,
-                tr(Key::Outfit),
-                p.ids.len()
-            );
+            let detail = format!("{}  ·  {}: {}", m.version, tr(Key::Outfit), p.ids.len());
             package(f, r, m.display_name(language), &detail, f.palette.muted);
             let button = action(r);
             f.shape(button, Shape::Button, ROW_COLOR);

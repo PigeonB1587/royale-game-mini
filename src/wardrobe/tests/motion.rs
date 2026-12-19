@@ -37,6 +37,73 @@ fn fixture() -> Wardrobe {
 }
 
 #[test]
+fn tiger_tail_replaces_only_the_native_tail_atlas_region() {
+    const TAIL: &str = "costumes_tail";
+    const REGION: &str = "dlc/mobile-legacy/costumes/full/tiger_player_tail";
+    let mut w = fixture();
+    let data = w.data.clone();
+    let mut c = SkeletonController::new(
+        data.clone(),
+        Arc::new(AnimationStateData::new(data.clone())),
+    );
+    w.apply(&mut c).unwrap();
+    let attachment = |c: &SkeletonController, slot| {
+        c.skeleton
+            .find_slot(slot)
+            .unwrap()
+            .attachment()
+            .map(|a| a.c_ptr())
+    };
+    let pants = attachment(&c, "costumes_pants");
+    let slot = data.find_slot(TAIL).unwrap();
+    let skin = data.find_skin("default").unwrap();
+    let dlc = w
+        .dlc_atlases
+        .iter()
+        .find_map(|atlas| atlas.find_region(REGION).map(|r| r.c_ptr()))
+        .unwrap();
+    unsafe {
+        let template =
+            spSkin_getAttachment(skin.c_ptr(), slot.index() as i32, c"tail_chicken".as_ptr());
+        assert!(!template.is_null());
+        assert_eq!((*template).type_0, SP_ATTACHMENT_REGION);
+        let template = &*template.cast::<spRegionAttachment>();
+        let original = template.region;
+        w.selected[1] = w.items[1]
+            .iter()
+            .position(|i| i.inventory_id == "ClothesTigerPlayer")
+            .unwrap();
+        w.apply(&mut c).unwrap();
+        assert_eq!(attachment(&c, "costumes_pants"), pants);
+        let active = attachment(&c, TAIL).unwrap();
+        assert_eq!((*active).type_0, SP_ATTACHMENT_REGION);
+        let active = &*active.cast::<spRegionAttachment>();
+        assert!(!std::ptr::eq(active, template));
+        assert_eq!(active.region, dlc.cast());
+        assert_eq!(active.rendererObject, dlc.cast());
+        assert_ne!(active.region, original);
+        assert_eq!(template.region, original);
+        let transform =
+            |a: &spRegionAttachment| [a.x, a.y, a.rotation, a.scaleX, a.scaleY, a.width, a.height];
+        assert_eq!(transform(active), transform(template));
+        assert_eq!(
+            c.skeleton.find_slot(TAIL).unwrap().bone().data().name(),
+            "tail"
+        );
+        let skeleton = &*c.skeleton.c_ptr();
+        let draw_order =
+            std::slice::from_raw_parts(skeleton.drawOrder, skeleton.slotsCount as usize);
+        let order = |name| {
+            draw_order
+                .iter()
+                .position(|&s| s == c.skeleton.find_slot(name).unwrap().c_ptr())
+                .unwrap()
+        };
+        assert!(order(TAIL) < order("costumes_pants"));
+    }
+}
+
+#[test]
 fn fitted_dlc_preserves_slot_motion_across_keyframes() {
     let wardrobe = fixture();
     let data = &wardrobe.data;

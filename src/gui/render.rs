@@ -1,7 +1,7 @@
 //! Native macroquad display-list renderer. Only mask fragments sample their backdrop.
 use super::{
     design::*,
-    frame::{Frame, Paint},
+    frame::{Frame, Hit, Paint},
     icons, layout,
     textures::Cache,
 };
@@ -17,6 +17,59 @@ pub(crate) struct Renderer {
     low_performance: bool,
     pub(super) cache: Cache,
 }
+
+#[derive(Clone, Copy)]
+struct Clip {
+    bounds: Vec4,
+    fade: Vec4,
+}
+impl Clip {
+    fn new(r: Rect, fade: Vec4) -> Self {
+        Self {
+            bounds: vec4(r.x, r.y, r.right(), r.bottom()),
+            fade,
+        }
+    }
+
+    fn apply(self, material: &Material) {
+        material.set_uniform("Bounds", self.bounds);
+        material.set_uniform("Fade", self.fade);
+    }
+}
+
+// Use the very same nine-sliced mask as the card, with an inset stroke.
+fn card_outline(image: &mut Image) {
+    let source = image.bytes.clone();
+    let (w, h) = (i32::from(image.width), i32::from(image.height));
+    let alpha = |x, y| {
+        if (0..w).contains(&x) && (0..h).contains(&y) {
+            source[(y * w + x) as usize * 4 + 3]
+        } else {
+            0
+        }
+    };
+    for y in 0..h {
+        for x in 0..w {
+            let outer = alpha(x, y);
+            let inner = [
+                (-24, 0),
+                (24, 0),
+                (0, -24),
+                (0, 24),
+                (-17, -17),
+                (17, -17),
+                (-17, 17),
+                (17, 17),
+            ]
+            .into_iter()
+            .map(|(dx, dy)| alpha(x + dx, y + dy))
+            .min()
+            .unwrap();
+            image.bytes[(y * w + x) as usize * 4 + 3] = outer.saturating_sub(inner);
+        }
+    }
+}
+
 impl Renderer {
     pub(super) fn wardrobe(&self, camera: layout::PreviewCamera) {
         for (key, lab) in [
@@ -54,6 +107,9 @@ impl Renderer {
             let mut image =
                 crate::assets::decode_png(format!("assets/ui/{}.png", shape.slice().0))?;
             icons::whiten(&mut image.bytes);
+            if shape == Shape::CardOutline {
+                card_outline(&mut image);
+            }
             Ok(Texture2D::from_image(&image))
         };
         let material = |fragment, uniforms| {
@@ -77,7 +133,14 @@ impl Renderer {
             )
             .map_err(|e| e.to_string())
         };
-        let blur = material(FRAG, vec![UniformDesc::new("Step", UniformType::Float3)])?;
+        let blur = material(
+            FRAG,
+            vec![
+                UniformDesc::new("Step", UniformType::Float2),
+                UniformDesc::new("Bounds", UniformType::Float4),
+                UniformDesc::new("Fade", UniformType::Float4),
+            ],
+        )?;
         let clip = material(
             CLIP,
             vec![
@@ -93,7 +156,7 @@ impl Renderer {
                 mask(Shape::Outline)?,
                 mask(Shape::ItemOutline)?,
                 mask(Shape::BreedOutline)?,
-                mask(Shape::SpeciesOutline)?,
+                mask(Shape::CardOutline)?,
                 mask(Shape::SceneOutline)?,
             ],
             blur,
@@ -103,12 +166,12 @@ impl Renderer {
         })
     }
     pub(crate) fn opening(&self, r: Rect) {
-        self.shape(r, Shape::Panel, Palette::new().panel);
+        self.shape(r, Shape::Panel, Palette::new().panel, None);
     }
     pub(crate) fn set_low_performance(&mut self, enabled: bool) {
         self.low_performance = enabled;
     }
-    fn shape(&self, r: Rect, s: Shape, c: Color) {
+    fn shape(&self, r: Rect, s: Shape, c: Color, clip: Option<Clip>) {
         if c.a <= 0. {
             return;
         }
@@ -116,7 +179,7 @@ impl Renderer {
             return;
         }
         let mask = match s {
-            Shape::Card | Shape::Settings => Shape::Panel,
+            Shape::Card | Shape::CardFill | Shape::Settings => Shape::Panel,
             _ => s,
         };
         let tex = &self.masks[mask as usize];
@@ -140,12 +203,15 @@ impl Renderer {
         let y = [r.y, r.y + k, r.bottom() - k, r.bottom()];
         let u = [0., border, tex.width() - border, tex.width()];
         let v = [0., border, tex.height() - border, tex.height()];
-        let blurred = matches!(s, Shape::Panel | Shape::Settings) && !self.low_performance;
-        if blurred {
+        let blur = s
+            .blur_radius()
+            .filter(|_| c.a < 1. && !self.low_performance);
+        if let Some(radius) = blur {
             let size = layout::size();
-            let radius = if s == Shape::Settings { 4. } else { 3. };
             self.blur
-                .set_uniform("Step", vec3(1. / size.x, 1. / size.y, radius));
+                .set_uniform("Step", vec2(radius / size.x, radius / size.y));
+            clip.unwrap_or_else(|| Clip::new(Rect::new(0., 0., size.x, size.y), Vec4::ZERO))
+                .apply(&self.blur);
             gl_use_material(&self.blur);
         }
         for j in 0..3 {
@@ -164,35 +230,44 @@ impl Renderer {
                 );
             }
         }
-        if blurred {
-            gl_use_default_material();
+        if blur.is_some() {
+            if clip.is_some() {
+                gl_use_material(&self.clip);
+            } else {
+                gl_use_default_material();
+            }
         }
     }
-    pub(super) fn draw(&self, f: &Frame, fonts: [&Font; 4], focus: Option<Rect>) {
+    pub(super) fn draw(&self, f: &Frame, fonts: [&Font; 4], focus: Option<&Hit>) {
         layout::begin();
-        let mut clipped = false;
-        for &(r, ref p) in &f.paint {
+        let mut clip = None;
+        let tile_focus = focus.and_then(|hit| hit.outline);
+        for (index, &(r, ref p)) in f.paint.iter().enumerate() {
             match p {
                 Paint::Clip(horizontal, start, end) => {
-                    clipped = true;
                     self.clip.set_uniform("Rounded", Vec3::ZERO);
-                    self.clip
-                        .set_uniform("Bounds", vec4(r.x, r.y, r.right(), r.bottom()));
-                    self.clip.set_uniform(
-                        "Fade",
+                    let list = Clip::new(
+                        r,
                         if *horizontal {
                             vec4(*start, 0., *end, 0.)
                         } else {
                             vec4(0., *start, 0., *end)
                         },
                     );
+                    list.apply(&self.clip);
+                    clip = Some(list);
                     gl_use_material(&self.clip);
                 }
                 Paint::EndClip => {
-                    clipped = false;
+                    clip = None;
                     gl_use_default_material()
                 }
-                Paint::Shape(s, c) => self.shape(r, *s, *c),
+                Paint::Shape(s, c) => self.shape(
+                    r,
+                    *s,
+                    if tile_focus == Some(index) { WHITE } else { *c },
+                    clip,
+                ),
                 Paint::Text(t, size, c, left, bold) => {
                     let font = fonts[usize::from(!t.is_ascii()) * 2 + usize::from(*bold)];
                     text_at(font, r, t, *size, *c, *left);
@@ -207,10 +282,8 @@ impl Renderer {
                             origin.x = r.x;
                         }
                         if *radius > 0. {
-                            if !clipped {
-                                self.clip
-                                    .set_uniform("Bounds", vec4(r.x, r.y, r.right(), r.bottom()));
-                                self.clip.set_uniform("Fade", Vec4::ZERO);
+                            if clip.is_none() {
+                                Clip::new(r, Vec4::ZERO).apply(&self.clip);
                                 gl_use_material(&self.clip);
                             }
                             self.clip.set_uniform(
@@ -231,7 +304,7 @@ impl Renderer {
                         );
                         if *radius > 0. {
                             self.clip.set_uniform("Rounded", Vec3::ZERO);
-                            if !clipped {
+                            if clip.is_none() {
                                 gl_use_default_material();
                             }
                         }
@@ -243,20 +316,15 @@ impl Renderer {
                                 a: c.a * fill.a,
                                 ..*fill
                             },
+                            clip,
                         );
                     }
                 }
             }
         }
-        if let Some(r) = focus {
-            let b = layout::inset(r, -OUTLINE_MARGIN);
-            let shape = match f.hits.iter().find(|h| h.rect == r).map(|h| h.msg) {
-                Some(super::message::Msg::Gear(_)) => Shape::SceneOutline,
-                Some(super::message::Msg::Scene(_)) => Shape::SceneOutline,
-                Some(super::message::Msg::Select(_)) => Shape::SpeciesOutline,
-                _ => Shape::Outline,
-            };
-            self.shape(b, shape, WHITE);
+        if let Some(hit) = focus.filter(|_| tile_focus.is_none()) {
+            let shape = Shape::Outline;
+            self.shape(shape.outline_rect(hit.rect), shape, WHITE, None);
         }
     }
 }
@@ -313,17 +381,18 @@ void main(){logical=position.xy;gl_Position=Projection*Model*vec4(position,1.);p
 const FRAG: &str = r#"#version 100
 precision mediump float;
 uniform sampler2D Texture, _ScreenTexture;
-uniform vec3 Step;
-varying mediump vec2 uv, logical;
+uniform vec2 Step;
+uniform vec4 Bounds, Fade;
+varying mediump vec2 uv, pos, logical;
 varying lowp vec4 tint;
 void main(){
  float a=texture2D(Texture,uv).a;
- vec2 pos=logical*Step.xy;
- pos.y=1.-pos.y;
- if(a==0.) discard;
+  vec4 d=vec4(logical-Bounds.xy,Bounds.zw-logical);
+  if(a==0. || any(lessThan(d,vec4(0.)))) discard;
+  vec4 m=smoothstep(vec4(0.),max(Fade,vec4(.01)),d);
  vec3 sum=vec3(0.);
- for(int y=-2;y<=2;y++)for(int x=-2;x<=2;x++)sum+=texture2D(_ScreenTexture,pos+Step.xy*Step.z*vec2(float(x),float(y))).rgb;
- gl_FragColor=vec4(mix(sum/25.,tint.rgb,tint.a),a*min(tint.a*1.5,1.));
+  for(int y=-2;y<=2;y++)for(int x=-2;x<=2;x++)sum+=texture2D(_ScreenTexture,pos+Step*vec2(float(x),float(y))).rgb;
+  gl_FragColor=vec4(mix(sum/25.,tint.rgb,tint.a*tint.a),a*min(tint.a*1.5,1.)*m.x*m.y*m.z*m.w);
 }
 "#;
 

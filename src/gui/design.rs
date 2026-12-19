@@ -48,10 +48,11 @@ pub(super) enum Shape {
     Outline,
     ItemOutline,
     BreedOutline,
-    SpeciesOutline,
+    CardOutline,
     SceneOutline,
     Card,
     Settings,
+    CardFill,
 }
 impl Shape {
     // Source borders from Sprite/*.asset. RoundedBackground is 400 PPU, booth art 100.
@@ -63,9 +64,26 @@ impl Shape {
             Self::ItemOutline => ("studio/BigButtonOutline", 64., 19.),
             Self::BreedOutline => ("studio/BreedsBGOutline", 48., 23.),
             Self::SceneOutline => ("studio/SceneCardOutline", 84., 12. + OUTLINE_MARGIN),
-            Self::SpeciesOutline => ("studio/RoundedSquareOutline", 72., 21.),
             Self::Outline => ("studio/RoundedBorderSmaller", 62., 26.),
-            Self::Card => ("lobby/RoundedBackground", 160., 17.),
+            Self::Card | Self::CardFill | Self::CardOutline => {
+                ("lobby/RoundedBackground", 160., 17.)
+            }
+        }
+    }
+
+    pub fn outline_rect(self, card: Rect) -> Rect {
+        match self {
+            // These outlines share the exact outer contour of their backing.
+            Self::CardOutline | Self::BreedOutline => card,
+            _ => super::layout::inset(card, -OUTLINE_MARGIN),
+        }
+    }
+
+    pub fn blur_radius(self) -> Option<f32> {
+        match self {
+            Self::Settings => Some(4.),
+            Self::Panel | Self::Card => Some(3.),
+            _ => None,
         }
     }
 }

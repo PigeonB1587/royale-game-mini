@@ -60,7 +60,7 @@ pub(super) fn view(f: &mut Frame, color: [f32; 4], memory: [f32; 2]) {
     let pure = Color::new(cr, cg, cb, 1.);
     let area = Rect::new(r.x + 12., r.y + 60., 280., 220.);
     let strip = Rect::new(area.x, area.bottom() + 16., 280., 24.);
-    f.shape(area, Shape::Card, pure);
+    f.shape(area, Shape::CardFill, pure);
     f.image(area, "assets/ui/studio/TintSurface.png");
     f.image(strip, "assets/ui/studio/TintHue.png");
     marker(

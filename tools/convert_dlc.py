@@ -19,13 +19,13 @@ SOURCE = RAW / 'DLCAssets/ExportedProject/Assets/abres'
 legacy = Skeleton38(SOURCE / 'spine/characters/player/common/Character.skel.bytes')
 PACKAGE = 'mobile-legacy'
 NAMES = {
-    'schinese': '初代手游·限定衣橱', 'tchinese': '初代手遊·限定衣櫥',
-    'english': 'Mobile Legacy: Exclusive Wardrobe', 'japanese': '初代モバイル版・限定衣装集',
-    'koreana': '초기 모바일판 한정 의상 컬렉션', 'russian': 'Эксклюзивы первой мобильной версии',
-    'german': 'Exklusive Outfits der ersten Mobilversion', 'italian': 'Esclusive della prima edizione mobile',
-    'french': 'Tenues exclusives de la première version mobile',
-    'spanish': 'Exclusivas de la primera edición móvil', 'brazilian': 'Exclusivos da primeira edição móvel',
-    'latam': 'Exclusivas de la primera edición móvil',
+    'schinese': '小动物之星', 'tchinese': '小動物之星',
+    'english': 'Xiao Dong Wu Zhi Xing', 'japanese': '初代モバイル版・限定衣装集',
+    'koreana': '샤오둥우즈싱', 'russian': 'Сяо Дун У Чжи Син',
+    'german': 'Xiao Dong Wu Zhi Xing', 'italian': 'Xiao Dong Wu Zhi Xing',
+    'french': 'Xiao Dong Wu Zhi Xing',
+    'spanish': 'Xiao Dong Wu Zhi Xing', 'brazilian': 'Xiao Dong Wu Zhi Xing',
+    'latam': 'Xiao Dong Wu Zhi Xing',
 }
 CATEGORIES = ['clothes', 'hats', 'beards', 'glasses', 'umbrellas']
 # 普通 / 优秀 / 精良 / 珍稀 / 史诗 / 传说. The main catalog ends in Mythic.
@@ -125,6 +125,12 @@ class Converter:
 
     def binding(self, part):
         old, template, skin = (part[k] for k in ('slot', 'template', 'skin'))
+        # The legacy mobile outfit stores its tail in the old pants slot. In
+        # the 4.2 rig that slot is a lower-body layer, while the native tail
+        # slot already has the correct draw order and animation. Reuse its
+        # attachment and replace only its region.
+        if old == 'costumes_pants' and template == 'tiger_player_tail':
+            old, template = 'costumes_tail', 'tail_chicken'
         slot = SLOTS.get(old, old)
         if template == 'umbrella_handle_template':
             template = 'umbrella_handle_full_template'
@@ -242,7 +248,7 @@ def build(dest):
     translate(texts)
     write_json(dest / 'languages.json', texts)
     write_json(dest / 'manifest.json', dict(format=1, id=PACKAGE, name=NAMES['schinese'], names=NAMES,
-               version='2.0', spine='4.2', categories=sorted(configs)))
+               version='1.0', spine='4.2', categories=sorted(configs)))
     print({k: len(v) for k, v in configs.items()}, len(c.images), 'regions', len(c.shapes), 'shapes')
 
 

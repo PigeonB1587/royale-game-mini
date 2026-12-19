@@ -217,6 +217,7 @@ fn motion(b: &mut Booth, dir: &Path) -> Result<(), String> {
         ("ClothesDressRedQueen", "emotes/emote_laugh"),
         ("ClothesPenguin", "emotes/emote_aerobics"),
         ("ClothesTigerBoy", "emotes/emote_aerobics"),
+        ("ClothesTigerPlayer", "run/run"),
         ("ClothesSkating", "emotes/emote_aerobics"),
         ("ClothesSkiing", "emotes/emote_aerobics"),
         ("ClothesCoatWinter", "emotes/emote_aerobics"),

@@ -176,11 +176,8 @@ impl Frame {
     pub fn panel(&mut self, r: Rect, s: Shape) {
         self.panels.push(r);
         let mut color = self.palette.panel;
-        if self.modal {
-            color.a = if s == Shape::Settings { 0.86 } else { 0.95 };
-        }
         if s == Shape::Settings {
-            color.a = 0.86;
+            color.a = 0.80;
         }
         self.shape(r, s, color);
     }
@@ -262,11 +259,7 @@ impl Frame {
     pub fn tile_hit(&mut self, rect: Rect, msg: Msg, shape: Shape) {
         self.hit(rect, msg);
         self.hits.last_mut().unwrap().outline = Some(self.paint.len());
-        self.shape(
-            layout::inset(rect, -OUTLINE_MARGIN),
-            shape,
-            Color { a: 0., ..WHITE },
-        );
+        self.shape(shape.outline_rect(rect), shape, Color { a: 0., ..WHITE });
     }
     pub fn hit(&mut self, r: Rect, msg: Msg) {
         self.hits.push(Hit {

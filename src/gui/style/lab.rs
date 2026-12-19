@@ -108,7 +108,7 @@ impl Style {
                 if active {
                     SELECTION
                 } else {
-                    color_u8!(28, 29, 33, 248)
+                    color_u8!(28, 29, 33, 202)
                 },
             );
             f.left(
@@ -128,7 +128,7 @@ impl Style {
                 face,
                 format!("@{}", c.head_icon.as_ref().unwrap_or(&c.icon)),
             );
-            f.tile_hit(tile, Msg::Species(index), Shape::SpeciesOutline);
+            f.tile_hit(tile, Msg::Species(index), Shape::CardOutline);
         }
         let progress = window.progress;
         f.end_list(window);

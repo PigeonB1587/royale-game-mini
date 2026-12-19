@@ -3148,8 +3148,8 @@
         "region": "dlc/mobile-legacy/costumes/legs/leg_tiger_player"
       },
       {
-        "slot": "costumes_pants",
-        "template": "dlc/mobile-legacy/costumes_pants/tiger_player_tail",
+        "slot": "costumes_tail",
+        "template": "tail_chicken",
         "skin": "default",
         "region": "dlc/mobile-legacy/costumes/full/tiger_player_tail"
       },

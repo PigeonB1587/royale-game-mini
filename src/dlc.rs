@@ -7,8 +7,7 @@ use std::collections::{HashMap, HashSet};
 pub(crate) const ROOT: &str = "DLC";
 pub(crate) const CATEGORIES: [&str; 6] =
     ["neck", "clothes", "glasses", "hats", "beards", "umbrellas"];
-// raw-unity-project/ExportedProject/ProjectSettings/{ProjectSettings.asset,ProjectVersion.txt}.
-pub(crate) const MAIN_VERSION: &str = "v2.4  ·  Unity 2021.3.45f2";
+pub(crate) const MAIN_VERSION: &str = "1.0";
 
 #[derive(Deserialize)]
 #[serde(deny_unknown_fields)]

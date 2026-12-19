@@ -107,6 +107,7 @@ pub(crate) async fn verify(
 ) -> Result<(), String> {
     let fonts = fonts(font, bold)?;
     let mut ui = Loading::new()?;
+    verify_glass(&mut ui, &fonts)?;
     let mut app = App::new(b, Preferences::default());
     app.hub.load(crate::project::list()?, None);
     for (width, height) in [
@@ -228,20 +229,6 @@ pub(crate) async fn verify(
                 if modal == Modal::Emote && step == 20 {
                     app.update(b, Msg::Cycle(1), 0.)?;
                 }
-                if name == "preview-gem" && step == 14 {
-                    crate::verification::screen(directory, &format!("species-{width}x{height}"))?;
-                    app.update(b, Msg::Species(0), 0.)?;
-                }
-                if name == "preview-gem" && step == 30 {
-                    let frame = app.frame(b, layout::size(), None);
-                    if frame.hits.iter().any(|h| matches!(h.msg, Msg::Room(_)))
-                        || !frame.hits.iter().any(|h| matches!(h.msg, Msg::Item(_)))
-                    {
-                        return Err("Incorrect lab detail navigation".into());
-                    }
-                    crate::verification::screen(directory, &format!("breeds-{width}x{height}"))?;
-                    app.update(b, Msg::Back, 0.)?;
-                }
                 if name == "preview-other" && step == 8 {
                     let frame = app.frame(b, layout::size(), None);
                     let other = frame
@@ -302,17 +289,33 @@ pub(crate) async fn verify(
                         return Err("Incorrect localized emote hover feedback".into());
                     }
                 }
-                if name == "preview-hats" && step == 34 {
+                if (name, step) == ("preview-gem", 13)
+                    || (name, step) == ("preview-gem", 29)
+                    || (name, step) == ("preview-hats", 34)
+                {
                     let pos = f
                         .hits
                         .iter()
-                        .find(|h| matches!(h.msg, Msg::Item(_)) && h.rect.h > 70.)
-                        .ok_or("Missing hat tile")?
+                        .find(|h| matches!(h.msg, Msg::Item(_) | Msg::Species(_)) && h.rect.h > 70.)
+                        .ok_or("Missing preview tile")?
                         .rect
                         .center();
                     feedback::pointer(&mut f, &app.screen, pos, None);
                 }
                 app.render(b, &mut ui, &f, fonts.each_ref())?;
+                if (name, step) == ("preview-gem", 13) {
+                    crate::verification::screen(directory, &format!("species-{width}x{height}"))?;
+                    app.update(b, Msg::Species(0), 0.)?;
+                }
+                if (name, step) == ("preview-gem", 29) {
+                    if f.hits.iter().any(|h| matches!(h.msg, Msg::Room(_)))
+                        || !f.hits.iter().any(|h| matches!(h.msg, Msg::Item(_)))
+                    {
+                        return Err("Incorrect lab detail navigation".into());
+                    }
+                    crate::verification::screen(directory, &format!("breeds-{width}x{height}"))?;
+                    app.update(b, Msg::Back, 0.)?;
+                }
                 if name == "booth" && width == 1280 && step == 34 {
                     crate::verification::screen(directory, "booth-actions-1280x720")?;
                 }
@@ -416,6 +419,60 @@ pub(crate) async fn verify(
             }
             crate::verification::screen(directory, &format!("{name}-{width}x{height}"))?;
         }
+    }
+    Ok(())
+}
+
+fn verify_glass(ui: &mut Loading, fonts: &[Font; 4]) -> Result<(), String> {
+    let size = layout::size();
+    let mut f = Frame::new(size);
+    let area = Rect::new(120., 40., 140., 160.);
+    let window = f.list(List::Dlc, area, 1, 200., 1, &Offsets::default());
+    for (i, shape) in [Shape::Panel, Shape::Settings, Shape::Card]
+        .into_iter()
+        .enumerate()
+    {
+        f.shape(
+            Rect::new(80., 50. + i as f32 * 48., 180., 46.),
+            shape,
+            GLASS,
+        );
+    }
+    // A regular draw after the last blurred card must still be clipped.
+    f.shape(Rect::new(80., 184., 70., 32.), Shape::Button, RED);
+    f.end_list(window);
+    let render = |ui: &mut Loading, low_performance| {
+        ui.renderer.set_low_performance(low_performance);
+        set_default_camera();
+        clear_background(BLACK);
+        layout::begin();
+        draw_rectangle(0., 0., 200., 300., WHITE);
+        ui.renderer.draw(&f, fonts.each_ref(), None);
+        get_screen_data()
+    };
+    let clear = render(ui, true);
+    let blurred = render(ui, false);
+    let pixel = |img: &Image, x: f32, y: f32| {
+        let x = (x * f32::from(img.width) / size.x) as u32;
+        let y = u32::from(img.height) - 1 - (y * f32::from(img.height) / size.y) as u32;
+        img.get_pixel(x, y)
+    };
+    for y in [73., 121., 169.] {
+        let edge = |img| pixel(img, 198., y).r - pixel(img, 202., y).r;
+        if edge(&clear) < 0.15 || edge(&blurred) >= edge(&clear) * 0.7 {
+            return Err(format!("Glass did not soften the backdrop at y={y}"));
+        }
+        if pixel(&blurred, 110., y).r < 0.99 || pixel(&blurred, 160., y).r < 0.28 {
+            return Err(format!(
+                "Glass escaped clipping or sampled the wrong backdrop at y={y}"
+            ));
+        }
+    }
+    if pixel(&blurred, 131., 207.).g < 0.99
+        || pixel(&blurred, 100., 197.).g < 0.99
+        || pixel(&blurred, 131., 188.).g > 0.75
+    {
+        return Err("Glass left the list's clip disabled".into());
     }
     Ok(())
 }

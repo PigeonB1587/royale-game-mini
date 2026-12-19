@@ -33,7 +33,7 @@ impl App {
                 f.move_marker.zip(ui.renderer.cache.get(MOVE_ICON)),
             )?,
         }
-        ui.renderer.draw(f, fonts, self.router.focus_rect(f));
+        ui.renderer.draw(f, fonts, self.router.focus_hit(f));
         set_default_camera();
         Ok(())
     }

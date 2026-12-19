@@ -27,11 +27,10 @@ impl Router {
     pub fn focus(&self) -> Option<Msg> {
         self.focus
     }
-    pub fn focus_rect(&self, f: &Frame) -> Option<Rect> {
+    pub fn focus_hit<'a>(&self, f: &'a Frame) -> Option<&'a Hit> {
         f.hits
             .iter()
             .find(|h| Some(h.msg) == self.focus && !h.radial())
-            .map(|h| h.rect)
     }
     fn sync(&mut self, f: &Frame) {
         if f.modal != self.modal {
@@ -297,7 +296,7 @@ mod tests {
         let mut router = Router::default();
         router.sync(&frame);
         assert_eq!(router.focus(), Some(Msg::Gear(8)));
-        assert_eq!(router.focus_rect(&frame), None);
+        assert!(router.focus_hit(&frame).is_none());
     }
 
     #[test]

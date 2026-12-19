@@ -206,7 +206,7 @@ impl Hub {
                 BODY,
                 ink,
             );
-            f.hit(b, Msg::Select(i));
+            f.tile_hit(b, Msg::Select(i), Shape::CardOutline);
         }
         f.end_list(window);
     }

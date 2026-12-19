@@ -9,7 +9,7 @@ fn scratch() -> Stage {
     Stage(dir)
 }
 
-const RELEASE: &str = "DLC/初代手游·限定衣橱.zip";
+const RELEASE: &str = "DLC/小动物之星.zip";
 
 #[test]
 fn release_round_trip_preserves_main_ids_and_all_locales() {
@@ -27,16 +27,22 @@ fn release_round_trip_preserves_main_ids_and_all_locales() {
     discover(root, &mut catalog).unwrap();
     assert!(catalog.library.errors.is_empty());
     let package = &catalog.library.installed[0];
-    assert_eq!(
-        package.manifest.display_name("schinese"),
-        "初代手游·限定衣橱"
-    );
+    assert_eq!(package.manifest.name, "小动物之星");
+    assert_eq!(package.manifest.version, "1.0");
     assert_eq!(package.manifest.id, "mobile-legacy");
     assert_eq!(package.ids.len(), 309);
     assert!(package.ids.is_disjoint(&main_ids().unwrap()));
     let meta = &catalog.library.metadata;
     for (locale, _) in crate::i18n::LANGUAGES {
-        assert!(!package.manifest.names[locale].is_empty());
+        let expected = match locale {
+            "schinese" => "小动物之星",
+            "tchinese" => "小動物之星",
+            "japanese" => "初代モバイル版・限定衣装集",
+            "koreana" => "샤오둥우즈싱",
+            "russian" => "Сяо Дун У Чжи Син",
+            _ => "Xiao Dong Wu Zhi Xing",
+        };
+        assert_eq!(package.manifest.names[locale], expected);
         for id in &package.ids {
             assert!(!meta.names[id][locale].is_empty());
             assert!(!meta.descriptions[id][locale].is_empty());

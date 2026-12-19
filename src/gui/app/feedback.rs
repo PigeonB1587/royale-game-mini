@@ -185,7 +185,7 @@ pub(super) fn pointer(f: &mut Frame, screen: &Screen, p: Vec2, focus: Option<Msg
             style.info(f, i);
             return;
         }
-        if matches!(h.msg, Msg::Species(_) | Msg::Scene(_)) {
+        if matches!(h.msg, Msg::Species(_) | Msg::Scene(_) | Msg::Select(_)) {
             return;
         }
         if let Msg::Gear(i) = h.msg {
@@ -204,15 +204,7 @@ pub(super) fn pointer(f: &mut Frame, screen: &Screen, p: Vec2, focus: Option<Msg
         } else {
             Color { a: 0.10, ..WHITE }
         };
-        f.shape(
-            r,
-            if matches!(h.msg, Msg::Select(_)) {
-                Shape::Card
-            } else {
-                Shape::Button
-            },
-            tint,
-        );
+        f.shape(r, Shape::Button, tint);
     } else if let (Some(wheel), Some(Msg::Gear(i))) = (&f.emote_wheel, focus) {
         wheel.highlight(&mut f.paint, i);
     }
