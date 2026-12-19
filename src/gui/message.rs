@@ -23,6 +23,7 @@ pub(super) enum Setting {
     Pets,
     Gems,
     LowPerformance,
+    EmoteSound,
     Photo,
     Gif,
     Fps,

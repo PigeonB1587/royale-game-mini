@@ -311,6 +311,7 @@ pub(crate) async fn run(mut booth: Booth, fonts: [&Font; 4], mut ui: Loading, pr
         if let Err(e) = app.tick(&mut booth) {
             notifications::error(e);
         }
+        app.sync_emote_audio(&booth);
         if let Err(e) = app.transition(&mut booth) {
             notifications::error(e);
         }

@@ -59,6 +59,7 @@ pub struct Emote {
     pub emote_spine_key_initial: Option<String>,
     pub emote_spine_key_walk: Option<String>,
     pub pet_anim: Option<String>,
+    pub sound: Option<String>,
 }
 #[derive(Clone, Debug)]
 pub struct Entry {

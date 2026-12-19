@@ -9,6 +9,7 @@ pub(super) const OUTPUT: [Setting; 4] =
     [Setting::Photo, Setting::Gif, Setting::Fps, Setting::Colors];
 pub(super) const VISIBLE: [Setting; 3] = [Setting::Shadows, Setting::Pets, Setting::Gems];
 pub(super) const DISPLAY: [Setting; 2] = [Setting::Vsync, Setting::LowPerformance];
+pub(super) const GENERAL: [Setting; 1] = [Setting::EmoteSound];
 pub(super) fn switch(on: bool) -> &'static str {
     if on { tr(Key::On) } else { tr(Key::Off) }
 }
@@ -30,6 +31,7 @@ pub(super) fn change(p: &mut Preferences, key: Setting, languages: &[String]) {
         Setting::Pets => p.show_pets = !p.show_pets,
         Setting::Gems => p.show_gems = !p.show_gems,
         Setting::LowPerformance => p.low_performance = !p.low_performance,
+        Setting::EmoteSound => p.emote_sound = !p.emote_sound,
         Setting::Photo => next(&mut p.photo_longest, &[1280, 1920, 2560]),
         Setting::Gif => next(&mut p.gif_longest, &[480, 720, 1080]),
         Setting::Fps => next(&mut p.gif_fps, &[10, 20, 25, 50]),
@@ -95,14 +97,14 @@ pub(super) fn view(
         f.hit(r, Msg::Dialog(Modal::Settings(tab)));
     }
     let keys: &[Setting] = match page {
-        Page::General => &[],
+        Page::General => &GENERAL,
         Page::Display => &DISPLAY,
         Page::Studio => &VISIBLE,
         Page::Output => &OUTPUT,
     };
     let area = Rect::new(body.x + 24., body.y + 24., body.w - 48., body.h - 82.);
     let count = if page == Page::General {
-        languages.len()
+        languages.len() + GENERAL.len()
     } else if page == Page::Output {
         keys.len() + 4
     } else {
@@ -114,6 +116,13 @@ pub(super) fn view(
     for (row, i) in visible.enumerate() {
         let r = Rect::new(area.x, area.y + row as f32 * PITCH - w.shift, area.w, 43.);
         if page == Page::General {
+            if i >= languages.len() {
+                let Some(&key) = GENERAL.get(i - languages.len()) else {
+                    continue;
+                };
+                option(f, r, p, key);
+                continue;
+            }
             let key = &languages[i];
             let name = LANGUAGES
                 .iter()
@@ -244,6 +253,7 @@ fn option(f: &mut Frame, r: Rect, p: &Preferences, key: Setting) {
         Setting::Pets => (tr(Key::ShowPet), Some(p.show_pets)),
         Setting::Gems => (tr(Key::LevelGems), Some(p.show_gems)),
         Setting::LowPerformance => (tr(Key::LowPerformance), Some(p.low_performance)),
+        Setting::EmoteSound => (tr(Key::EmoteSound), Some(p.emote_sound)),
         Setting::Photo => (tr(Key::PhotoPsdLongSide), None),
         Setting::Gif => (tr(Key::GifLongSide), None),
         Setting::Fps => (tr(Key::GifFrameRate), None),
@@ -313,5 +323,7 @@ mod tests {
         assert_eq!(p.gif_fps, 10);
         change(&mut p, Setting::LowPerformance, &[]);
         assert!(p.low_performance);
+        change(&mut p, Setting::EmoteSound, &[]);
+        assert!(!p.emote_sound);
     }
 }

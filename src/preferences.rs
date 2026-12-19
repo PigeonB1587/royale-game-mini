@@ -20,6 +20,7 @@ pub struct Preferences {
     pub show_pets: bool,
     pub show_gems: bool,
     pub low_performance: bool,
+    pub emote_sound: bool,
 }
 impl Default for Preferences {
     fn default() -> Self {
@@ -37,6 +38,7 @@ impl Default for Preferences {
             show_pets: true,
             show_gems: true,
             low_performance: false,
+            emote_sound: true,
         }
     }
 }
@@ -127,6 +129,7 @@ mod tests {
         assert_eq!(preferences.gif_fps, 20);
         assert_eq!(preferences.last_project, None);
         assert!(!preferences.low_performance);
+        assert!(preferences.emote_sound);
     }
 
     #[test]

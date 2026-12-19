@@ -61,6 +61,9 @@ impl App {
             }
             Msg::Set(key) => {
                 settings::change(&mut self.prefs, key, &self.languages);
+                if key == Setting::EmoteSound && !self.prefs.emote_sound {
+                    super::audio::stop_emote();
+                }
                 self.apply_preferences(b);
                 if matches!(key, Setting::Language(_))
                     && let Screen::Wardrobe(style) = &mut self.screen
@@ -127,7 +130,38 @@ impl App {
             }
             _ => self.edit_scene(b, msg, t)?,
         }
+        self.sync_emote_audio(b);
+        if matches!(msg, Msg::Adjust(Field::Time))
+            && let Some(character) = b.selected()
+            && character.animation.action == crate::model::Action::Emote
+            && !character.animation.paused
+            && let Some(id) = character.wardrobe().equipment.emote.as_deref()
+        {
+            let cycle = emote_cycle(character);
+            super::audio::restart_emote(id, cycle, self.prefs.emote_sound);
+        }
         Ok(())
+    }
+    pub(super) fn sync_emote_audio(&self, b: &Booth) {
+        let emote = b.selected().and_then(|character| {
+            if character.animation.action == crate::model::Action::Emote
+                && !character.animation.paused
+            {
+                character
+                    .wardrobe()
+                    .equipment
+                    .emote
+                    .as_deref()
+                    .map(|id| (id, emote_cycle(character)))
+            } else {
+                None
+            }
+        });
+        super::audio::set_emote(
+            emote.map(|(id, _)| id),
+            emote.map_or(0, |(_, cycle)| cycle),
+            self.prefs.emote_sound,
+        );
     }
     pub(super) fn apply_preferences(&self, b: &mut Booth) {
         let p = &self.prefs;
@@ -207,6 +241,7 @@ impl App {
                 cat.configured_emote(&w.equipment).to_owned()
             };
             c.use_emote(&id)?;
+            super::audio::restart_emote(&id, 0, self.prefs.emote_sound);
         } else {
             let id = if let Msg::Gear(i) = msg {
                 Some(
@@ -226,6 +261,23 @@ impl App {
         }
         Ok(())
     }
+}
+fn emote_cycle(character: &crate::character::Character) -> u64 {
+    let Some(track) = character
+        .animation
+        .tracks
+        .get(character.animation.control_track)
+    else {
+        return 0;
+    };
+    emote_cycle_index(track.time, character.duration(), track.looping)
+}
+
+fn emote_cycle_index(time: f32, duration: f32, looping: bool) -> u64 {
+    if !looping || !duration.is_finite() || duration <= 0.0 || !time.is_finite() {
+        return 0;
+    }
+    (time.max(0.0) / duration).floor() as u64
 }
 fn edit_actor(b: &mut Booth, msg: Msg, t: f32) {
     let Some(i) = b.selected else {
@@ -249,7 +301,9 @@ fn edit_actor(b: &mut Booth, msg: Msg, t: f32) {
                 (ReferenceFrame::World, [a + x * k, b + y * k])
             };
         }
-        Msg::Preset(a) => c.set_action(a),
+        Msg::Preset(a) => {
+            c.set_action(a);
+        }
         Msg::Pause => c.animation.paused = !c.animation.paused,
         Msg::Loop => {
             if let Some(track) = c.animation.tracks.get_mut(idx) {
@@ -276,7 +330,9 @@ fn edit_actor(b: &mut Booth, msg: Msg, t: f32) {
                     *v = t;
                 }
             }
-            Field::Time => c.seek(c.duration() * t),
+            Field::Time => {
+                c.seek(c.duration() * t);
+            }
             Field::Speed => {
                 if let Some(track) = c.animation.tracks.get_mut(idx) {
                     track.speed = t * 4.;
@@ -284,5 +340,24 @@ fn edit_actor(b: &mut Booth, msg: Msg, t: f32) {
             }
         },
         _ => {}
+    }
+}
+
+#[cfg(test)]
+mod emote_audio_tests {
+    use super::emote_cycle_index;
+
+    #[test]
+    fn audio_cycle_advances_at_animation_loop_boundaries() {
+        assert_eq!(emote_cycle_index(0.99, 1.0, true), 0);
+        assert_eq!(emote_cycle_index(1.0, 1.0, true), 1);
+        assert_eq!(emote_cycle_index(2.25, 1.0, true), 2);
+    }
+
+    #[test]
+    fn invalid_or_non_looping_timing_has_no_audio_cycle() {
+        assert_eq!(emote_cycle_index(4.0, 1.0, false), 0);
+        assert_eq!(emote_cycle_index(4.0, 0.0, true), 0);
+        assert_eq!(emote_cycle_index(f32::NAN, 1.0, true), 0);
     }
 }
