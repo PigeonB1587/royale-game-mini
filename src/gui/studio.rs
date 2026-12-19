@@ -279,7 +279,6 @@ fn backgrounds(f: &mut Frame, b: &Booth, bounds: Rect, o: &Offsets) {
         w: area.w - 8.,
         h: (area.w - 8.) * THUMBNAIL_RATIO,
         y: area.y + THUMBNAIL_TOP_GAP,
-        ..area
     };
     let pitch = thumbnail.h + THUMBNAIL_GAP;
     // Leave room for the outer stroke without changing the image or vertical fade.

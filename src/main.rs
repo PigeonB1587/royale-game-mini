@@ -43,6 +43,12 @@ fn window_conf() -> Conf {
 async fn main() {
     simulate_mouse_with_touch(true);
     let preferences = preferences::Preferences::load();
+    // Present a lightweight frame before decoding UI masks and creating startup
+    // textures, so the window enters its loading state before synchronous setup.
+    set_default_camera();
+    clear_background(color_u8!(198, 227, 255, 255));
+    draw_text("Opening royale-game-mini", 24., 44., 24., DARKGRAY);
+    next_frame().await;
     let loading = match startup::Loading::new() {
         Ok(v) => v,
         Err(e) => {

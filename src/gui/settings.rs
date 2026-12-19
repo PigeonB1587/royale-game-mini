@@ -8,6 +8,7 @@ use crate::i18n::LANGUAGES;
 pub(super) const OUTPUT: [Setting; 4] =
     [Setting::Photo, Setting::Gif, Setting::Fps, Setting::Colors];
 pub(super) const VISIBLE: [Setting; 3] = [Setting::Shadows, Setting::Pets, Setting::Gems];
+pub(super) const DISPLAY: [Setting; 2] = [Setting::Vsync, Setting::LowPerformance];
 pub(super) fn switch(on: bool) -> &'static str {
     if on { tr(Key::On) } else { tr(Key::Off) }
 }
@@ -28,6 +29,7 @@ pub(super) fn change(p: &mut Preferences, key: Setting, languages: &[String]) {
         Setting::Shadows => p.show_shadows = !p.show_shadows,
         Setting::Pets => p.show_pets = !p.show_pets,
         Setting::Gems => p.show_gems = !p.show_gems,
+        Setting::LowPerformance => p.low_performance = !p.low_performance,
         Setting::Photo => next(&mut p.photo_longest, &[1280, 1920, 2560]),
         Setting::Gif => next(&mut p.gif_longest, &[480, 720, 1080]),
         Setting::Fps => next(&mut p.gif_fps, &[10, 20, 25, 50]),
@@ -94,7 +96,7 @@ pub(super) fn view(
     }
     let keys: &[Setting] = match page {
         Page::General => &[],
-        Page::Display => &[Setting::Vsync],
+        Page::Display => &DISPLAY,
         Page::Studio => &VISIBLE,
         Page::Output => &OUTPUT,
     };
@@ -142,7 +144,7 @@ pub(super) fn view(
     let hint = match page {
         Page::General => tr(Key::LanguageHint),
         Page::Display if initial_vsync != p.vsync => tr(Key::VsyncChangedRestartToApply),
-        Page::Display => tr(Key::VsyncHint),
+        Page::Display => tr(Key::DisplayHint),
         Page::Studio => tr(Key::StudioHint),
         Page::Output => tr(Key::OutputHint),
     };
@@ -241,6 +243,7 @@ fn option(f: &mut Frame, r: Rect, p: &Preferences, key: Setting) {
         Setting::Shadows => (tr(Key::CharacterShadows), Some(p.show_shadows)),
         Setting::Pets => (tr(Key::ShowPet), Some(p.show_pets)),
         Setting::Gems => (tr(Key::LevelGems), Some(p.show_gems)),
+        Setting::LowPerformance => (tr(Key::LowPerformance), Some(p.low_performance)),
         Setting::Photo => (tr(Key::PhotoPsdLongSide), None),
         Setting::Gif => (tr(Key::GifLongSide), None),
         Setting::Fps => (tr(Key::GifFrameRate), None),
@@ -308,5 +311,7 @@ mod tests {
         assert_eq!(p, old);
         change(&mut p, Setting::Fps, &[]);
         assert_eq!(p.gif_fps, 10);
+        change(&mut p, Setting::LowPerformance, &[]);
+        assert!(p.low_performance);
     }
 }

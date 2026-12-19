@@ -8,6 +8,7 @@ impl App {
         f: &Frame,
         fonts: [&Font; 4],
     ) -> Result<(), String> {
+        ui.renderer.set_low_performance(self.prefs.low_performance);
         if self.invalidate {
             ui.renderer.cache.invalidate_thumbs();
             self.invalidate = false;

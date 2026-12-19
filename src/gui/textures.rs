@@ -11,6 +11,8 @@ use std::{
 
 const QUEUE_LIMIT: usize = 64;
 const UPLOAD_LIMIT: usize = 8;
+// Spread GPU texture creation across more frames while the wardrobe is active.
+const WARDROBE_UPLOAD_LIMIT: usize = 2;
 const CACHE_LIMIT: usize = 192;
 
 #[derive(Clone, PartialEq, Eq, Hash)]
@@ -184,7 +186,12 @@ impl Cache {
         }
 
         let mut completed = Vec::new();
-        for _ in 0..UPLOAD_LIMIT {
+        let upload_limit = if wardrobe {
+            WARDROBE_UPLOAD_LIMIT
+        } else {
+            UPLOAD_LIMIT
+        };
+        for _ in 0..upload_limit {
             let (request, image) = match self.recv.try_recv() {
                 Ok(v) => v,
                 Err(mpsc::TryRecvError::Empty) => break,

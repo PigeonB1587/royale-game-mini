@@ -14,6 +14,7 @@ pub(crate) struct Renderer {
     masks: [Texture2D; 7],
     blur: Material,
     clip: Material,
+    low_performance: bool,
     pub(super) cache: Cache,
 }
 impl Renderer {
@@ -97,11 +98,15 @@ impl Renderer {
             ],
             blur,
             clip,
+            low_performance: false,
             cache: Cache::new().map_err(|e| e.to_string())?,
         })
     }
     pub(crate) fn opening(&self, r: Rect) {
         self.shape(r, Shape::Panel, Palette::new().panel);
+    }
+    pub(crate) fn set_low_performance(&mut self, enabled: bool) {
+        self.low_performance = enabled;
     }
     fn shape(&self, r: Rect, s: Shape, c: Color) {
         if c.a <= 0. {
@@ -135,7 +140,7 @@ impl Renderer {
         let y = [r.y, r.y + k, r.bottom() - k, r.bottom()];
         let u = [0., border, tex.width() - border, tex.width()];
         let v = [0., border, tex.height() - border, tex.height()];
-        let blurred = matches!(s, Shape::Panel | Shape::Settings);
+        let blurred = matches!(s, Shape::Panel | Shape::Settings) && !self.low_performance;
         if blurred {
             let size = layout::size();
             let radius = if s == Shape::Settings { 4. } else { 3. };

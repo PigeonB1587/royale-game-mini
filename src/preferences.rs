@@ -19,6 +19,7 @@ pub struct Preferences {
     pub show_shadows: bool,
     pub show_pets: bool,
     pub show_gems: bool,
+    pub low_performance: bool,
 }
 impl Default for Preferences {
     fn default() -> Self {
@@ -35,6 +36,7 @@ impl Default for Preferences {
             show_shadows: true,
             show_pets: true,
             show_gems: true,
+            low_performance: false,
         }
     }
 }
@@ -124,6 +126,7 @@ mod tests {
         assert_eq!(preferences.photo_longest, 1920);
         assert_eq!(preferences.gif_fps, 20);
         assert_eq!(preferences.last_project, None);
+        assert!(!preferences.low_performance);
     }
 
     #[test]
@@ -133,6 +136,7 @@ mod tests {
             last_project: Some("project-1".into()),
             gif_fps: 50,
             show_pets: false,
+            low_performance: true,
             ..Default::default()
         };
         let value = serde_json::to_value(&preferences).unwrap();

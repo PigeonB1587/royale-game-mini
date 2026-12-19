@@ -22,6 +22,7 @@ pub(super) enum Setting {
     Shadows,
     Pets,
     Gems,
+    LowPerformance,
     Photo,
     Gif,
     Fps,
