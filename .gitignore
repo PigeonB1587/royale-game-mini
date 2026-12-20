@@ -1,5 +1,13 @@
 /raw-unity-project
 /rawmv-unity-project
+/builds/*
+!/builds/android/
+/builds/android/artifacts/
+/builds/android/avd/
+/builds/android/cargo-target/
+/builds/android/deps/
+/builds/android/staged-assets/
+/builds/android/tools/release.keystore
 RULE.md
 
 /target

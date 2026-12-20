@@ -1,7 +1,11 @@
 [package]
 name = "royale-game-mini"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
+
+[lib]
+path = "src/lib.rs"
+crate-type = ["cdylib"]
 
 [dependencies]
 glam = "0.27"
@@ -18,8 +22,38 @@ inputbox = "0.1.5"
 image = { version = "0.24", default-features = false, features = ["png"] }
 zip = { version = "8.3.0", default-features = false, features = ["deflate-flate2-zlib-rs"] }
 
+[target.'cfg(target_os = "android")'.dependencies]
+jni = { version = "0.22.4", default-features = false }
+
 [patch.crates-io]
 rusty_spine = { path = "vendor/rusty_spine" }
+
+[package.metadata.android]
+package = "com.royalegamemini.app"
+apk_name = "royale-game-mini"
+build_targets = ["aarch64-linux-android", "x86_64-linux-android"]
+resources = "builds/android/resources"
+assets = "builds/android/staged-assets"
+
+[package.metadata.android.sdk]
+min_sdk_version = 29
+target_sdk_version = 29
+
+[package.metadata.android.application]
+label = "Royale Game Mini"
+icon = "@mipmap/ic_launcher"
+theme = "@style/RoyaleGameMiniTheme"
+has_code = true
+
+[package.metadata.android.application.activity]
+name = "com.royalegamemini.app.RoyaleActivity"
+exported = true
+orientation = "landscape"
+resizeable_activity = false
+
+[package.metadata.android.signing.release]
+path = "builds/android/tools/release.keystore"
+keystore_password = "android"
 
 # Dependencies are optimized even in debug builds: parsing the large skeleton and decoding the
 # 4096x4096 PNG pages in unoptimized dependencies would otherwise take tens of seconds on the

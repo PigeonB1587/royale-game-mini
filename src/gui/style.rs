@@ -153,7 +153,7 @@ impl Style {
         if self.textures.is_none() {
             for (character, lab) in [(&mut self.mannequin, false), (&mut self.lab_animal, true)] {
                 if camera.visible_room(lab).is_some() {
-                    set_default_camera();
+                    layout::screen_camera();
                     b.draw_preview_entity(character, camera, lab)?;
                 }
             }

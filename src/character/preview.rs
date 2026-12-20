@@ -45,7 +45,20 @@ impl Character {
         let stage = preview_stage_matrix(lab, root);
         let view = camera.view() * stage;
 
-        let (width, height) = macroquad::miniquad::window::screen_size();
+        let target = layout::frame_target();
+        let (width, height) = target.as_ref().map_or_else(
+            || {
+                let (width, height) = macroquad::miniquad::window::screen_size();
+                (width as i32, height as i32)
+            },
+            |target| {
+                (
+                    target.texture.width() as i32,
+                    target.texture.height() as i32,
+                )
+            },
+        );
+        let (width, height) = (width as f32, height as f32);
         let (sx, sy) = (width / screen.x, height / screen.y);
         let (x, y) = ((room.x * sx).round(), (room.y * sy).round());
         let clip = Some([
@@ -55,6 +68,9 @@ impl Character {
             ((room.bottom() * sy).round() - y) as i32,
         ]);
         let viewport = [width as i32, height as i32];
+        let pass = target
+            .as_ref()
+            .map(|target| target.render_pass.raw_miniquad_id());
 
         for (world, parts) in platform
             .iter()
@@ -62,7 +78,7 @@ impl Character {
             .chain(pet.iter())
         {
             self.renderer()
-                .draw_to(view, *world, parts, None, viewport, clip);
+                .draw_to(view, *world, parts, pass, viewport, clip);
         }
 
         let (corner, size, alpha) = gem?;

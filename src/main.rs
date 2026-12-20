@@ -1,3 +1,7 @@
+#[cfg(target_os = "android")]
+mod android;
+#[cfg(any(target_os = "android", test))]
+mod android_resources;
 mod animation;
 mod assets;
 mod booth;
@@ -29,6 +33,11 @@ fn window_conf() -> Conf {
         window_height: 720,
         icon: assets::window_icon(),
         high_dpi: true,
+        fullscreen: cfg!(target_os = "android"),
+        // Miniquad passes this directly to EGL_SAMPLES. Some Android drivers
+        // have no matching config for its default of 1.
+        #[cfg(target_os = "android")]
+        sample_count: 0,
         platform: miniquad::conf::Platform {
             swap_interval: Some(if preferences::Preferences::load().vsync {
                 1
@@ -44,6 +53,8 @@ fn window_conf() -> Conf {
 #[macroquad::main(window_conf)]
 async fn main() {
     simulate_mouse_with_touch(true);
+    #[cfg(target_os = "android")]
+    android::prepare().await;
     let preferences = preferences::Preferences::load();
     // Present a lightweight frame before decoding UI masks and creating startup
     // textures, so the window enters its loading state before synchronous setup.

@@ -1,5 +1,18 @@
 use super::design::*;
 use macroquad::prelude::*;
+use std::cell::RefCell;
+
+struct Frame {
+    target: RenderTarget,
+    present: Material,
+    width: u32,
+    height: u32,
+    active: bool,
+}
+
+thread_local! {
+    static FRAME: RefCell<Option<Frame>> = const { RefCell::new(None) };
+}
 
 pub(crate) fn dimensions(w: f32, h: f32) -> (f32, f32, f32) {
     // MIN is the design canvas, not a constraint on native window bounds.
@@ -14,13 +27,119 @@ pub(crate) fn size() -> Vec2 {
 pub(super) fn mouse() -> Vec2 {
     Vec2::from(mouse_position()) / dimensions(screen_width(), screen_height()).2
 }
-pub(crate) fn begin() {
+fn active_target() -> Option<RenderTarget> {
+    FRAME.with(|frame| {
+        frame
+            .borrow()
+            .as_ref()
+            .filter(|frame| frame.active)
+            .map(|frame| frame.target.clone())
+    })
+}
+fn logical_camera(target: Option<RenderTarget>) {
     let s = size();
+    // FBO textures are composed with a vertical flip, matching miniquad's
+    // offscreen convention where positive logical Y maps down on screen.
+    let y = if target.is_some() {
+        -2. / s.y
+    } else {
+        2. / s.y
+    };
     set_camera(&Camera2D {
         target: s * 0.5,
-        zoom: vec2(2. / s.x, 2. / s.y),
+        zoom: vec2(2. / s.x, y),
+        render_target: target,
         ..Default::default()
     });
+}
+/// Start a GUI frame in an off-screen target that the renderer can sample for
+/// backdrop blur without relying on default-framebuffer texture copies.
+pub(crate) fn begin_frame() {
+    let (width, height) = miniquad::window::screen_size();
+    let (width, height) = (width.round().max(1.) as u32, height.round().max(1.) as u32);
+    FRAME.with(|frame| {
+        let mut frame = frame.borrow_mut();
+        let recreate = frame
+            .as_ref()
+            .is_none_or(|frame| frame.width != width || frame.height != height);
+        if recreate {
+            let target = render_target(width, height);
+            target.texture.set_filter(FilterMode::Linear);
+            let present = load_material(
+                ShaderSource::Glsl {
+                    vertex: PRESENT_VERT,
+                    fragment: PRESENT_FRAG,
+                },
+                MaterialParams::default(),
+            )
+            .expect("presentation material");
+            *frame = Some(Frame {
+                target,
+                present,
+                width,
+                height,
+                active: true,
+            });
+        } else if let Some(frame) = frame.as_mut() {
+            frame.active = true;
+        }
+    });
+    screen_camera();
+}
+/// Compose the completed off-screen frame onto the default framebuffer.
+pub(crate) fn present_frame() {
+    let (target, present) = FRAME
+        .with(|frame| {
+            let mut frame = frame.borrow_mut();
+            let target = frame
+                .as_ref()
+                .filter(|frame| frame.active)
+                .map(|frame| (frame.target.clone(), frame.present.clone()));
+            if let Some(frame) = frame.as_mut() {
+                frame.active = false;
+            }
+            target
+        })
+        .unzip();
+    let (Some(target), Some(present)) = (target, present) else {
+        return;
+    };
+    set_default_camera();
+    gl_use_material(&present);
+    draw_texture_ex(
+        &target.texture,
+        0.,
+        0.,
+        WHITE,
+        DrawTextureParams {
+            dest_size: Some(vec2(screen_width(), screen_height())),
+            flip_y: true,
+            ..Default::default()
+        },
+    );
+    gl_use_default_material();
+}
+pub(crate) fn frame_target() -> Option<RenderTarget> {
+    active_target()
+}
+pub(crate) fn snapshot_camera(target: &RenderTarget) {
+    logical_camera(Some(target.clone()));
+}
+pub(crate) fn screen_camera() {
+    if let Some(target) = active_target() {
+        let (width, height) = (screen_width().max(1.), screen_height().max(1.));
+        set_camera(&Camera2D {
+            target: vec2(width, height) * 0.5,
+            zoom: vec2(2. / width, -2. / height),
+            render_target: Some(target),
+            ..Default::default()
+        });
+    } else {
+        set_default_camera();
+    }
+}
+pub(crate) fn begin() {
+    logical_camera(active_target());
 }
 pub(super) fn center(s: Vec2, w: f32, h: f32) -> Rect {
     Rect::new((s.x - w) * 0.5, (s.y - h) * 0.5, w, h)
@@ -94,6 +213,21 @@ impl PreviewCamera {
         self.zoom
     }
 }
+
+const PRESENT_VERT: &str = r#"#version 100
+attribute vec3 position;
+attribute vec2 texcoord;
+attribute vec4 color0;
+uniform mat4 Model, Projection;
+varying mediump vec2 uv;
+void main(){gl_Position=Projection*Model*vec4(position,1.);uv=texcoord;}
+"#;
+const PRESENT_FRAG: &str = r#"#version 100
+precision mediump float;
+uniform sampler2D Texture;
+varying mediump vec2 uv;
+void main(){gl_FragColor=vec4(texture2D(Texture,uv).rgb,1.);}
+"#;
 
 #[cfg(test)]
 mod tests {

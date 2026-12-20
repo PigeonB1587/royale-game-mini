@@ -16,7 +16,7 @@ impl App {
         ui.renderer
             .cache
             .pump(f, matches!(self.screen, Screen::Wardrobe(_)))?;
-        set_default_camera();
+        layout::begin_frame();
         clear_background(color_u8!(18, 20, 19, 255));
         match &mut self.screen {
             Screen::Hub => ui.lobby.draw(),
@@ -34,7 +34,7 @@ impl App {
             )?,
         }
         ui.renderer.draw(f, fonts, self.router.focus_hit(f));
-        set_default_camera();
+        layout::present_frame();
         Ok(())
     }
 }

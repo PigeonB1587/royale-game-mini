@@ -1,4 +1,5 @@
 //! Artwork layers from the Unity lobby, independent of its menu behavior.
+use super::layout;
 use macroquad::prelude::*;
 
 macro_rules! art {
@@ -39,7 +40,7 @@ impl Lobby {
     }
 
     pub fn draw(&self) {
-        set_default_camera();
+        layout::screen_camera();
         clear_background(Color::from_rgba(198, 227, 255, 255));
         let screen = vec2(screen_width(), screen_height());
         let scale = (screen.x / 1920.0).max(screen.y / 1080.0);

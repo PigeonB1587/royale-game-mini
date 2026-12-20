@@ -9,11 +9,14 @@ use macroquad::{
     miniquad::{BlendFactor, BlendState, BlendValue, Equation},
     prelude::*,
 };
+use std::cell::RefCell;
 
 pub(crate) struct Renderer {
     masks: [Texture2D; 7],
     blur: Material,
+    copy: Material,
     clip: Material,
+    backdrop: RefCell<Option<RenderTarget>>,
     low_performance: bool,
     pub(super) cache: Cache,
 }
@@ -93,7 +96,7 @@ impl Renderer {
             }
             Ok(Texture2D::from_image(&image))
         };
-        let material = |fragment, uniforms| {
+        let material = |fragment, uniforms, textures| {
             load_material(
                 ShaderSource::Glsl {
                     vertex: VERT,
@@ -101,6 +104,7 @@ impl Renderer {
                 },
                 MaterialParams {
                     uniforms,
+                    textures,
                     pipeline_params: PipelineParams {
                         color_blend: Some(BlendState::new(
                             Equation::Add,
@@ -109,12 +113,23 @@ impl Renderer {
                         )),
                         ..Default::default()
                     },
-                    ..Default::default()
                 },
             )
             .map_err(|e| e.to_string())
         };
-        let blur = material(FRAG, vec![UniformDesc::new("Step", UniformType::Float3)])?;
+        let blur = material(
+            FRAG,
+            vec![UniformDesc::new("Step", UniformType::Float3)],
+            vec!["Backdrop".to_owned()],
+        )?;
+        let copy = load_material(
+            ShaderSource::Glsl {
+                vertex: VERT,
+                fragment: COPY_FRAG,
+            },
+            MaterialParams::default(),
+        )
+        .map_err(|e| e.to_string())?;
         let clip = material(
             CLIP,
             vec![
@@ -122,6 +137,7 @@ impl Renderer {
                 UniformDesc::new("Fade", UniformType::Float4),
                 UniformDesc::new("Rounded", UniformType::Float3),
             ],
+            vec![],
         )?;
         Ok(Self {
             masks: [
@@ -134,7 +150,9 @@ impl Renderer {
                 mask(Shape::SceneOutline)?,
             ],
             blur,
+            copy,
             clip,
+            backdrop: RefCell::new(None),
             low_performance: false,
             cache: Cache::new().map_err(|e| e.to_string())?,
         })
@@ -144,6 +162,37 @@ impl Renderer {
     }
     pub(crate) fn set_low_performance(&mut self, enabled: bool) {
         self.low_performance = enabled;
+    }
+    fn snapshot(&self) -> Option<Texture2D> {
+        let frame = layout::frame_target()?;
+        let (width, height) = (frame.texture.width() as u32, frame.texture.height() as u32);
+        let target = {
+            let mut backdrop = self.backdrop.borrow_mut();
+            let stale = backdrop.as_ref().is_none_or(|target| {
+                target.texture.width() as u32 != width || target.texture.height() as u32 != height
+            });
+            if stale {
+                let target = render_target(width, height);
+                target.texture.set_filter(FilterMode::Linear);
+                *backdrop = Some(target);
+            }
+            backdrop.as_ref().expect("backdrop target").clone()
+        };
+        layout::snapshot_camera(&target);
+        gl_use_material(&self.copy);
+        draw_texture_ex(
+            &frame.texture,
+            0.,
+            0.,
+            WHITE,
+            DrawTextureParams {
+                dest_size: Some(layout::size()),
+                flip_y: true,
+                ..Default::default()
+            },
+        );
+        layout::begin();
+        Some(target.texture)
     }
     fn shape(&self, r: Rect, s: Shape, c: Color, clipped: bool) {
         if c.a <= 0. {
@@ -177,13 +226,18 @@ impl Renderer {
         let y = [r.y, r.y + k, r.bottom() - k, r.bottom()];
         let u = [0., border, tex.width() - border, tex.width()];
         let v = [0., border, tex.height() - border, tex.height()];
-        let blurred = matches!(s, Shape::Panel | Shape::Settings) && !self.low_performance;
+        let mut blurred = matches!(s, Shape::Panel | Shape::Settings) && !self.low_performance;
         if blurred {
-            let size = layout::size();
-            let radius = if s == Shape::Settings { 4. } else { 3. };
-            self.blur
-                .set_uniform("Step", vec3(1. / size.x, 1. / size.y, radius));
-            gl_use_material(&self.blur);
+            if let Some(backdrop) = self.snapshot() {
+                let size = layout::size();
+                let radius = if s == Shape::Settings { 4. } else { 3. };
+                self.blur
+                    .set_uniform("Step", vec3(1. / size.x, 1. / size.y, radius));
+                self.blur.set_texture("Backdrop", backdrop);
+                gl_use_material(&self.blur);
+            } else {
+                blurred = false;
+            }
         }
         for j in 0..3 {
             for i in 0..3 {
@@ -354,19 +408,23 @@ void main(){logical=position.xy;gl_Position=Projection*Model*vec4(position,1.);p
 "#;
 const FRAG: &str = r#"#version 100
 precision mediump float;
-uniform sampler2D Texture, _ScreenTexture;
+uniform sampler2D Texture, Backdrop;
 uniform vec3 Step;
-varying mediump vec2 uv, logical;
+varying mediump vec2 uv, pos;
 varying lowp vec4 tint;
 void main(){
  float a=texture2D(Texture,uv).a;
- vec2 pos=logical*Step.xy;
- pos.y=1.-pos.y;
  if(a==0.) discard;
  vec3 sum=vec3(0.);
- for(int y=-2;y<=2;y++)for(int x=-2;x<=2;x++)sum+=texture2D(_ScreenTexture,pos+Step.xy*Step.z*vec2(float(x),float(y))).rgb;
+ for(int y=-2;y<=2;y++)for(int x=-2;x<=2;x++)sum+=texture2D(Backdrop,pos+Step.xy*Step.z*vec2(float(x),float(y))).rgb;
  gl_FragColor=vec4(mix(sum/25.,tint.rgb,tint.a),a*min(tint.a*1.5,1.));
 }
+"#;
+const COPY_FRAG: &str = r#"#version 100
+precision mediump float;
+uniform sampler2D Texture;
+varying mediump vec2 uv;
+void main(){gl_FragColor=texture2D(Texture,uv);}
 "#;
 
 const CLIP: &str = r#"#version 100

@@ -328,7 +328,10 @@ pub(crate) async fn run(mut booth: Booth, fonts: [&Font; 4], mut ui: Loading, pr
                     notifications::error(e.clone());
                     last_error = Some(e);
                 }
+                layout::begin_frame();
+                clear_background(color_u8!(18, 20, 19, 255));
                 ui.renderer.draw(&f, fonts, None);
+                layout::present_frame();
             }
         }
         if let Some(t) = app.curtain {

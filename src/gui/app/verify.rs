@@ -440,11 +440,12 @@ fn verify_panel_blur(ui: &mut Loading, fonts: &[Font; 4]) -> Result<(), String> 
     f.end_list(window);
     let render = |ui: &mut Loading, low_performance| {
         ui.renderer.set_low_performance(low_performance);
-        set_default_camera();
+        layout::begin_frame();
         clear_background(BLACK);
         layout::begin();
         draw_rectangle(0., 0., 200., 300., WHITE);
         ui.renderer.draw(&f, fonts.each_ref(), None);
+        layout::present_frame();
         get_screen_data()
     };
     let clear = render(ui, true);

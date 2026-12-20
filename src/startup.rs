@@ -42,6 +42,7 @@ impl Loading {
             Stage::Textures => "Opening Photo Booth",
             Stage::Failed => "Failed to start · R retry / Esc quit",
         };
+        layout::begin_frame();
         self.lobby.draw();
         layout::begin();
         let center = layout::size() * 0.5;
@@ -58,7 +59,7 @@ impl Loading {
                 WHITE,
             );
         }
-        set_default_camera();
+        layout::present_frame();
         next_frame().await;
     }
 
